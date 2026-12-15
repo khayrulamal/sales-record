@@ -31,6 +31,7 @@ re-run them here.
 AGENTS.md                      rules for extracting and recording
 pending-prokip-sales.csv       confirmed sales that are not in Prokip yet
 prokip_record.py               script that searches Prokip and posts invoices
+rebuild_csv.py                 rewrites every record CSV from its JSON
 Tanke/
 Unilorin/
 Special goods/
@@ -109,24 +110,79 @@ Rules for the fields:
 
 ## Extraction record (CSV)
 
-One row per sale line, same data, for spreadsheet review. Columns:
+The CSV is a full copy of one photo's JSON record. Work from it without opening
+the photo: it holds every handwritten line, in the order written, with the
+written values, the Prokip match, and the open doubts. One CSV sits next to each
+JSON, with the same name.
 
-```
-location, source_image, record_number, date, weekday, item, item_as_written,
-quantity, unit_price_stated, amount, written, currency, prokip_invoice,
-prokip_date, prokip_location, prokip_item, prokip_sku, prokip_match_status,
-note, question
-```
+Every file has the same 21 columns, in this order:
 
-`prokip_match_status` is one of `recorded`, `pending_upload`, `sold_not_recorded`,
-`alarm`. The CSV uses CRLF line endings. Keep them.
+| Column | What it holds |
+|---|---|
+| `location` | Store folder of the photo: Tanke, Unilorin, Extra goods, Special goods |
+| `source_image` | Photo file name. The photo is in that store's `Archive/` |
+| `record_number` | Line number on the sheet, in source order, from 1 |
+| `date` | Sale date written on the sheet, as `YYYY-MM-DD` |
+| `weekday` | Day written on the sheet |
+| `item` | Normalised product name |
+| `item_as_written` | The handwriting, as read |
+| `quantity` | Quantity written |
+| `unit_price_stated` | Unit price written. Blank when the rep wrote no unit price |
+| `amount` | Line total written, as a number, for sums |
+| `written` | The sum as it appears on paper, e.g. `2 x 5,000 = 10,000`, `3,000 [overwritten]` |
+| `currency` | `NGN` |
+| `prokip_invoice` | Invoice in Prokip, as `INV-nnnn`. Blank when the row is not in Prokip |
+| `prokip_date` | Invoice date in Prokip |
+| `prokip_location` | Invoice stock location in Prokip. Compares with `location` |
+| `prokip_item` | Product label used on the invoice. Often differs from `item` |
+| `prokip_sku` | SKU used on the invoice |
+| `prokip_invoice_status` | `Paid` or `Unpaid`. Blank means the comparison block has no status |
+| `prokip_match_status` | How the row stands in Prokip, see below |
+| `note` | How the row was read and why the match was made. Empty when nothing needed a note |
+| `question` | An open doubt that waits for the user. Empty when there is none |
 
-Update the JSON and the CSV together when a reading is confirmed. They must agree.
+`Extra goods/` CSVs add a last column, `source_store`: the store that wrote the
+sheet, since those photos come from Tanke or Unilorin.
+
+`prokip_match_status` values:
+
+| Value | Meaning |
+|---|---|
+| `recorded` | In Prokip on the invoice in `prokip_invoice`, same location |
+| `recorded_cross_location` | In Prokip, but on an Extra Goods invoice |
+| `recorded_after_alarm` | In Prokip after the user settled a Special Goods alarm |
+| `recorded_balance` | In Prokip as part of a balance payment |
+| `matched` | Found on an existing invoice, amount agrees |
+| `matched_cross_location` | Found on an existing Extra Goods invoice |
+| `matched_combined` | Shares one invoice line with another row |
+| `matched_amount_difference` | Found, but the invoice amount differs from the sheet |
+| `matched_combined_amount_difference` | Both of the two cases above |
+| `pending_upload` | Confirmed sale, not in Prokip yet. The `prokip_*` columns are blank |
+| `pending_stock` | Confirmed sale, not in Prokip, the item has no stock |
+
+Read the status as one of two groups: a status that starts with `matched` or
+`recorded` means the money is in Prokip. A status that starts with `pending`
+means it is not. Rows of the second group are also in `pending-prokip-sales.csv`.
+
+Sorting and totals:
+
+- Rows are in source order, `record_number` goes 1, 2, 3 and never repeats.
+- When one sale date needs two photos, the second file continues the numbering.
+  `Unilorin/2026-12-02-sales.csv` holds rows 1 to 3 and
+  `Unilorin/2026-12-02-WA0005-sales.csv` holds rows 4 to 11 of the same sheet.
+- The sum of `amount` equals `summary.written_total` in the JSON for the same
+  photo. A cross-check script that reads both finds no gap.
+
+`python3 rebuild_csv.py` writes all CSVs again from the JSONs, in this format.
+Run it after you change a JSON, then check the picture against the changed row.
+The files use CRLF line endings. Keep them.
 
 ## Pending list
 
 `pending-prokip-sales.csv` at the repo root lists every confirmed sale that is not
 in Prokip yet, including sales of products that must be added to Prokip first.
+It points at rows that are `pending_*` in a record CSV, so the archived photo and
+the pending work stay linked.
 
 ```
 sale_date, source_location, source_image, record_number, item, quantity,
@@ -134,9 +190,12 @@ amount, currency, status, reason
 ```
 
 - One row per source photo and row. Do not add a second entry for the same row.
+- `status` copies the `prokip_match_status` of the record row.
 - When the sale is posted, put the invoice in the extraction and delete the
   pending row.
-- `status: alarm` means the row waits for the user, not for stock. Keep it.
+- `status: alarm` marks a row that waits for the user, not for stock. Keep it.
+  A row with a Special Goods alarm stays on its record until the user confirms
+  the fix, and is not listed here.
 
 ## Recording sales in Prokip
 
@@ -199,7 +258,8 @@ for the login, or set the two environment variables.
 ## State at the last commit
 
 - Photos and records from 1 to 15 December 2026 for all four stores. Every photo
-  in the four store folders has an extraction record.
+  is extracted and sits in its store `Archive/` folder, also the photos that
+  still carry pending rows: 47 photos, 47 records, 47 CSVs.
 - 5 rows still pending, see `pending-prokip-sales.csv`:
   - Tanke 14 December rows 5 and 9. The user asked on 15 December 2026 to keep
     both pending for the picture date. Row 5 is the unclear `Paper Air freshener`

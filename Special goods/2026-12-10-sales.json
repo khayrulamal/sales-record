@@ -6,12 +6,21 @@
   "summary": {
     "sale_lines": 1,
     "units": 1,
-    "written_total": 17000
+    "written_total": 17000,
+    "recorded_lines": 1,
+    "recorded_amount": 17000,
+    "pending_lines": 0,
+    "pending_amount": 0
   },
   "prokip_comparison": {
     "checked_from": "2026-12-10",
     "checked_through": "2026-12-10",
-    "checked_locations": ["Tanke", "Extra Goods (Both Locations)", "Unilorin", "Special Goods"],
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
     "invoices": {
       "1698": {
         "location": "Special Goods",
@@ -28,7 +37,12 @@
     ]
   },
   "source_margin_notes": [
-    {"rows": [1], "written": "Moniepoint"}
+    {
+      "rows": [
+        1
+      ],
+      "written": "Moniepoint"
+    }
   ],
   "records": [
     {
@@ -44,7 +58,12 @@
       "written": "17,000",
       "note": null,
       "question": null,
-      "prokip_match": {"invoice": "1698", "item": "Oud Al Layl 100ML", "sku": "5723801", "status": "recorded"}
+      "prokip_match": {
+        "invoice": "1698",
+        "item": "Oud Al Layl 100ML",
+        "sku": "5723801",
+        "status": "recorded"
+      }
     }
   ]
 }

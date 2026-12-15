@@ -6,12 +6,21 @@
   "summary": {
     "sale_lines": 4,
     "units": 6,
-    "written_total": 30000
+    "written_total": 30000,
+    "recorded_lines": 4,
+    "recorded_amount": 30000,
+    "pending_lines": 0,
+    "pending_amount": 0
   },
   "prokip_comparison": {
     "checked_from": "2026-12-10",
     "checked_through": "2026-12-10",
-    "checked_locations": ["Tanke", "Extra Goods (Both Locations)", "Unilorin", "Special Goods"],
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
     "invoices": {
       "1697": {
         "location": "Tanke",
@@ -60,8 +69,18 @@
     ]
   },
   "source_margin_notes": [
-    {"rows": [1], "written": "Moniepoint"},
-    {"rows": [2], "written": "Moniepoint"}
+    {
+      "rows": [
+        1
+      ],
+      "written": "Moniepoint"
+    },
+    {
+      "rows": [
+        2
+      ],
+      "written": "Moniepoint"
+    }
   ],
   "records": [
     {
@@ -77,7 +96,12 @@
       "written": "7,000",
       "note": null,
       "question": null,
-      "prokip_match": {"invoice": "1697", "item": "STORM ELIXIR SPRAY", "sku": "4269191", "status": "recorded"}
+      "prokip_match": {
+        "invoice": "1697",
+        "item": "STORM ELIXIR SPRAY",
+        "sku": "4269191",
+        "status": "recorded"
+      }
     },
     {
       "record_number": 2,
@@ -92,7 +116,12 @@
       "written": "14,000 [leading digits overwritten]",
       "note": "The corrected total reads 14,000, consistent with the written 2 × 7,000.",
       "question": null,
-      "prokip_match": {"invoice": "1699", "item": "Nedens Diffuser", "sku": "5604534", "status": "recorded_cross_location"}
+      "prokip_match": {
+        "invoice": "1699",
+        "item": "Nedens Diffuser",
+        "sku": "5604534",
+        "status": "recorded_cross_location"
+      }
     },
     {
       "record_number": 3,
@@ -107,7 +136,12 @@
       "written": "8,000",
       "note": "Before this sale, SKU 5604543 was most recently sold on 24 July 2026 (invoice #1223), compared with 23 July 2026 (invoice #1217) for SKU 5871688. The last recorded purchases were 10 December 2026 (PO2026/0284) and 5 May 2026 (PO2026/0178), respectively.",
       "question": null,
-      "prokip_match": {"invoice": "1700", "item": "Ikeda 60ml", "sku": "5604543", "status": "recorded_cross_location"}
+      "prokip_match": {
+        "invoice": "1700",
+        "item": "Ikeda 60ml",
+        "sku": "5604543",
+        "status": "recorded_cross_location"
+      }
     },
     {
       "record_number": 4,
@@ -122,7 +156,12 @@
       "written": "1,000",
       "note": "The user confirmed that Paper Air freshner is AER Air Freshner in Prokip.",
       "question": null,
-      "prokip_match": {"invoice": "1701", "item": "AER Air Freshner", "sku": "5991607", "status": "recorded"}
+      "prokip_match": {
+        "invoice": "1701",
+        "item": "AER Air Freshner",
+        "sku": "5991607",
+        "status": "recorded"
+      }
     }
   ]
 }

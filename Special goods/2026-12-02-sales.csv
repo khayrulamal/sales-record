@@ -1,3 +1,3 @@
-location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_match_status,note,question
-Special goods,IMG-20261202-WA0005.jpg,1,2026-12-02,Wednesday,Khamrah Black 100 ml,Khamrah Black 100ml,1,,36000,"36,000",NGN,1674,2026-12-02,Special Goods,Khamrah Black100ML,5723803,matched,,
-Special goods,IMG-20261202-WA0005.jpg,2,2026-12-02,Wednesday,Asad Black 100 ml (Lattafa),Asad Black Lattafa 100ml,1,,26000,"26,000",NGN,1674,2026-12-02,Special Goods,Asad Black 100ML,5723778,matched,,
+location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_invoice_status,prokip_match_status,note,question
+Special goods,IMG-20261202-WA0005.jpg,1,2026-12-02,Wednesday,Khamrah Black 100 ml,Khamrah Black 100ml,1,,36000,"36,000",NGN,INV-1674,2026-12-02,Special Goods,Khamrah Black100ML,5723803,Paid,matched,,
+Special goods,IMG-20261202-WA0005.jpg,2,2026-12-02,Wednesday,Asad Black 100 ml (Lattafa),Asad Black Lattafa 100ml,1,,26000,"26,000",NGN,INV-1674,2026-12-02,Special Goods,Asad Black 100ML,5723778,Paid,matched,,

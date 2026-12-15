@@ -1,3 +1,3 @@
-location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_match_status,note,question,source_store
-Extra goods,IMG-20261202-WA0004.jpg,1,2026-12-02,Wednesday,Zabeeb (big size),Zabeb big size,1,,2500,"2,500",NGN,1675,2026-12-02,Extra Goods (Both Locations),Zabeeb big,5604505,matched_cross_location,,,Tanke
-Extra goods,IMG-20261202-WA0004.jpg,2,2026-12-02,Wednesday,Undiluted oil 3 ml,Undiluted oil 3ml,1,,450,450,NGN,1675,2026-12-02,Extra Goods (Both Locations),Filled oil 3ml,5604510,matched_cross_location,,,Tanke
+location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_invoice_status,prokip_match_status,note,question,source_store
+Extra goods,IMG-20261202-WA0004.jpg,1,2026-12-02,Wednesday,Zabeeb (big size),Zabeb big size,1,,2500,"2,500",NGN,INV-1675,2026-12-02,Extra Goods (Both Locations),Zabeeb big,5604505,Paid,matched_cross_location,,,Tanke
+Extra goods,IMG-20261202-WA0004.jpg,2,2026-12-02,Wednesday,Undiluted oil 3 ml,Undiluted oil 3ml,1,,450,450,NGN,INV-1675,2026-12-02,Extra Goods (Both Locations),Filled oil 3ml,5604510,Paid,matched_cross_location,,,Tanke

@@ -1,2 +1,2 @@
-location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_match_status,note,question
-Special goods,IMG-20261207-WA0009.jpg,1,2026-12-07,Monday,Oud Noir 100 ml (Khadlaj),Oud Noir Khadlaj 100ml,1,,25000,"25,000",NGN,1694,2026-12-07,Special Goods,Oud Noir Khadlaj 100ML,5723807,matched,,
+location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_invoice_status,prokip_match_status,note,question
+Special goods,IMG-20261207-WA0009.jpg,1,2026-12-07,Monday,Oud Noir 100 ml (Khadlaj),Oud Noir Khadlaj 100ml,1,,25000,"25,000",NGN,INV-1694,2026-12-07,Special Goods,Oud Noir Khadlaj 100ML,5723807,Paid,matched,,

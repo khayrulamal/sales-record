@@ -6,7 +6,11 @@
   "summary": {
     "sale_lines": 1,
     "units": 1,
-    "written_total": 1000
+    "written_total": 1000,
+    "recorded_lines": 1,
+    "recorded_amount": 1000,
+    "pending_lines": 0,
+    "pending_amount": 0
   },
   "prokip_comparison": {
     "checked_from": "2026-12-11",

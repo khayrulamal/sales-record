@@ -10,9 +10,7 @@
     "recorded_lines": 1,
     "recorded_amount": 43000,
     "pending_lines": 0,
-    "pending_amount": 0,
-    "pending": 0,
-    "alarm_lines": 1
+    "pending_amount": 0
   },
   "prokip_comparison": {
     "checked_from": "2026-12-13",

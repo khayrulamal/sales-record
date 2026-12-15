@@ -1,2 +1,2 @@
-location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_match_status,note,question
-Unilorin,IMG-20261206-WA0005.jpg,1,2026-12-06,Sunday,Citadel of the Believer (small),Citader of beliver small,1,,1000,1000,NGN,1689,2026-12-06,Unilorin,CITADEL OF THE BELIEVER SMALL,4298474,matched,The 1 in the ML column is a count.,
+location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_invoice_status,prokip_match_status,note,question
+Unilorin,IMG-20261206-WA0005.jpg,1,2026-12-06,Sunday,Citadel of the Believer (small),Citader of beliver small,1,,1000,1000,NGN,INV-1689,2026-12-06,Unilorin,CITADEL OF THE BELIEVER SMALL,4298474,Paid,matched,The 1 in the ML column is a count.,
