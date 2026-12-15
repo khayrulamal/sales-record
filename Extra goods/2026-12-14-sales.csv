@@ -1,0 +1,3 @@
+location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_match_status,note,question
+Extra goods,IMG-20261214-WA0003.jpg,1,2026-12-14,Monday,Undiluted oil 6 ml,Undiluted oil 6ml,1,,1500,1500,NGN,INV-1737,2026-12-14,Extra Goods (Both Locations),Filled oil 6ml,5604511,recorded,Posted on INV-1737 as Filled oil 6ml. This is the approved alias confirmed on 6 December 2026.,
+Extra goods,IMG-20261214-WA0003.jpg,2,2026-12-14,Monday,Humrah,Humrah,1,,5000,"5,000",NGN,INV-1737,2026-12-14,Extra Goods (Both Locations),Humra,6397583,recorded,Posted on INV-1737 as Humra. The sheet gives no size. The written Humrah is kept as the item name.,

@@ -1,0 +1,102 @@
+{
+  "source_image": "IMG-20261214-WA0003.jpg",
+  "date_as_written": "14th Dec, Monday",
+  "location": "Extra goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 2,
+    "units": 2,
+    "written_total": 6500,
+    "recorded_lines": 2,
+    "recorded_amount": 6500,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-14",
+    "checked_through": "2026-12-15",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Tanke"
+    ],
+    "invoices": {
+      "INV-1737": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-14",
+        "time_as_displayed": "19:35",
+        "status": "Paid",
+        "amount": 6500,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/preview/74129566",
+        "payment_method": "Other",
+        "note": "Already posted before this run and holds both rows of IMG-20261214-WA0003.jpg: Filled oil 6ml 1,500 and Humra 5,000. The total matches the written 6,500, so no new invoice was made."
+      }
+    },
+    "notes": [
+      "Both lines of this photo are already recorded on INV-1737. This extraction was written from the photo after the invoice check.",
+      "Undiluted oil 6 ml is the approved Tanke wording for the Extra Goods item Filled oil 6ml.",
+      "Extra goods photos come from Tanke. Extra Goods was checked first, as the rule requires."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "written": "moniepoint / mode column",
+      "note": "The right hand column is the payment mode. Row 1 reads moniepoint, row 2 reads Moniepoint with a customer name above it."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "written": "Umm Faizan (tentative reading)",
+      "note": "Name written above the payment mode on row 2. The reading is unsure."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-14",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Undiluted oil 6ml",
+      "item": "Undiluted oil 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1500,
+      "written": "1500",
+      "note": "Posted on INV-1737 as Filled oil 6ml. This is the approved alias confirmed on 6 December 2026.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1737",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Filled oil 6ml",
+        "sku": "5604511",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-14",
+      "weekday": "Monday",
+      "name": "Umm Faizan (margin note, uncertain)",
+      "item_as_written": "Humrah",
+      "item": "Humrah",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5,000",
+      "note": "Posted on INV-1737 as Humra. The sheet gives no size. The written Humrah is kept as the item name.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1737",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Humra",
+        "sku": "6397583",
+        "status": "recorded"
+      }
+    }
+  ]
+}

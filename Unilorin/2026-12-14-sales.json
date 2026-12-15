@@ -1,0 +1,73 @@
+{
+  "source_image": "IMG-20261215-WA0000.jpg",
+  "date_as_written": "14 - 12 - 2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "source_date_note": "The photo was taken on 15 December 2026. The sheet is dated 14-12-2026, so the record keeps the written sale date.",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 5500,
+    "recorded_lines": 1,
+    "recorded_amount": 5500,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-14",
+    "checked_through": "2026-12-15",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)"
+    ],
+    "invoices": {
+      "INV-1739": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-14",
+        "time_as_displayed": "21:25",
+        "status": "Paid",
+        "amount": 5500,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74170850",
+        "payment_method": "Other",
+        "note": "Posted on 15 December 2026 for row 1 of IMG-20261215-WA0000.jpg. The Transfer MP column is Moniepoint, saved in the payment note."
+      }
+    },
+    "notes": [
+      "No Unilorin invoice existed for 14 or 15 December before this run.",
+      "The sheet has a Transfer column with MP and a Cash column that is struck out, so the payment was a Moniepoint transfer."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "MP (Transfer column); Cash struck out",
+      "note": "Payment method only. Prokip payment is Other with MP in the note."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-14",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Shamokey summer scent 25mL",
+      "item": "Summer Scent 25 ml",
+      "quantity": 1,
+      "unit_price_stated": 5500,
+      "amount": 5500,
+      "written": "5500",
+      "note": "Posted on INV-1739. The sheet writes Shamokey with summer scent above it and 25mL in the QTY column. The Unilorin listing SUMMER SCENT 25ML matches the size; the same generic label was used on 8 December for a Hayaati Summer Scent row. The listing price is 4,500 and the written 5,500 was recorded. Payment was Transfer MP (Moniepoint) and the cash column is struck out.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1739",
+        "location": "Unilorin",
+        "item": "SUMMER SCENT 25ML",
+        "sku": "4298698",
+        "status": "recorded"
+      }
+    }
+  ]
+}
