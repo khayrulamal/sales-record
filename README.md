@@ -199,10 +199,16 @@ for the login, or set the two environment variables.
 - Photos and records from 1 to 15 December 2026 for all four stores. Every photo
   in the four store folders has an extraction record.
 - 5 rows still pending, see `pending-prokip-sales.csv`:
-  - Tanke 14 December rows 3 and 9. Row 3 is `Alvanti Black 100ml` with no Prokip
-    listing, row 9 is `Oud Mood 30ml` with no 30 ml listing.
-  - The Special Goods alarm of 13 December, which waits for the user.
-  - Two Unilorin rows that wait for stock.
-- Highest invoice seen: INV-1739. The 14 December photo of Tanke is split across
-  INV-1736 (27,500) and INV-1738 (15,000).
-- Unrecorded amount: 26,000 on the Tanke 14 December photo, 4,300 on Unilorin.
+  - Tanke 14 December rows 5 and 9. The user asked on 15 December 2026 to keep
+    both pending for the picture date. Row 5 is the unclear `Paper Air freshener`
+    at 1,000; its money still sits on INV-1736 as a second AER line and that line
+    must come off the invoice or be corrected. Row 9 is `Oud Mood 30ml`, which has
+    no 30 ml listing in Tanke.
+  - Two Unilorin rows that wait for stock, one Tanke row (Rayan) that waits for
+    stock.
+- The Special Goods alarm of 13 December stays on its row but is settled in Prokip:
+  the user confirmed it is a Tanke sale and INV-1731 stands. Only the physical
+  Special goods sheet still needs a correction.
+- Highest invoice seen: INV-1740. The 14 December photo of Tanke is split across
+  INV-1736 (27,500), INV-1738 (15,000) and INV-1740 (14,000).
+- Unrecorded amount: 13,000 on the Tanke 14 December photo, 4,300 on Unilorin.

@@ -35,7 +35,8 @@
     },
     "notes": [
       "No Unilorin invoice existed for 14 or 15 December before this run.",
-      "The sheet has a Transfer column with MP and a Cash column that is struck out, so the payment was a Moniepoint transfer."
+      "The sheet has a Transfer column with MP and a Cash column that is struck out, so the payment was a Moniepoint transfer.",
+      "The user confirmed on 15 December 2026 that Shamokey summer scent is recorded as SUMMER SCENT 25ML on Prokip, so the row stays as posted on INV-1739."
     ]
   },
   "source_margin_notes": [
@@ -59,7 +60,7 @@
       "unit_price_stated": 5500,
       "amount": 5500,
       "written": "5500",
-      "note": "Posted on INV-1739. The sheet writes Shamokey with summer scent above it and 25mL in the QTY column. The Unilorin listing SUMMER SCENT 25ML matches the size; the same generic label was used on 8 December for a Hayaati Summer Scent row. The listing price is 4,500 and the written 5,500 was recorded. Payment was Transfer MP (Moniepoint) and the cash column is struck out.",
+      "note": "Posted on INV-1739. The sheet writes Shamokey with summer scent above it and 25mL in the QTY column. The Unilorin listing SUMMER SCENT 25ML matches the size; the same generic label was used on 8 December for a Hayaati Summer Scent row. The listing price is 4,500 and the written 5,500 was recorded. Payment was Transfer MP (Moniepoint) and the cash column is struck out. The user confirmed on 15 December 2026 that Shamokey summer scent is recorded as SUMMER SCENT 25ML on Prokip, so the row stays as posted on INV-1739.",
       "question": null,
       "prokip_match": {
         "invoice": "INV-1739",

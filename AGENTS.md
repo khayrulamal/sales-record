@@ -28,6 +28,8 @@
 ### Approved Prokip product matches
 
 - **Victory Elixir 100 ml:** The generic `Victory 100ml` item (SKU 6764789) is the Victory Elixir item. Use it for written `Victory Elixir` rows and keep the written amount.
+- **Avanti Black 100 ml:** This is the `Avanti for him` item (Tanke SKU 4256653). The user confirmed it on 15 December 2026 for Tanke 14 December row 3. Keep the written amount, even when it is below the listing price.
+- **Shamokey summer scent 25 ml:** This is the `SUMMER SCENT 25ML` item (Unilorin SKU 4298698). The user confirmed it on 15 December 2026. Keep the written amount.
 - **Candy storm spray 250 ml:** This is the `Storm Men/Ladies 250ml` item (SKU 6219534). The written prefix Candy is part of this listing.
 - **Genie 9am Rebel 25 ml:** This is the `Genie O clock` item. Use Tanke SKU 4334117 when the row is in Tanke; Extra Goods SKU 6220690 and Unilorin SKU 4334147 are the same product at those locations.
 - **Fantasy Perfume 50 ml and 55 ml:** Both sizes are recorded under the shared 50 ml item. Treat them as equivalent for matching and retain the actual invoice label, which appears as `Fantacy Perfumes 55ml` on invoice #1681. Report any difference in amount separately.

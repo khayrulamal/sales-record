@@ -8,9 +8,9 @@
     "units": 10,
     "written_total": 68500,
     "recorded_lines": 7,
-    "recorded_amount": 42500,
+    "recorded_amount": 55500,
     "pending_lines": 2,
-    "pending_amount": 26000
+    "pending_amount": 13000
   },
   "prokip_comparison": {
     "checked_from": "2026-12-14",
@@ -41,12 +41,23 @@
         "url": "https://app.prokip.africa/sells/preview/74170699",
         "payment_method": "Other",
         "note": "Posted on 15 December 2026 for row 7 only, Avanti for him 100 ml at 15,000. The photo is split across INV-1736 and INV-1738."
+      },
+      "INV-1740": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-14",
+        "time_as_displayed": "21:45",
+        "status": "Paid",
+        "amount": 14000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74174761",
+        "payment_method": "Other",
+        "note": "Posted on 15 December 2026 for row 3 only, Avanti for him 100 ml at the written 14,000. The user confirmed that Avanti Black 100 ml is the Avanti for him item."
       }
     },
     "notes": [
       "INV-1736 was already in Prokip when this photo was first read. No 14 December Tanke invoice was made in this run for the rows it holds, to avoid duplicate lines.",
-      "Rows 3 and 9 stay pending. Both need a Prokip item decision and are listed in pending-prokip-sales.csv.",
-      "The photo total is 68,500: 27,500 on INV-1736, 15,000 on INV-1738 and 26,000 pending.",
+      "Rows 5 and 9 stay pending and are listed in pending-prokip-sales.csv. The user asked on 15 December 2026 to keep them pending for the picture date.",
+      "The photo total is 68,500: 27,500 on INV-1736, 15,000 on INV-1738, 14,000 on INV-1740, and 13,000 pending. The 13,000 holds row 5 at 1,000, which is still carried as a second AER Air Freshner line on INV-1736, and row 9 at 12,000.",
       "Special Goods was not checked for these rows; no row points to that stock location."
     ]
   },
@@ -130,14 +141,14 @@
       "unit_price_stated": null,
       "amount": 14000,
       "written": "14,000",
-      "note": "Not recorded. Tanke and Extra Goods have no Avanti Black 100 ml listing on 15 December 2026. The confirmed Avanti spelling from the February review applies to this reading.",
-      "question": "Which Prokip item is Avanti Black 100 ml? Tanke has Hayati black 100ml (SKU 5422186, 20,000, stock 2), and Najdia Black, QAED AL FURSAAN BLACK and Musammam Black all have zero stock. The written amount is 14,000.",
+      "note": "Posted on a new Tanke invoice, INV-1740, on 15 December 2026. The user confirmed that the written Avanti Black 100 ml is the Avanti for him item. The listing price is 15,000; the written 14,000 was kept.",
+      "question": null,
       "prokip_match": {
-        "invoice": null,
+        "invoice": "INV-1740",
         "location": "Tanke",
-        "item": null,
-        "sku": null,
-        "status": "pending_upload"
+        "item": "Avanti for him",
+        "sku": "4256653",
+        "status": "recorded"
       }
     },
     {
@@ -172,14 +183,14 @@
       "unit_price_stated": null,
       "amount": 1000,
       "written": "1,000",
-      "note": "Posted on INV-1736 as a second AER Air Freshner at 1,000. The first word is unclear and no listing named Paper air freshener exists in Tanke or Extra Goods. Check this row against the physical stock.",
-      "question": null,
+      "note": "Kept pending by the user on 15 December 2026. The row is still carried on INV-1736 as a second AER Air Freshner line at 1,000, put there before the decision. The first word is unclear and no listing named Paper air freshener exists in Tanke or Extra Goods. The line must be taken off INV-1736 or the item corrected before this row counts as recorded.",
+      "question": "Which Prokip item is the paper air freshener at 1,000? The AER Air Freshner line on INV-1736 belongs to row 4; this second line is still open.",
       "prokip_match": {
         "invoice": "INV-1736",
         "location": "Tanke",
-        "item": "AER Air Freshner",
+        "item": "AER Air Freshner (provisional, to remove or correct)",
         "sku": "5991607",
-        "status": "recorded"
+        "status": "pending_upload"
       }
     },
     {
@@ -256,7 +267,7 @@
       "unit_price_stated": null,
       "amount": 12000,
       "written": "12,000",
-      "note": "Not recorded. Tanke lists only OUD MOOD 50ML (5,000) and OUD MOOD 100ML (30,000). Unilorin has an Oud Mood listing at 25,000, but this is a Tanke sale and must not go to Unilorin.",
+      "note": "Not recorded. The user asked on 15 December 2026 to keep this row pending for the picture date. Tanke lists only OUD MOOD 50ML (5,000) and OUD MOOD 100ML (30,000). Unilorin has an Oud Mood listing at 25,000, but this is a Tanke sale and must not go to Unilorin.",
       "question": "Oud Mood 30 ml Lattafa, written 12,000. No 30 ml listing exists. Is the size a slip for the 50 ml item (SKU 4262565, 5,000) or the 100 ml item (SKU 4262564, 30,000)? The written amount matches neither price.",
       "prokip_match": {
         "invoice": null,
