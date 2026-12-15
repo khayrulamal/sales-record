@@ -39,12 +39,14 @@ Extra goods/
   YYYY-MM-DD-sales.json        extraction record for one photo
   YYYY-MM-DD-sales.csv         same record for spreadsheet review
   IMG-YYYYMMDD-WAmmmm.jpg      the source photo
-  Archive/                     photos whose sales are all recorded in Prokip
+  Archive/                     every photo that has an extraction record
 ```
 
-A store folder holds the photo and its two record files. When the sales on a photo
-are fully recorded, the photo moves to that store's `Archive/`. The record files
-stay in the store folder.
+A store folder holds the record files of its photos. An extracted photo moves to
+that store's `Archive/` at once, so a loose photo in the store folder means "no
+extraction yet". The record files stay in the store folder and name the photo in
+`source_image`. A photo in `Archive/` can still have pending rows: check
+`pending-prokip-sales.csv` and the record before you call a photo done.
 
 ### File naming
 
