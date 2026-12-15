@@ -1,0 +1,80 @@
+{
+  "source_image": "IMG-20261213-WA0001.jpg",
+  "date_as_written": "13th Dec Sunday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 43000,
+    "recorded_lines": 1,
+    "recorded_amount": 43000,
+    "pending_lines": 0,
+    "pending_amount": 0,
+    "pending": 0,
+    "alarm_lines": 1
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-13",
+    "checked_through": "2026-12-14",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin"
+    ],
+    "invoices": {
+      "INV-1731": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-13",
+        "time_as_displayed": "22:05",
+        "status": "Paid",
+        "amount": 43000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74057224",
+        "payment_method": "Other",
+        "note": "Correct final location. The rep wrote the sale in the Special goods record by mistake; the user confirmed on 14 December 2026 that it is a Tanke sale. No reversal is needed."
+      }
+    },
+    "notes": [
+      "Special Goods holds only Musammam Black 100ml. The photo says white, and Musammam white 100ml (SKU 4262515) is stocked only in Tanke.",
+      "The user confirmed on 14 December 2026 that the rep wrote this sale in the Special goods record by mistake and that the sale belongs to Tanke. The alarm stays on the row so the special goods sheet can be corrected in the physical store.",
+      "Records from Special goods photos stay restricted to the Special Goods stock location until the user confirms an issue like this one."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Dautty scent (moniepoint)",
+      "note": "Tentative reading of the right margin. The name is hard to read and may be a customer or shop name. Moniepoint is the payment method."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Musamman white 100ml",
+      "item": "Musammam white 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 43000,
+      "written": "43,000",
+      "note": "Special Goods alarm, kept on the row. The rep wrote this sale on the Special goods sheet by mistake: Special Goods does not stock Musammam white 100ml. The user confirmed on 14 December 2026 that the sale is a Tanke sale and that Tanke invoice INV-1731 is correct. The physical Special Goods sheet must be corrected; the Tanke record stands.",
+      "question": null,
+      "status": "alarm",
+      "prokip_match": {
+        "invoice": "INV-1731",
+        "item": "Musammam white 100ml",
+        "sku": "4262515",
+        "status": "recorded_after_alarm",
+        "location": "Alfawzaan's Store Tanke",
+        "url": "https://app.prokip.africa/sells/preview/74057224",
+        "note": "Tanke invoice confirmed by the user on 14 December 2026 after the alarm. The alarm flag stays on this row."
+      }
+    }
+  ]
+}

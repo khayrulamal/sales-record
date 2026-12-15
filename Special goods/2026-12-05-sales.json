@@ -1,0 +1,67 @@
+{
+  "source_image": "IMG-20261205-WA0005.jpg",
+  "date_as_written": "5th Dec, Saturday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 19000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-05",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Unilorin"
+    ],
+    "invoices": {
+      "1686": {
+        "location": "Special Goods",
+        "date": "2026-12-05",
+        "time_as_displayed": "22:57",
+        "status": "Paid",
+        "amount": 19000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73432475",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "The Prokip invoice shows Cash; Moniepoint is marked in the photo margin."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Leenchi's Scen... / Moniepoint",
+      "note": "The name reading is tentative; its end is unclear."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Ramz Gold 100ml",
+      "item": "Ramz Gold 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 19000,
+      "written": "19,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1686",
+        "item": "Ramz Gold 100ML",
+        "sku": "5723830",
+        "status": "matched"
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "source_image": "IMG-20261205-WA0004.jpg",
+  "date_as_written": "5th Dec, Saturday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 4,
+    "written_total": 9800
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-05",
+    "checked_through": "2026-12-10",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1685": {
+        "location": "Tanke",
+        "date": "2026-12-05",
+        "time_as_displayed": "22:57",
+        "status": "Paid",
+        "amount": 4900,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/73432465"
+      },
+      "1687": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-05",
+        "time_as_displayed": "22:59",
+        "status": "Paid",
+        "amount": 7800,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/73432495"
+      }
+    },
+    "notes": [
+      "Tanke invoice #1685 matches lines 1 and 4, totaling 4900.",
+      "Extra Goods invoice #1687 matches line 2, Desert Genie Body Mist, quantity 1 for 900. The other invoice lines are outside this photo.",
+      "No matching Azhar 24 ml sale for 4000 was found across the four locations. Tanke invoice #1690 records a different Azhar sale: 8 ml for 1600.",
+      "Row 3 was recorded on Tanke invoice INV-1726 on 13 December 2026. The handwritten price is 4,000."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Leemah collection; Moniepoint",
+      "note": "The name is tentative and cut off at the right edge."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "written": "Moniepoint"
+    },
+    {
+      "rows": [
+        3,
+        4
+      ],
+      "written": "Mustopha Basit; Moniepoint",
+      "note": "Bracket links these rows; name spelling is tentative."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Confetti spray 250ml",
+      "item": "Confetti body spray 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3300,
+      "written": "3300",
+      "note": "The Prokip label does not specify a size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1685",
+        "item": "Confetti Body spray",
+        "sku": "4256710",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Genie desert body mist",
+      "item": "Desert Genie Body Mist",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 900,
+      "written": "900",
+      "note": "Found under Extra Goods on invoice #1687.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1687",
+        "item": "Desert Genie Body Mist",
+        "sku": "6220672",
+        "status": "matched_cross_location"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Naseem oil Azhar 24ml",
+      "item": "Azhar 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "The Azhar 8 ml line for 1600 on Tanke invoice #1690 differs in size and amount. Added on 13 December 2026 to a separate Tanke invoice when stock arrived; Prokip did not keep the new line on paid invoice 1685.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1726",
+        "item": "Azhar Nazeem 24Ml new",
+        "sku": "4256659",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Naseem oil Mukhallat 6ml",
+      "item": "Mukhallat 6 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1600,
+      "written": "1600",
+      "note": "The invoice lists 8 ml. The learned Naseem rule treats 6 ml and 8 ml as equivalent for matching; the photo's 6 ml is retained.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1685",
+        "item": "Mukhallat 8ml Naseem",
+        "sku": "4262512",
+        "status": "matched"
+      }
+    }
+  ]
+}

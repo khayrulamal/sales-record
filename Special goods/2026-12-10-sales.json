@@ -1,0 +1,50 @@
+{
+  "source_image": "IMG-20261210-WA0001.jpg",
+  "date_as_written": "10th Dec, Thursday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 17000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-10",
+    "checked_through": "2026-12-10",
+    "checked_locations": ["Tanke", "Extra Goods (Both Locations)", "Unilorin", "Special Goods"],
+    "invoices": {
+      "1698": {
+        "location": "Special Goods",
+        "date": "2026-12-10",
+        "time_as_displayed": "23:34",
+        "status": "Paid",
+        "amount": 17000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73815226"
+      }
+    },
+    "notes": [
+      "Row 1 was recorded and verified on invoice #1698. Prokip shows Other as the payment method and Moniepoint in the payment note."
+    ]
+  },
+  "source_margin_notes": [
+    {"rows": [1], "written": "Moniepoint"}
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Oud Al Layl 100ml",
+      "item": "Oud Al Layl 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 17000,
+      "written": "17,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {"invoice": "1698", "item": "Oud Al Layl 100ML", "sku": "5723801", "status": "recorded"}
+    }
+  ]
+}

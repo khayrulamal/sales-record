@@ -1,0 +1,74 @@
+{
+  "source_image": "IMG-20261206-WA0005.jpg",
+  "date_as_written": "06/12/2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 1000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-06",
+    "checked_through": "2026-12-12",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1689": {
+        "location": "Unilorin",
+        "date": "2026-12-06",
+        "time_as_displayed": "23:37",
+        "status": "Paid",
+        "amount": 1000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73483602",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "The existing invoice is marked paid in Cash; the photograph has entries in its Transfer column."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "Transfer",
+      "written": "M.P"
+    },
+    {
+      "rows": [
+        1
+      ],
+      "column": "Cash",
+      "written": "[crossed out]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Citader of beliver small",
+      "item": "Citadel of the Believer (small)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "The 1 in the ML column is a count.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1689",
+        "item": "CITADEL OF THE BELIEVER SMALL",
+        "sku": "4298474",
+        "status": "matched"
+      }
+    }
+  ]
+}

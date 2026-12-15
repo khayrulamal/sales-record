@@ -1,0 +1,338 @@
+{
+  "source_image": "IMG-20261202-WA0007.jpg",
+  "date_as_written": "01-12-2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 11,
+    "units": 12,
+    "written_total": 46800
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-01",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1676": {
+        "location": "Unilorin",
+        "date": "2026-12-02",
+        "time_as_displayed": "22:59",
+        "status": "Paid",
+        "amount": 46800,
+        "paid": 46800,
+        "remaining": 0,
+        "invoice_lines": 11,
+        "url": "https://app.prokip.africa/sells/73171666",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "Invoice #1676 was dated 2 December, one day after the source photo. It accounts for all 11 sale lines and 12 units. The user confirmed the combined ₦13,000 for rows #8–9; Prokip records ₦8,000 and ₦5,000 respectively.",
+      "The photo marks Transfer. Prokip shows Cash on the paid invoice(s)."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2,
+        4,
+        10,
+        11
+      ],
+      "column": "Transfer",
+      "written": "MP"
+    },
+    {
+      "rows": [
+        3
+      ],
+      "column": "Transfer",
+      "written": "Abu Fawzaan"
+    },
+    {
+      "rows": [
+        5,
+        6
+      ],
+      "column": "Transfer",
+      "written": "13,000 MP"
+    },
+    {
+      "rows": [
+        7
+      ],
+      "column": "Transfer",
+      "written": "Maromatics"
+    },
+    {
+      "rows": [
+        8,
+        9
+      ],
+      "column": "Transfer",
+      "written": "M.P",
+      "note": "The user confirmed that the price cells show a combined ₦13,000 for rows #8–9."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "column": "Cash",
+      "written": "[crossed-out entries]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Riggs London oud 250ml",
+      "item": "Riggs London Oud 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "The shared Riggs spray listing shows RIGGS/CONFETTI; the photo says London Oud 250 ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "RIGGS SPRAY",
+        "sku": "4287162",
+        "status": "matched",
+        "invoice_line_number": 11,
+        "variation": "RIGGS/CONFETTI"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Arabian oud Almas 6ml",
+      "item": "Arabian Oud Almas 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2800,
+      "written": "2800",
+      "note": "The photo says 6 ml. The Unilorin catalog has only the 8 ml listing for Arabian Oud Almas; the price and quantity agree.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "Arabian Oud Almas 8ml",
+        "sku": "4915236",
+        "status": "matched",
+        "invoice_line_number": 10
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Millionaire Surati 6ml x2",
+      "item": "Millionaire Surrati 6 ml",
+      "quantity": 2,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "Prokip uses its generic Surrati 6 ml listing for the two units.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "SURRATI 6ML NEW",
+        "sku": "4298699",
+        "status": "matched",
+        "invoice_line_number": 9
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Pocket perfum Aventus Blue 35ml",
+      "item": "Aventus Blue pocket perfume 35 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "The generic Pencil Perfume listing does not specify the scent or size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "PENCIL PERFUME",
+        "sku": "4298625",
+        "status": "matched",
+        "invoice_line_number": 8
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "24K pour Homme 100ml",
+      "item": "24K Pour Homme 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8000,
+      "written": "8,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "24K 100ML NEW",
+        "sku": "4298393",
+        "status": "matched",
+        "invoice_line_number": 7
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Lovely Naseem 24ml",
+      "item": "Lovely Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "LOVELY NASEEM 24ML",
+        "sku": "4298559",
+        "status": "matched",
+        "invoice_line_number": 6
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Aventos for him 50ml",
+      "item": "Aventos for Him 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 6000,
+      "written": "6,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "Aventos for him 50ml",
+        "sku": "6221055",
+        "status": "matched",
+        "invoice_line_number": 5
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "24K Rogue 100ml",
+      "item": "24K Rogue 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8000,
+      "written": "13,000 [combined for rows #8–9]",
+      "note": "The user confirmed the combined ₦13,000 for rows #8–9. Invoice #1676 allocates ₦8,000 to this row.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "24K ROUGE AND WHITE",
+        "sku": "4298396",
+        "status": "matched",
+        "invoice_line_number": 4,
+        "quantity": 1,
+        "amount": 8000
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Bushra Naseem 24ml",
+      "item": "Bushra Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "13,000 [combined for rows #8–9]",
+      "note": "The user confirmed the combined ₦13,000 for rows #8–9. Invoice #1676 allocates ₦5,000 to this row.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "BUSHRA 24ML NASEEM",
+        "sku": "4298460",
+        "status": "matched",
+        "invoice_line_number": 3,
+        "quantity": 1,
+        "amount": 5000
+      }
+    },
+    {
+      "record_number": 10,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Imani al-misiwak neat",
+      "item": "Imani Al-Miswak",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 500,
+      "written": "500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "SIWAAK PACKAGED",
+        "sku": "4298677",
+        "status": "matched",
+        "invoice_line_number": 2
+      }
+    },
+    {
+      "record_number": 11,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Lamsa Naseem 6ml",
+      "item": "Lamsa Naseem 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2,500",
+      "note": "A mark before the written 6 ml is crossed out. The photo says 6 ml. The Unilorin catalog has only the 8 ml oil listing in the 6–8 ml size range; the price and quantity agree.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1676",
+        "item": "LAMSA NASEEM 8ML",
+        "sku": "4298543",
+        "status": "matched",
+        "invoice_line_number": 1
+      }
+    }
+  ]
+}

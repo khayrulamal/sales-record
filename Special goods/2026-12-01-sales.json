@@ -1,0 +1,68 @@
+{
+  "source_image": "IMG-20261201-WA0004.jpg",
+  "date_as_written": "1st Dec, Tuesday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 13000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-01",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Unilorin",
+      "Alfawzaan's Store Tanke"
+    ],
+    "invoices": {
+      "1672": {
+        "location": "Special Goods",
+        "date": "2026-12-01",
+        "time_as_displayed": "22:38",
+        "status": "Paid",
+        "amount": 13000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73084443",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "The same-day Special Goods invoice lists Alfares 100ml without the handwritten Black qualifier.",
+      "Prokip shows Cash on the existing invoice(s); Moniepoint is written beside some sales in the photo."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Mr Aromatico / Moniepoint",
+      "note": "The name before Moniepoint is a tentative reading."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Al faris black 100ml",
+      "item": "Al Faris Black 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 13000,
+      "written": "13,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1672",
+        "item": "Alfares 100ml",
+        "sku": "6504867",
+        "status": "matched"
+      }
+    }
+  ]
+}

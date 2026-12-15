@@ -1,0 +1,95 @@
+{
+  "source_image": "IMG-20261202-WA0004.jpg",
+  "date_as_written": "2nd Dec, Wednesday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 2,
+    "units": 2,
+    "written_total": 2950
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-02",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1675": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-02",
+        "time_as_displayed": "22:33",
+        "status": "Paid",
+        "amount": 52950,
+        "invoice_lines": 4,
+        "url": "https://app.prokip.africa/sells/73171188",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "Invoice #1675 also includes the separately photographed Tanke Musk Tahara and Digital Quran sales. The invoice shows Cash; Moniepoint is written beside the oil sale."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Abu Fawzaan / Lagos",
+      "note": "The name is partly clipped."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "written": "Ammi… / Moniepoint",
+      "note": "The name is not fully legible."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Zabeb big size",
+      "item": "Zabeeb (big size)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2,500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1675",
+        "item": "Zabeeb big",
+        "sku": "5604505",
+        "status": "matched_cross_location"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Undiluted oil 3ml",
+      "item": "Undiluted oil 3 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 450,
+      "written": "450",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1675",
+        "item": "Filled oil 3ml",
+        "sku": "5604510",
+        "status": "matched_cross_location"
+      }
+    }
+  ]
+}

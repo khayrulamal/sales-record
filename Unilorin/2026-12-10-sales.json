@@ -1,0 +1,131 @@
+{
+  "source_image": "IMG-20261210-WA0005(1).jpg",
+  "date_as_written": "10-12-2026 Thursday",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 3,
+    "units": 3,
+    "written_total": 11100
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-10",
+    "checked_through": "2026-12-12",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1704": {
+        "location": "Unilorin",
+        "date": "2026-12-10",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 11100,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/73815829",
+        "payment_method": "Bank Transfer"
+      }
+    },
+    "notes": [
+      "The verified invoice uses the date on the photo and Bank Transfer from its marked Transfer column. Prokip displays 00:00 because no sale time was written."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "Transfer",
+      "written": "1500 + 100"
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "Transfer",
+      "written": "MP"
+    },
+    {
+      "rows": [
+        3
+      ],
+      "column": "Transfer",
+      "written": "Ibn Hashim",
+      "note": "Tentative name reading."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "column": "Cash",
+      "written": "[crossed out]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Lovely Naseem oil 6ml",
+      "item": "Lovely 6 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1600,
+      "written": "1600",
+      "note": "The source says 6 ml; Unilorin has only the 8 ml listing for this small Naseem oil. Applied the approved 6/8 ml equivalence.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1704",
+        "item": "LOVELY 8ML NASEEM",
+        "sku": "4298558",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Dani Naseem oil 24ml",
+      "item": "Dani 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1704",
+        "item": "Dani 24ml Naseem Oil",
+        "sku": "4386399",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Lamsa 24ml",
+      "item": "Lamsa 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4500,
+      "written": "4,500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1704",
+        "item": "LAMSA 24ML NASEEM",
+        "sku": "4298542",
+        "status": "recorded"
+      }
+    }
+  ]
+}

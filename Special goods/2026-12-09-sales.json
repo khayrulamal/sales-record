@@ -1,0 +1,122 @@
+{
+  "source_image": "IMG-20261211-WA0001.jpg",
+  "date_as_written": "9th Dec, Wednesday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 3,
+    "units": 3,
+    "written_total": 87500
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-09",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Unilorin"
+    ],
+    "invoices": {
+      "INV-1712": {
+        "location": "Special Goods",
+        "date": "2026-12-09",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 87500,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/73817500",
+        "payment_method": "Other"
+      }
+    },
+    "notes": [
+      "Used the handwritten sale date, 9 December; the filename is dated 11 December.",
+      "Prokip payment is Other. Moniepoint is noted for rows #1 and #3; the photo leaves the payment method for row #2 unspecified."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "E... / Moniepoint",
+      "note": "The name is unclear."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "written": "Dainty Scent",
+      "note": "The name reading is tentative."
+    },
+    {
+      "rows": [
+        3
+      ],
+      "written": "Kareemat / Moniepoint",
+      "note": "The name reading is tentative."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Leen Lattafa 100ml",
+      "item": "Leen 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 52000,
+      "written": "52,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1712",
+        "item": "Leen 100ml",
+        "sku": "6724821",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Ramz Silver Lattafa 100ml",
+      "item": "Ramz Silver 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 18000,
+      "written": "18,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1712",
+        "item": "Ramz Silver 100ML",
+        "sku": "5723829",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Hayaati Al malecky Lattafa 100ml",
+      "item": "Hayaati Al Maleky 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 17500,
+      "written": "17,500",
+      "note": "Prokip lists the Lattafa fragrance as Hayati Maleky Blue 100ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1712",
+        "item": "Hayati Maleky Blue 100ml",
+        "sku": "5835451",
+        "status": "recorded"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+location,source_image,record_number,date,weekday,item,item_as_written,quantity,unit_price_stated,amount,written,currency,prokip_invoice,prokip_date,prokip_location,prokip_item,prokip_sku,prokip_match_status,note,question
+Special goods,IMG-20261206-WA0003.jpg,1,2026-12-06,Sunday,Al Faris Arabe gift set,Al faris Arabe gift set,1,,16000,"16,000",NGN,1691,2026-12-07,Special Goods,ALFARES GIFT SET,5824472,matched,The second digit has an overwrite; it reads 6.,

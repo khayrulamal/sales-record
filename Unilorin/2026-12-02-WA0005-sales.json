@@ -1,0 +1,260 @@
+{
+  "source_image": "IMG-20261203-WA0005.jpg",
+  "date_as_written": null,
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 8,
+    "units": 8,
+    "written_total": 74600
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-02",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1677": {
+        "location": "Unilorin",
+        "date": "2026-12-03",
+        "time_as_displayed": "23:29",
+        "status": "Paid",
+        "amount": 83599.8,
+        "paid": 83599.8,
+        "remaining": 0,
+        "invoice_lines": 9,
+        "url": "https://app.prokip.africa/sells/73257176",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "This is the continuation of the 2 December photo IMG-20261203-WA0004.jpg. Invoice #1677, dated 3 December, covers both pages.",
+      "The photo marks Transfer. Prokip shows Cash on the paid invoice(s)."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "column": "Transfer",
+      "written": "MP"
+    },
+    {
+      "rows": [
+        5,
+        6
+      ],
+      "column": "Transfer",
+      "written": "[partly legible names]"
+    },
+    {
+      "rows": [
+        7
+      ],
+      "column": "Transfer",
+      "written": "Abu Fawzaan"
+    },
+    {
+      "rows": [
+        9,
+        10,
+        11
+      ],
+      "column": "Transfer",
+      "written": "Maromatics / 12,100"
+    },
+    {
+      "rows": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "column": "Cash",
+      "written": "[crossed-out entries]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 4,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "24 pour Homme 100ml",
+      "item": "24K Pour Homme 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 7500,
+      "written": "7500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "24K 100ML NEW",
+        "sku": "4298393",
+        "status": "matched",
+        "invoice_line_number": 9
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Daliya Naseem 24ml",
+      "item": "Daliya Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "DALIYA 24ML NASEEM",
+        "sku": "4298480",
+        "status": "matched",
+        "invoice_line_number": 6
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Riggs London Tera (body spray) 250ml",
+      "item": "Riggs London Tera body spray 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "The shared Riggs spray listing shows RIGGS/CONFETTI; the photo says London Tera 250 ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "RIGGS SPRAY",
+        "sku": "4287162",
+        "status": "matched",
+        "invoice_line_number": 5,
+        "variation": "RIGGS/CONFETTI"
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Musamam Lattafa (Black intense) 100ml",
+      "item": "Musammam Black Intense Lattafa 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 45000,
+      "written": "45,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "Musammam Black 100ml",
+        "sku": "6724833",
+        "status": "matched",
+        "invoice_line_number": 4
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "White stick Liberty incense",
+      "item": "Liberty white stick incense",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "Prokip uses a shared incense-stick listing.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "INCENSE STICKS (VIJ,FIR,PS,PIN,MUSK,BAK,AMB,BW,CB,MORE,RB,JF,VHR)",
+        "sku": "4298524",
+        "status": "matched",
+        "invoice_line_number": 3
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Maahir Lattafa body spray 200ml",
+      "item": "Maahir Lattafa body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2600,
+      "written": "2,600",
+      "note": "Prokip groups this with Ramz (#1) and Oud Mood (#2) as LATTAFA 200ML SPRAY. The three handwritten amounts total ₦10,100; the invoice line is ₦10,099.80.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "LATTAFA 200ML SPRAY",
+        "sku": "4298553",
+        "status": "matched_combined_amount_difference",
+        "invoice_line_number": 8,
+        "invoice_line_quantity": 3,
+        "invoice_line_amount": 10099.8
+      }
+    },
+    {
+      "record_number": 10,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "9PM rebel by Afnan 50ml",
+      "item": "9PM Rebel by Afnan 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 7500,
+      "written": "7,500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "9pm Afnan Rebel 50ml",
+        "sku": "5413138",
+        "status": "matched",
+        "invoice_line_number": 2
+      }
+    },
+    {
+      "record_number": 11,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Karis alldays fresh rollon",
+      "item": "Karis All Days Fresh roll-on",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2000,
+      "written": "2000 [trailing mark]",
+      "note": "The invoice label is Kary Roll on. The catalog's Karis Spray is a different product type.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "Kary Roll on",
+        "sku": "5867995",
+        "status": "matched",
+        "invoice_line_number": 1
+      }
+    }
+  ],
+  "source_date_note": "No date is written on this page. Its numbering continues at #4 after the 2 December photo IMG-20261203-WA0004.jpg (#1–3), and the two pages' products are grouped on the same Prokip invoice."
+}

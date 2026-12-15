@@ -1,0 +1,67 @@
+{
+  "source_image": "IMG-20261201-WA0003.jpg",
+  "date_as_written": "1st Dec, Tuesday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 2,
+    "written_total": 3000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-01",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1671": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-01",
+        "time_as_displayed": "22:37",
+        "status": "Paid",
+        "amount": 3000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73084430",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "The photo marks Moniepoint; invoice #1671 shows Cash."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Moniepoint"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "6ml undiluted oil",
+      "item": "Undiluted oil 6 ml",
+      "quantity": 2,
+      "unit_price_stated": 1500,
+      "amount": 3000,
+      "written": "3,000 [overwritten]",
+      "note": "The corrected total reads ₦3,000, consistent with the written 2 × ₦1,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1671",
+        "item": "Filled oil 6ml",
+        "sku": "5604511",
+        "status": "matched_cross_location"
+      }
+    }
+  ]
+}

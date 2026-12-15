@@ -1,0 +1,68 @@
+{
+  "source_image": "IMG-20261206-WA0003.jpg",
+  "date_as_written": "6th Dec, Sunday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 16000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-06",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Unilorin"
+    ],
+    "invoices": {
+      "1691": {
+        "location": "Special Goods",
+        "date": "2026-12-07",
+        "time_as_displayed": "13:31",
+        "status": "Paid",
+        "amount": 16000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73513985",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "The sale is dated 6 December in the photo. Prokip recorded it on 7 December.",
+      "The Prokip invoice shows Cash; Moniepoint is marked in the photo margin."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Scents by Ammie / Moniepoint",
+      "note": "The name spelling is tentative."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Al faris Arabe gift set",
+      "item": "Al Faris Arabe gift set",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 16000,
+      "written": "16,000",
+      "note": "The second digit has an overwrite; it reads 6.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1691",
+        "item": "ALFARES GIFT SET",
+        "sku": "5824472",
+        "status": "matched"
+      }
+    }
+  ]
+}

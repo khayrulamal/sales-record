@@ -1,0 +1,138 @@
+{
+  "source_image": "IMG-20261208-WA0003.jpg",
+  "date_as_written": "8th Dec, Tuesday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 4,
+    "written_total": 35000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-08",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1715": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-08",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 35000,
+        "invoice_lines": 4,
+        "url": "https://app.prokip.africa/sells/73909476",
+        "payment_method": "Other",
+        "sale_note": "Tanke Extra Goods photo IMG-20261208-WA0003.jpg. Row #2: the photo did not specify a cufflinks grade. Recorded as Cufflinks grade 2 as directed."
+      }
+    },
+    "notes": [
+      "The photo does not specify payment methods."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "written": "Gift box",
+      "note": "The words span two lines in the margin."
+    },
+    {
+      "rows": [
+        3,
+        4
+      ],
+      "written": "Abu Fawzaan",
+      "note": "The name spans two lines in the margin."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Cup Prayer Mat",
+      "item": "Cup prayer mat",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 10000,
+      "written": "10,000",
+      "note": "Prokip listed ₦15,000 per unit; the invoice uses the handwritten total of ₦10,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1715",
+        "item": "Cup Prayer Mat",
+        "sku": "5856087",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Cufflinks Button",
+      "item": "Cufflinks button",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": "The photo did not specify a cufflinks grade. The user directed that it be recorded as Cufflinks grade 2.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1715",
+        "item": "Cufflinks grade 2",
+        "sku": "5604526",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Jerrard cap",
+      "item": "Gerrad cap",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": "Gerrad is the previously confirmed cap spelling.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1715",
+        "item": "Gerrard cap",
+        "sku": "5604517",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Al Salah Wrist Watch",
+      "item": "Al Salah wristwatch",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 20000,
+      "written": "20,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1715",
+        "item": "Salah Wrist Watch",
+        "sku": "6764876",
+        "status": "recorded_cross_location"
+      }
+    }
+  ]
+}

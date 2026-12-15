@@ -1,0 +1,88 @@
+{
+  "source_image": "IMG-20261202-WA0005.jpg",
+  "date_as_written": "2nd Dec, Wednesday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 2,
+    "units": 2,
+    "written_total": 62000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-02",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Unilorin"
+    ],
+    "invoices": {
+      "1674": {
+        "location": "Special Goods",
+        "date": "2026-12-02",
+        "time_as_displayed": "22:29",
+        "status": "Paid",
+        "amount": 62000,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/73171098",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "The Prokip invoice shows Cash; Moniepoint is marked in the photo margin."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "written": "Moniepoint / Abd Basit",
+      "note": "The bracket appears to cover both rows; the name reading is tentative."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Khamrah Black 100ml",
+      "item": "Khamrah Black 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 36000,
+      "written": "36,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1674",
+        "item": "Khamrah Black100ML",
+        "sku": "5723803",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Asad Black Lattafa 100ml",
+      "item": "Asad Black 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 26000,
+      "written": "26,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1674",
+        "item": "Asad Black 100ML",
+        "sku": "5723778",
+        "status": "matched"
+      }
+    }
+  ]
+}

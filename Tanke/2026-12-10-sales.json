@@ -1,0 +1,128 @@
+{
+  "source_image": "IMG-20261210-WA0002.jpg",
+  "date_as_written": "10th Dec, Thursday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 6,
+    "written_total": 30000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-10",
+    "checked_through": "2026-12-10",
+    "checked_locations": ["Tanke", "Extra Goods (Both Locations)", "Unilorin", "Special Goods"],
+    "invoices": {
+      "1697": {
+        "location": "Tanke",
+        "date": "2026-12-10",
+        "time_as_displayed": "23:33",
+        "status": "Paid",
+        "amount": 7000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73815225"
+      },
+      "1699": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-10",
+        "time_as_displayed": "23:37",
+        "status": "Paid",
+        "amount": 14000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73815258"
+      },
+      "1700": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-10",
+        "time_as_displayed": "23:50",
+        "status": "Paid",
+        "amount": 8000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73815661"
+      },
+      "1701": {
+        "location": "Tanke",
+        "date": "2026-12-10",
+        "time_as_displayed": "23:50",
+        "status": "Paid",
+        "amount": 1000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73815668"
+      }
+    },
+    "notes": [
+      "Row 1 was recorded and verified under Tanke on invoice #1697.",
+      "Row 2 was recorded and verified under Extra Goods (Both Locations) on invoice #1699; the Tanke diffuser listing had zero stock. The Prokip label does not specify the Vanilla variant or volume.",
+      "Invoices #1697 and #1699 show Other as the payment method and Moniepoint in the payment note.",
+      "Row 3 was recorded and verified under Extra Goods (Both Locations) on invoice #1700. The user selected the most recently sold Ikeda 60ml SKU.",
+      "Row 4 was recorded and verified under Tanke on invoice #1701 after the user confirmed the AER Air Freshner match.",
+      "Invoices #1700 and #1701 show Other as the payment method; the photo does not state how rows 3 and 4 were paid."
+    ]
+  },
+  "source_margin_notes": [
+    {"rows": [1], "written": "Moniepoint"},
+    {"rows": [2], "written": "Moniepoint"}
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Storm Elixir body spray 200ml",
+      "item": "Storm Elixir body spray 200 ml",
+      "quantity": 2,
+      "unit_price_stated": 3500,
+      "amount": 7000,
+      "written": "7,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {"invoice": "1697", "item": "STORM ELIXIR SPRAY", "sku": "4269191", "status": "recorded"}
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Diffuser Nedens reed Vanilla 110ml",
+      "item": "Needens Vanilla reed diffuser 110 ml",
+      "quantity": 2,
+      "unit_price_stated": 7000,
+      "amount": 14000,
+      "written": "14,000 [leading digits overwritten]",
+      "note": "The corrected total reads 14,000, consistent with the written 2 × 7,000.",
+      "question": null,
+      "prokip_match": {"invoice": "1699", "item": "Nedens Diffuser", "sku": "5604534", "status": "recorded_cross_location"}
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Ikeda 60ml A.F",
+      "item": "Ikeda air freshener 60 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8000,
+      "written": "8,000",
+      "note": "Before this sale, SKU 5604543 was most recently sold on 24 July 2026 (invoice #1223), compared with 23 July 2026 (invoice #1217) for SKU 5871688. The last recorded purchases were 10 December 2026 (PO2026/0284) and 5 May 2026 (PO2026/0178), respectively.",
+      "question": null,
+      "prokip_match": {"invoice": "1700", "item": "Ikeda 60ml", "sku": "5604543", "status": "recorded_cross_location"}
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Paper Air freshner",
+      "item": "AER Air Freshner",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": "The user confirmed that Paper Air freshner is AER Air Freshner in Prokip.",
+      "question": null,
+      "prokip_match": {"invoice": "1701", "item": "AER Air Freshner", "sku": "5991607", "status": "recorded"}
+    }
+  ]
+}

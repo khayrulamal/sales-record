@@ -1,0 +1,66 @@
+{
+  "source_image": "IMG-20261211-WA0025.jpg",
+  "date_as_written": "11th Dec, Friday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 1000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-11",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Alfawzaan's Store Tanke",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1714": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-11",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 1000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73907435",
+        "payment_method": "Other"
+      }
+    },
+    "notes": [
+      "Prokip payment is Other; Moniepoint is marked on the photo and saved in the payment note."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Moniepoint"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Genie oil 5ml",
+      "item": "Genie oil 5 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": "Prokip listed ₦1,500 per unit; the invoice uses the handwritten sale price of ₦1,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1714",
+        "item": "Genie oil 5Ml",
+        "sku": "4262426",
+        "status": "recorded"
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "source_image": "IMG-20261205-WA0007.jpg",
+  "date_as_written": "05/12/2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 2,
+    "units": 2,
+    "written_total": 12200
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-05",
+    "checked_through": "2026-12-12",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1688": {
+        "location": "Unilorin",
+        "date": "2026-12-05",
+        "time_as_displayed": "23:04",
+        "status": "Paid",
+        "amount": 7700,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73432583",
+        "payment_method": "Cash"
+      },
+      "INV-1708": {
+        "location": "Special Goods",
+        "date": "2026-12-05",
+        "time_as_displayed": "23:04",
+        "status": "Paid",
+        "amount": 4500,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73815973",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "The user confirmed that row #1 is 24ml FA Oil. The incorrect Be Sugar 24 ml line was removed from Unilorin invoice #1688 and replaced by Special Goods invoice INV-1708. Row #2 remains on invoice #1688.",
+      "Prokip shows both invoices paid in Cash, the method carried over from invoice #1688. The photograph has entries in its Transfer column.",
+      "Special Goods SKU 5838913 first shows six units as Opening Stock on 1 January 2026. No restock purchase was listed."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "Transfer",
+      "written": "Aminat",
+      "note": "Tentative name reading."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "Transfer",
+      "written": "[unclear name]"
+    },
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "Cash",
+      "written": "[crossed out]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Sugar baby oil 24ml",
+      "item": "Sugar Baby oil 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4500,
+      "written": "4,500",
+      "note": "The user confirmed Sugar Baby oil 24 ml uses 24ml FA Oil in Special Goods. The incorrect Be Sugar 24 ml line was removed from invoice #1688.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1708",
+        "item": "24ml FA Oil",
+        "sku": "5838913",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Sugar AMA-FAC 50ml",
+      "item": "Sugar AMA-FAC 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 7700,
+      "written": "7,700",
+      "note": "The corrected amount is also supported by invoice #1688. The source includes AMA-FAC; the invoice label is generic.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1688",
+        "item": "SUGER 50ML",
+        "sku": "4298696",
+        "status": "matched"
+      }
+    }
+  ]
+}

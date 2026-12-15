@@ -1,0 +1,300 @@
+{
+  "source_image": "IMG-20261212-WA0003.jpg",
+  "date_as_written": "12th Dec, Saturday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 10,
+    "units": 10,
+    "written_total": 94800,
+    "recorded_lines": 10,
+    "recorded_amount": 94800,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-12",
+    "checked_through": "2026-12-13",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+                  "INV-1728": {
+                "location": "Alfawzaan's Store Tanke",
+                "date": "2026-12-12",
+                "time_as_displayed": "21:05",
+                "status": "Paid",
+                "amount": 88100,
+                "invoice_lines": 8,
+                "url": "https://app.prokip.africa/sells/74044438",
+                "payment_method": "Other",
+                "note": "Tanke invoice for rows 3, 4, 5, 6, 7, 8 and 10 and the single row of IMG-20261212-WA0002.jpg. It replaced INV-1722 (87,900), which was deleted on 13 December 2026 after the written amounts were corrected."
+            },
+            "INV-1729": {
+                "location": "Extra Goods (Both Locations)",
+                "date": "2026-12-12",
+                "time_as_displayed": "21:10",
+                "status": "Paid",
+                "amount": 10000,
+                "invoice_lines": 1,
+                "url": "https://app.prokip.africa/sells/74044590",
+                "payment_method": "Other",
+                "note": "Row 1. The item is stocked as Desert Supremacy 50ml under Extra Goods."
+            },
+      "INV-1723": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-12",
+        "time_as_displayed": "20:45",
+        "status": "Paid",
+        "amount": 6700,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/74037184",
+        "payment_method": "Other",
+        "note": "Rows 2 and 9 were recorded under Extra Goods because the stock is kept there."
+      }
+    },
+    "notes": [
+      "The source has two 12 December pages for Tanke. Photo IMG-20261212-WA0002.jpg holds the Noor uman row; this photo holds ten rows.",
+                  "Rows 1, 2 and 9 are reported under Extra Goods (Both Locations) even though the photo is from Tanke.",
+            "On 13 December 2026 the shop confirmed the amounts for rows 7 and 8 as 3,400 and 3,200, and the names for rows 1 and 6 as Desert Supremacy 50ml and Musammam Black 100ml.",
+            "All ten rows are now recorded: rows 2 and 9 on INV-1723, row 1 on INV-1729, and the rest on INV-1728."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Moniepoint"
+    },
+    {
+      "rows": [
+        4
+      ],
+      "written": "Moniepoint"
+    },
+    {
+      "rows": [
+        8
+      ],
+      "written": "A.A"
+    },
+    {
+      "rows": [
+        9
+      ],
+      "written": "perfume"
+    },
+    {
+      "rows": [
+        10
+      ],
+      "written": "Moniepoint"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Supremacy collector's edition 50ml",
+      "item": "Desert Supremacy 50 ml",
+      "quantity": 1,
+      "unit_price_stated": 10000,
+      "amount": 10000,
+      "written": "10,000",
+      "note": "Confirmed on 13 December 2026 as Desert Supremacy 50ml, which is stocked under Extra Goods (Both Locations). Recorded on Extra Goods invoice INV-1729.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1729",
+        "item": "Desert Supremacy 50ml",
+        "sku": "6220680",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Nedens Reed diffuser 110ml",
+      "item": "Nedens reed diffuser 110 ml",
+      "quantity": 1,
+      "unit_price_stated": 5800,
+      "amount": 5800,
+      "written": "5,800",
+      "note": "Recorded under Extra Goods (Both Locations), where Nedens Diffuser 110ml is stocked. Written amount 5,800; the listing price is 6,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1723",
+        "item": "Nedens Diffuser",
+        "sku": "5604534",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Hayaaty official crystal 30ml",
+      "item": "Hayaati Official Crystal Series 30 ml",
+      "quantity": 1,
+      "unit_price_stated": 5200,
+      "amount": 5200,
+      "written": "5,200",
+      "note": "The Tanke listing price is 5,500. Recorded the written amount 5,200.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1728",
+        "item": "Hayaati Official Crystal Series",
+        "sku": "4751241",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Imagination Body spray 200ml",
+      "item": "Imagination body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": 3200,
+      "amount": 3200,
+      "written": "3,200",
+      "note": "The Tanke listing price is 2,500. Recorded the written amount 3,200.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1728",
+        "item": "Imagination Spray",
+        "sku": "6764859",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Naseem Be sugar 24ml",
+      "item": "Be Sugar 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": 4000,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "The Tanke listing price is 5,000. Recorded the written amount 4,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1728",
+        "item": "Be Sugar 24Ml Naseem",
+        "sku": "4256672",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Osamaan Black 100ml",
+      "item": "Musammam Black 100 ml",
+      "quantity": 1,
+      "unit_price_stated": 58000,
+      "amount": 58000,
+      "written": "58,000",
+      "note": "Confirmed on 13 December 2026 as Musammam Black 100ml. The Tanke listing price is 50,000; the written amount 58,000 was recorded on INV-1728.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1728",
+        "item": "Musammam Black 100ml",
+        "sku": "6764768",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Summer Scents 25ml",
+      "item": "Summer Scents 25 ml",
+      "quantity": 1,
+      "unit_price_stated": 3400,
+      "amount": 3400,
+      "written": "3,400",
+      "note": "The amount was first read as 32,400. The shop confirmed 3,400 on 13 December 2026. The Tanke listing price is 4,500. Recorded on INV-1728.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1728",
+        "item": "SUMMER SCENTS 25ML",
+        "sku": "4269197",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Lattafa spray 200ml",
+      "item": "Lattafa spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": 3200,
+      "amount": 3200,
+      "written": "3,200",
+      "note": "The amount was first read as 32,000. The shop confirmed 3,200 on 13 December 2026. The Tanke listing price is 4,500. Recorded on INV-1728.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1728",
+        "item": "Lattafa 200ml Spray Latest",
+        "sku": "4262471",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Genie Desert mist 40ml",
+      "item": "Genie Desert Mist 40 ml",
+      "quantity": 1,
+      "unit_price_stated": 900,
+      "amount": 900,
+      "written": "900",
+      "note": "Recorded under Extra Goods (Both Locations) as Desert Genie Body Mist; the Tanke listing has no stock. The listing price is 800.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1723",
+        "item": "Desert Genie Body Mist",
+        "sku": "6220672",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 10,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Tag Roll on 50ml",
+      "item": "Tag roll-on 50 ml",
+      "quantity": 1,
+      "unit_price_stated": 1100,
+      "amount": 1100,
+      "written": "1,100",
+      "note": "The Tanke listing price is 1,500. Recorded the written amount 1,100.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1728",
+        "item": "TAG ROLL ON",
+        "sku": "4269201",
+        "status": "recorded"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "source_image": "IMG-20261212-WA0002.jpg",
+  "date_as_written": "12th Dec, Saturday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 10000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-12",
+    "checked_through": "2026-12-13",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1728": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-12",
+        "time_as_displayed": "21:05",
+        "status": "Paid",
+        "amount": 88100,
+        "invoice_lines": 8,
+        "url": "https://app.prokip.africa/sells/74044438",
+        "note": "One Tanke invoice for both 12 December pages (this photo and IMG-20261212-WA0003.jpg). It replaced INV-1722, which was deleted on 13 December 2026 after the photo amounts were confirmed."
+      }
+    },
+    "notes": [
+      "Row 1 was recorded on Tanke invoice INV-1728 on 13 December 2026 with the handwritten price of 10,000. INV-1728 replaced INV-1722.",
+      "The item is written Noor uman; Prokip has Noor Iman 100ml at 10,000."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Moniepoint"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Noor uman",
+      "item": "Noor Iman 100 ml",
+      "quantity": 1,
+      "unit_price_stated": 10000,
+      "amount": 10000,
+      "written": "10,000",
+      "note": "Written Noor uman; matched to the Prokip listing Noor Iman 100ml (price 10,000).",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1728",
+        "item": "Noor Iman 100ml",
+        "sku": "6764801",
+        "status": "recorded"
+      }
+    }
+  ]
+}

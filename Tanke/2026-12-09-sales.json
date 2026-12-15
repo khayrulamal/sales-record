@@ -1,0 +1,432 @@
+{
+  "source_image": "IMG-20261211-WA0000.jpg",
+  "date_as_written": "9th Dec, Wednesday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 16,
+    "units": 20,
+    "written_total": 127900
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-09",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1710": {
+        "location": "Tanke",
+        "date": "2026-12-09",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 43400,
+        "invoice_lines": 9,
+        "url": "https://app.prokip.africa/sells/73816068",
+        "payment_method": "Other"
+      },
+      "INV-1711": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-09",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 73000,
+        "invoice_lines": 5,
+        "url": "https://app.prokip.africa/sells/73816070",
+        "payment_method": "Other"
+      },
+      "INV-1733": {
+        "location": "Tanke",
+        "date": "2026-12-09",
+        "time_as_displayed": "00:05",
+        "status": "Paid",
+        "amount": 8000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74070526",
+        "payment_method": "Other"
+      },
+      "INV-1735": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-09",
+        "time_as_displayed": "00:10",
+        "status": "Paid",
+        "amount": 3500,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74075379",
+        "payment_method": "Other",
+        "note": "Row 11 of IMG-20261211-WA0000.jpg, posted on 14 December 2026 once the user confirmed the match."
+      }
+    },
+    "notes": [
+      "The handwritten date is 9 December; the filename is dated 11 December. The matching product SKUs for the Nedens 110 ml and Ikeda 60 ml were also used on 10 December, with different quantities on invoices #1699 and #1700.",
+      "Prokip uses the handwritten date. Payment is recorded as Other; Moniepoint was copied into the payment note where written in the source."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Aromatique / Moniepoint",
+      "note": "First word reading is tentative."
+    },
+    {
+      "rows": [
+        2,
+        3
+      ],
+      "written": "Gift / Abu Fawzaan",
+      "note": "Bracketed margin note; reading is tentative."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "written": "Yidi road / Abu Fawzaan",
+      "note": "First part is tentative."
+    },
+    {
+      "rows": [
+        5,
+        12,
+        15
+      ],
+      "written": "Moniepoint"
+    },
+    {
+      "rows": [
+        13
+      ],
+      "written": "Doyin Scent",
+      "note": "Name reading is tentative."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Victory Perfume",
+      "item": "Victory perfume",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8000,
+      "written": "8,000",
+      "note": "The photo does not specify a size for this generic Victory perfume line; Tanke's catalog label is Victory 100ml. Its first recorded purchase was on 10 December (PO2026/0283).",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1710",
+        "item": "Victory 100ml",
+        "sku": "6764789",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Tag roll on",
+      "item": "Tag roll-on",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1500,
+      "written": "1500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1710",
+        "item": "TAG ROLL ON",
+        "sku": "4269201",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Lasgidi mist 100ml",
+      "item": "Lasgidi mist 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1600,
+      "written": "1600",
+      "note": "The Tanke listing is Lasgidi Mist Newest; it does not specify the written size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1710",
+        "item": "Lasgidi Mist Newest",
+        "sku": "4262470",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Ikeda AF big size 120ml",
+      "item": "Ikeda air freshener 120 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 12000,
+      "written": "12,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1711",
+        "item": "Ikeda 120ml",
+        "sku": "5604542",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Nivea Men Anti-perspirant Spray 200ml",
+      "item": "Nivea Men antiperspirant spray 200 ml",
+      "quantity": 2,
+      "unit_price_stated": 5000,
+      "amount": 10000,
+      "written": "10,000",
+      "note": "The Tanke Nivea Spray B label omits Men, antiperspirant, and the written size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1710",
+        "item": "Nivea Spray B",
+        "sku": "4262537",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Nedens reed diffuser 110ml",
+      "item": "Needens reed diffuser 110 ml",
+      "quantity": 3,
+      "unit_price_stated": 7000,
+      "amount": 21000,
+      "written": "21,000",
+      "note": "The written quantity is overwritten; 3 × 7,000 agrees with 21,000. The Extra Goods label Nedens Diffuser omits the written size; this is the same SKU used for the 10 December 110 ml sale. The Tanke diffuser listings had zero stock.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1711",
+        "item": "Nedens Diffuser",
+        "sku": "5604534",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Nedens 525ml diffuser",
+      "item": "Needens diffuser 525 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 20000,
+      "written": "20,000",
+      "note": "The 525 ml listing is in Extra Goods; its first stock entry was on 10 December (PO2026/0284).",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1711",
+        "item": "Neden Diffuser 525ml Big",
+        "sku": "6764873",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "O/C Hayaati black 30ml",
+      "item": "Official Crystal (O/C) Hayaati Black 30 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 6500,
+      "written": "6,500",
+      "note": "O/C stands for Official Crystal. The catalog uses a series label and omits Black and the written size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1710",
+        "item": "Hayaati Official Crystal Series",
+        "sku": "4751241",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Ikeda 60ml Air freshner",
+      "item": "Ikeda air freshener 60 ml",
+      "quantity": 2,
+      "unit_price_stated": 8000,
+      "amount": 16000,
+      "written": "16,000",
+      "note": "Used Extra Goods SKU 5604543, the same Ikeda 60 ml listing previously selected by the user for the 10 December photo.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1711",
+        "item": "Ikeda 60ml",
+        "sku": "5604543",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 10,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Lube oil fun time",
+      "item": "Funtime lube oil",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1711",
+        "item": "Funtime Lube",
+        "sku": "6220738",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 11,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Genie 9am rebel 25ml",
+      "item": "Genie 9am Rebel 25 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3500,
+      "written": "3500",
+      "note": "The user confirmed on 14 December 2026 that the written Genie 9am Rebel 25ml is the Prokip item Genie O clock (SKU 4334117). Posted at the written 3,500, below the 5,000 listing price.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1735",
+        "item": "Genie O clock",
+        "sku": "4334117",
+        "status": "recorded",
+        "url": "https://app.prokip.africa/sells/preview/74075379"
+      }
+    },
+    {
+      "record_number": 12,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Victory Elixir 100ml",
+      "item": "Victory Elixir 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8000,
+      "written": "8,000",
+      "note": "Victory Elixir 100ml is the Tanke Victory 100ml item (SKU 6764789), confirmed by the user on 14 December 2026. The INV-1710 edit did not save, so this line was posted as its own Tanke invoice on the written date.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1733",
+        "item": "Victory 100ml",
+        "sku": "6764789",
+        "status": "recorded",
+        "url": "https://app.prokip.africa/sells/preview/74070526",
+        "note": "Separate invoice because the INV-1710 update did not persist."
+      }
+    },
+    {
+      "record_number": 13,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Riggs 250ml body spray",
+      "item": "Riggs body spray 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3300,
+      "written": "3300",
+      "note": "The Tanke Riggs spray label omits the size; the user confirmed Riggs sprays are 250 ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1710",
+        "item": "RIGGS SPRAY LATEST",
+        "sku": "4269158",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 14,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Black Oud 24ml Naseem",
+      "item": "Black Oud 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1710",
+        "item": "Black Oud Naseem 24Ml",
+        "sku": "4256679",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 15,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "French Coffee 50ml rehab",
+      "item": "French Coffee 50 ml (Al Rehab)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 6000,
+      "written": "6,000",
+      "note": "Used the Tanke French Coffee 50ml Main listing, which matches the written amount and was the most recently sold of the two 50 ml listings.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1710",
+        "item": "French Coffee 50ml Main",
+        "sku": "4334121",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 16,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Nivea Men deep roll on 50ml",
+      "item": "Nivea Men Deep roll-on 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2,500",
+      "note": "The Tanke Nivea Roll on Newest label does not specify Deep or the written size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1710",
+        "item": "Nivea Roll on Newest",
+        "sku": "4262536",
+        "status": "recorded"
+      }
+    }
+  ]
+}

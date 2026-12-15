@@ -1,0 +1,194 @@
+{
+  "source_image": "IMG-20261208-WA0004.jpg",
+  "date_as_written": "8th Dec, Tuesday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 6,
+    "units": 6,
+    "written_total": 22800
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-08",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1709": {
+        "location": "Tanke",
+        "date": "2026-12-08",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 18800,
+        "invoice_lines": 5,
+        "url": "https://app.prokip.africa/sells/73816067",
+        "payment_method": "Other"
+      }
+    },
+    "notes": [
+      "The Karis and Mukhallat entries on invoices #1690 and #1693 already match the 6 and 7 December photos respectively. They are separate sales from those written here.",
+      "Prokip uses the handwritten date. Payment is recorded as Other; Moniepoint was copied into the payment note where written in the source."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "Mode of payment",
+      "written": "Lolly",
+      "note": "Name reading is tentative."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "Mode of payment",
+      "written": "Moniepoint"
+    },
+    {
+      "rows": [
+        3,
+        4
+      ],
+      "column": "Mode of payment",
+      "written": "Abu Fawzaan"
+    },
+    {
+      "rows": [
+        5,
+        6
+      ],
+      "column": "Mode of payment",
+      "written": "Gift box Abu Fawzaan",
+      "note": "Margin wording and row alignment are tentative."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Amani 24ml Naseem oil",
+      "item": "Amani 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Used the Tanke listing explicitly named Amani Nazeem 24Ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1709",
+        "item": "Amani Nazeem 24Ml",
+        "sku": "4256630",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Karis body spray 200ml",
+      "item": "Karis body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3300,
+      "written": "3300",
+      "note": "Prokip's Karis Spray label omits the size; this is the same Tanke SKU as the 6 December Karis 200 ml sale.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1709",
+        "item": "Karis Spray",
+        "sku": "5991195",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Lattafa body spray 200ml",
+      "item": "Lattafa body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1709",
+        "item": "Lattafa 200ml Spray Latest",
+        "sku": "4262471",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Nivea Men deep 50ml",
+      "item": "Nivea Men Deep 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": "The Tanke Nivea Roll on Newest label does not specify Deep or the written size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1709",
+        "item": "Nivea Roll on Newest",
+        "sku": "4262536",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Mukhallat 24ml oil Naseem",
+      "item": "Mukhallat 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1709",
+        "item": "Mukhallat Naseem 24ml new",
+        "sku": "4262514",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Rayan Zirconia body spray 200ml",
+      "item": "Rayan Zirconia body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "RAYYAN ZIRCONIA SPRAY 200ML (SKU 4269153) has zero stock in Tanke; no equivalent listing was found in Extra Goods. Add to Tanke invoice INV-1709 when ready.",
+      "question": null,
+      "prokip_match": null,
+      "prokip_pending": {
+        "status": "pending_upload",
+        "reason": "RAYYAN ZIRCONIA SPRAY 200ML (SKU 4269153) has zero stock in Tanke; no equivalent listing was found in Extra Goods.",
+        "candidate_sku": "4269153",
+        "edit_invoice": "INV-1709"
+      }
+    }
+  ]
+}

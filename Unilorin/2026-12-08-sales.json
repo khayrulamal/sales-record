@@ -1,0 +1,206 @@
+{
+  "source_image": "IMG-20261210-WA0007(1).jpg",
+  "date_as_written": "08-12-2026 Tuesday",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 6,
+    "units": 6,
+    "written_total": 50300
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-08",
+    "checked_through": "2026-12-12",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1702": {
+        "location": "Unilorin",
+        "date": "2026-12-08",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 42500,
+        "invoice_lines": 4,
+        "url": "https://app.prokip.africa/sells/73815822",
+        "payment_method": "Bank Transfer"
+      },
+      "INV-1706": {
+        "location": "Unilorin",
+        "date": "2026-12-08",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 5500,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73815934",
+        "payment_method": "Bank Transfer"
+      }
+    },
+    "notes": [
+      "Both invoices use the date on the photo and Bank Transfer from its marked Transfer column. Prokip displays 00:00 because no sale time was written."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "column": "Transfer",
+      "written": "MP"
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "Transfer",
+      "written": "by Abu Fawzan",
+      "note": "Tentative name reading."
+    },
+    {
+      "rows": [
+        6
+      ],
+      "column": "Transfer",
+      "written": "Scentique",
+      "note": "Tentative name reading."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "column": "Cash",
+      "written": "[crossed out]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Riggs London Tera 250ml",
+      "item": "Riggs London Terra 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000K",
+      "note": "A redundant K follows the full written amount. The generic Prokip spray label omits Terra and the size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1702",
+        "item": "RIGGS SPRAY",
+        "sku": "4287162",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Be Sugar Naseem 6ml",
+      "item": "Be Sugar 6 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2300,
+      "written": "2300",
+      "note": "Keep this sale pending for Unilorin. Its equivalent 8 ml SKU 4298444 has zero stock in Prokip.",
+      "question": null,
+      "prokip_match": null,
+      "prokip_pending": {
+        "status": "pending_upload",
+        "reason": "Keep this sale pending for Unilorin. Its equivalent 8 ml SKU 4298444 has zero stock in Prokip."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Hayaati sumer scent 25ml",
+      "item": "Hayaati 25 ml (Summer Scent)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": "The generic listing matches the written brand and size; it does not specify Hayaati.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1702",
+        "item": "SUMMER SCENT 25ML",
+        "sku": "4298698",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Maahir legacy Lattafa 100ml",
+      "item": "Maahir Legacy 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 31000,
+      "written": "31K",
+      "note": "Maahir Legacy is the silver Lattafa release; the Unilorin label uses Silver New.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1702",
+        "item": "MAAHIR SILVER NEW",
+        "sku": "4298561",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Zam Zam 6ml",
+      "item": "Zam Zam 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2,500",
+      "note": "The source does not specify Almas; this is the Unilorin Zamzam 6 ml listing.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1702",
+        "item": "Zamzam Almas 6ml",
+        "sku": "4915363",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Ameer al Oud 50ml",
+      "item": "Ameer Al Oud 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5500,
+      "written": "5,500",
+      "note": "The user confirmed the regular Ameer Al Oud 50 ml listing applies when FA is not written.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1706",
+        "item": "Ameer al Oud 50ml",
+        "sku": "4751248",
+        "status": "recorded"
+      }
+    }
+  ]
+}

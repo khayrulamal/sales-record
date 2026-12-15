@@ -1,0 +1,135 @@
+{
+  "source_image": "IMG-20261203-WA0004.jpg",
+  "date_as_written": "02-12-2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 3,
+    "units": 3,
+    "written_total": 9000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-02",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1677": {
+        "location": "Unilorin",
+        "date": "2026-12-03",
+        "time_as_displayed": "23:29",
+        "status": "Paid",
+        "amount": 83599.8,
+        "paid": 83599.8,
+        "remaining": 0,
+        "invoice_lines": 9,
+        "url": "https://app.prokip.africa/sells/73257176",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "Invoice #1677 was dated 3 December, one day after the photo. It also covers the continuation on IMG-20261203-WA0005.jpg. Prokip grouped the two sprays on this page and the Maahir spray on the continuation under one Lattafa SKU: three units for ₦10,099.80 versus ₦10,100 handwritten.",
+      "The photo marks Transfer. Prokip shows Cash on the paid invoice(s)."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "column": "Transfer",
+      "written": "MP / 9000; [partly legible name]"
+    },
+    {
+      "rows": [
+        3
+      ],
+      "written": "(bathroom freshener)",
+      "note": "Written below the product lines."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "column": "Cash",
+      "written": "[crossed-out entry]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Ramz lattafa Body spray 200ml",
+      "item": "Ramz Lattafa body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3500,
+      "written": "3500",
+      "note": "Prokip groups this with Oud Mood (#2) and Maahir (#9) as LATTAFA 200ML SPRAY. The three handwritten amounts total ₦10,100; the invoice line is ₦10,099.80.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "LATTAFA 200ML SPRAY",
+        "sku": "4298553",
+        "status": "matched_combined_amount_difference",
+        "invoice_line_number": 8,
+        "invoice_line_quantity": 3,
+        "invoice_line_amount": 10099.8
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Oud mood lattafa Body spray 200ml",
+      "item": "Oud Mood Lattafa body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Prokip groups this with Ramz (#1) and Maahir (#9) as LATTAFA 200ML SPRAY. The three handwritten amounts total ₦10,100; the invoice line is ₦10,099.80.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "LATTAFA 200ML SPRAY",
+        "sku": "4298553",
+        "status": "matched_combined_amount_difference",
+        "invoice_line_number": 8,
+        "invoice_line_quantity": 3,
+        "invoice_line_amount": 10099.8
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Aer powder pocket",
+      "item": "AER powder pocket",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1500,
+      "written": "1500",
+      "note": "The photo describes the AER product as a bathroom freshener.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1677",
+        "item": "AER Air Freshner",
+        "sku": "5991618",
+        "status": "matched",
+        "invoice_line_number": 7
+      }
+    }
+  ]
+}

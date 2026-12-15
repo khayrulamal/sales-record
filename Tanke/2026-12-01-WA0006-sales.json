@@ -1,0 +1,87 @@
+{
+  "source_image": "IMG-20261201-WA0006.jpg",
+  "date_as_written": "1st Dec",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 2,
+    "units": 2,
+    "written_total": 5200
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-01",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Alfawzaan's Store Tanke",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1670": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-01",
+        "time_as_displayed": "22:36",
+        "status": "Paid",
+        "amount": 57800,
+        "invoice_lines": 8,
+        "url": "https://app.prokip.africa/sells/73084410",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "Invoice #1670 also covers the other 1 December Tanke photo, IMG-20261201-WA0005.jpg.",
+      "Prokip shows Cash on the existing invoice(s); Moniepoint is written beside some sales in the photo."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Moniepoint"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Nivea Pearl & beauty 50ml",
+      "item": "Nivea Pearl & Beauty roll-on 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2000,
+      "written": "2,000",
+      "note": "Prokip's Nivea Roll on Newest label does not name the variant or size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1670",
+        "item": "Nivea Roll on Newest",
+        "sku": "4262536",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-01",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Riggs 250ml body spray",
+      "item": "Riggs body spray 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3200,
+      "written": "3,200",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1670",
+        "item": "RIGGS SPRAY LATEST",
+        "sku": "4269158",
+        "status": "matched"
+      }
+    }
+  ]
+}

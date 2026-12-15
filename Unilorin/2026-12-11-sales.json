@@ -1,0 +1,292 @@
+{
+  "source_image": "IMG-20261212-WA0001.jpg",
+  "date_as_written": "11/12/2026 Friday",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 8,
+    "units": 8,
+    "written_total": 61000,
+    "recorded_lines": 7,
+    "recorded_amount": 59000,
+    "pending_lines": 1,
+    "pending_amount": 2000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-11",
+    "checked_through": "2026-12-12",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1718": {
+        "location": "Unilorin",
+        "date": "2026-12-12",
+        "time_as_displayed": "20:16",
+        "status": "Paid",
+        "amount": 21500,
+        "invoice_lines": 4,
+        "url": "https://app.prokip.africa/sells/73984527",
+        "payment_method": "Bank Transfer",
+        "note": "Unilorin invoice for rows 1, 2, 3 and 7. Prokip did not save an added line on this paid invoice, so row 8 went to a second Unilorin invoice."
+      },
+      "INV-1713": {
+        "location": "Special Goods",
+        "date": "2026-12-11",
+        "amount": 36000,
+        "invoice_lines": 1,
+        "note": "Records the same London City of Contrast 100ml for 36,000 from the Special Goods photo."
+      },
+      "INV-1719": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-12",
+        "amount": 1500,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/73992742",
+        "payment_method": "Bank Transfer",
+        "note": "Rows 4 and 6 from the Unilorin photo, sold from Extra Goods stock."
+      },
+      "INV-1720": {
+        "location": "Unilorin",
+        "date": "2026-12-12",
+        "amount": 36000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73992745",
+        "payment_method": "Bank Transfer",
+        "note": "Row 8, recorded on its own Unilorin invoice because Prokip did not save the added line on the paid INV-1718."
+      }
+    },
+    "notes": [
+      "Prokip keeps the date the invoice was made. Editing a sale date is accepted but not saved; the date field is read-only, so all invoices show 2026-12-12.",
+      "Rows 4 and 6 are Unilorin photo sales of goods held at Extra Goods. They are on Extra Goods INV-1719, not on a Unilorin invoice.",
+      "The added London City of Contrast line was sent to INV-1718 but Prokip did not save it (HTTP 302 back to the sales list, invoice unchanged). The sale is on Unilorin INV-1720 instead.",
+      "Row 5 (Zamzam 6 ml) is sold but not recorded. It stays in pending-prokip-sales.csv until Unilorin stock is available."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "Transfer",
+      "written": "1,500",
+      "note": "Further marks above the amount are unclear."
+    },
+    {
+      "rows": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "column": "Transfer",
+      "written": "MP"
+    },
+    {
+      "rows": [
+        7
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "FOUS 500 is written below the MP."
+    },
+    {
+      "rows": [
+        8
+      ],
+      "column": "Transfer",
+      "written": "AB...",
+      "note": "Name is cut off at the page edge."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "column": "Cash",
+      "written": "AWO",
+      "note": "Circled in the Cash column. Treated as a note, not cash payment."
+    },
+    {
+      "rows": [
+        6
+      ],
+      "column": "Cash",
+      "written": "[crossed out]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Ooclock genie Collection 25ML",
+      "item": "Genie O Clock 25 ml",
+      "quantity": 1,
+      "unit_price_stated": 5000,
+      "amount": 5000,
+      "written": "5,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1718",
+        "item": "Genie O Clock",
+        "sku": "4334147",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Mukhalat 6mL",
+      "item": "Mukhallat 6 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": 2000,
+      "amount": 2000,
+      "written": "2,000",
+      "note": "The source says 6 ml; Unilorin lists only the 8 ml Mukhallat Naseem. Applied the approved 6/8 ml equivalence.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1718",
+        "item": "MUKHALLAT NASEEM 8ML",
+        "sku": "4298586",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "lamsa 24mL",
+      "item": "Lamsa 24 ml",
+      "quantity": 1,
+      "unit_price_stated": 4500,
+      "amount": 4500,
+      "written": "4,500",
+      "note": "The Unilorin listing price is 5,000. Recorded the written 4,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1718",
+        "item": "LAMSA 24ML NASEEM",
+        "sku": "4298542",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Conflings",
+      "item": "Cufflinks grade 1",
+      "quantity": 1,
+      "unit_price_stated": 500,
+      "amount": 500,
+      "written": "500",
+      "note": "Written as Conflings. The user confirmed it as Cufflinks grade 1, sold from Extra Goods.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1719",
+        "item": "Cufflinks grade 1",
+        "sku": "5604525",
+        "location": "Extra Goods (Both Locations)",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Zam Zam 6mL",
+      "item": "Zamzam 6 ml",
+      "quantity": 1,
+      "unit_price_stated": 2000,
+      "amount": 2000,
+      "written": "2,000",
+      "note": "Sold but not recorded for Unilorin: Zamzam Almas 6ml (4915363) price is 2,000 but Unilorin stock is zero. Kept in pending-prokip-sales.csv.",
+      "question": null,
+      "prokip_match": {
+        "invoice": null,
+        "item": "Zamzam Almas 6ml",
+        "sku": "4915363",
+        "status": "pending_stock"
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Royal cap knitting",
+      "item": "Net cap",
+      "quantity": 1,
+      "unit_price_stated": 1000,
+      "amount": 1000,
+      "written": "1000",
+      "note": "Written as Royal cap knitting. The user confirmed it as Net cap, sold from Extra Goods (Prokip: Net cap, SKU 5604519).",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1719",
+        "item": "Net cap",
+        "sku": "5604519",
+        "location": "Extra Goods (Both Locations)",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Kaly Red 50mL",
+      "item": "Kaly Red 50 ml",
+      "quantity": 1,
+      "unit_price_stated": 10000,
+      "amount": 10000,
+      "written": "10,000",
+      "note": "The Unilorin listing KALY 50ML price is 12,000. Recorded the written 10,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1718",
+        "item": "KALY 50ML",
+        "sku": "4298531",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "London the City of contrast Lattafa 100mL",
+      "item": "London City of Contrast 100 ml",
+      "quantity": 1,
+      "unit_price_stated": 36000,
+      "amount": 36000,
+      "written": "36,000",
+      "note": "The user confirmed this as a separate Unilorin sale: Unilorin goods are kept apart from Tanke goods. Recorded on its own Unilorin invoice because Prokip did not save the added line on the paid INV-1718.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1720",
+        "item": "London City of Contrast 100ml",
+        "sku": "6564912",
+        "location": "Unilorin",
+        "status": "recorded"
+      }
+    }
+  ]
+}

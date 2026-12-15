@@ -1,0 +1,294 @@
+{
+  "source_image": "IMG-20261202-WA0006.jpg",
+  "date_as_written": "2nd Dec, Wednesday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 10,
+    "units": 11,
+    "written_total": 141900
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-02",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Alfawzaan's Store Tanke",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1675": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-02",
+        "time_as_displayed": "22:33",
+        "status": "Paid",
+        "amount": 52950,
+        "invoice_lines": 4,
+        "url": "https://app.prokip.africa/sells/73171188",
+        "payment_method": "Cash"
+      },
+      "1673": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-02",
+        "time_as_displayed": "22:27",
+        "status": "Paid",
+        "amount": 91900,
+        "invoice_lines": 8,
+        "url": "https://app.prokip.africa/sells/73171043",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "Tanke rows #1 and #4 were recorded in Extra Goods (Both Locations) on invoice #1675. The invoice includes two additional items that are not on the photo.",
+      "Prokip shows Cash on the existing invoice(s); Moniepoint is written beside some sales in the photo."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Lagos"
+    },
+    {
+      "rows": [
+        2,
+        3
+      ],
+      "written": "Abu / Fawzaan",
+      "note": "The two words are written on successive lines in the margin."
+    },
+    {
+      "rows": [
+        5
+      ],
+      "written": "Moniepoint"
+    },
+    {
+      "rows": [
+        6
+      ],
+      "written": "Fagy / Moniepoint",
+      "note": "The name is a tentative reading."
+    },
+    {
+      "rows": [
+        7,
+        8
+      ],
+      "written": "Moniepoint / Mustapha",
+      "note": "The name and exact row association are tentative."
+    },
+    {
+      "rows": [
+        9,
+        10
+      ],
+      "written": "Basil / Scent by Ammi…",
+      "note": "The names and exact row association are tentative."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Musk Tahara 100ml",
+      "item": "Musk Tahara 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 15000,
+      "written": "15,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1675",
+        "item": "Musk Tahara Almas 100ml",
+        "sku": "5653506",
+        "status": "matched_cross_location"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Date Night 100ml",
+      "item": "Date Night 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 32000,
+      "written": "32,000 [overwritten]",
+      "note": "The user confirmed the overwritten total was ₦32,000, matching invoice #1673.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1673",
+        "item": "Date Bight 100ml",
+        "sku": "6504907",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Club de nuit 50ml",
+      "item": "Club de Nuit 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 17000,
+      "written": "17,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1673",
+        "item": "Club de nuit 50ml",
+        "sku": "5567090",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Digital Quran",
+      "item": "Digital Quran",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 35000,
+      "written": "35,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1675",
+        "item": "Digital Quran",
+        "sku": "5604528",
+        "status": "matched_cross_location"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Kids Perfume Lattafa 100ml",
+      "item": "Kids Perfume 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 15000,
+      "written": "15,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1673",
+        "item": "Lattafa Kids Perfume",
+        "sku": "4262473",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Arabian oud Almas oil 8ml",
+      "item": "Arabian Oud 8 ml (Almas oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3500,
+      "written": "3,500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1673",
+        "item": "Arabian Oud 8Ml new",
+        "sku": "4256643",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Genie Nashein 50ml",
+      "item": "Genie Nashein 50 ml",
+      "quantity": 2,
+      "unit_price_stated": 8500,
+      "amount": 17000,
+      "written": "17,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1673",
+        "item": "Genie Nashein",
+        "sku": "5867941",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Tag roll on 50ml",
+      "item": "TAG roll-on 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1673",
+        "item": "TAG ROLL ON",
+        "sku": "4269201",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "SOL body mist 250ml",
+      "item": "SOL body mist 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4800,
+      "written": "4,800",
+      "note": "The user confirmed ₦4,800, matching Prokip invoice #1673.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1673",
+        "item": "Sol Body Mist",
+        "sku": "4968050",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 10,
+      "date": "2026-12-02",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Sensual 6ml oil",
+      "item": "Sensual oil 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1600,
+      "written": "1600",
+      "note": "Prokip used SENSUAL NASEEM 8ML, the only Tanke listing found for Sensual.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1673",
+        "item": "SENSUAL NASEEM 8ML",
+        "sku": "4269173",
+        "status": "matched"
+      }
+    }
+  ]
+}

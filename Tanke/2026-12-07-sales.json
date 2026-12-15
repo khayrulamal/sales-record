@@ -1,0 +1,137 @@
+{
+  "source_image": "IMG-20261207-WA0010.jpg",
+  "date_as_written": "7th Dec, Monday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 4,
+    "written_total": 29000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-07",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1693": {
+        "location": "Tanke",
+        "date": "2026-12-07",
+        "time_as_displayed": "23:24",
+        "status": "Paid",
+        "amount": 28000,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/73569998",
+        "payment_method": "Cash"
+      },
+      "1695": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-07",
+        "time_as_displayed": "23:25",
+        "status": "Paid",
+        "amount": 1000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73570011",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "Tanke invoice #1693 covers rows #1–#3. Extra Goods invoice #1695 covers row #4. Both invoices show Cash; Moniepoint is noted next to rows #1 and #3 in the photo."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        3
+      ],
+      "written": "Moniepoint"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Hayaati Black 100ml",
+      "item": "Hayaati Black 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 22000,
+      "written": "22,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1693",
+        "item": "Hayati black 100ml",
+        "sku": "5422186",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Mukhallat oil 24ml Naseem",
+      "item": "Mukhallat 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1693",
+        "item": "Mukhallat Naseem 24ml new",
+        "sku": "4262514",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Tag roll on 50ml",
+      "item": "Tag roll-on 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": "The invoice label omits the written size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1693",
+        "item": "TAG ROLL ON",
+        "sku": "4269201",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Genie desert mist 40ml",
+      "item": "Genie Desert Mist 40 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "The Extra Goods label omits the written 40 ml size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1695",
+        "item": "Desert Genie Body Mist",
+        "sku": "6220672",
+        "status": "matched_cross_location"
+      }
+    }
+  ]
+}

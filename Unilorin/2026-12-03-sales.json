@@ -1,0 +1,240 @@
+{
+  "source_image": "IMG-20261203-WA0019.jpg",
+  "date_as_written": "03-12-2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 7,
+    "units": 7,
+    "written_total": 29500
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-03",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1678": {
+        "location": "Unilorin",
+        "date": "2026-12-03",
+        "time_as_displayed": "23:34",
+        "status": "Paid",
+        "amount": 29500,
+        "paid": 29500,
+        "remaining": 0,
+        "invoice_lines": 6,
+        "url": "https://app.prokip.africa/sells/73257231",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "Invoice #1678 combines the two handwritten Nashein sales on one line. The clipped repeat of row #7 on the 4 December photo is the same physical line.",
+      "The photo marks Transfer. Prokip shows Cash on the paid invoice(s)."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "written": "Genie collection",
+      "note": "Written beside the first two product lines."
+    },
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "Transfer",
+      "written": "MP / 17K"
+    },
+    {
+      "rows": [
+        3,
+        4
+      ],
+      "column": "Transfer",
+      "written": "MP / 5000"
+    },
+    {
+      "rows": [
+        5,
+        6,
+        7
+      ],
+      "column": "Transfer",
+      "written": "7500 / MP"
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "column": "Cash",
+      "written": "[crossed-out entries]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-03",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Nashein fan the flames (Genie) 50ml",
+      "item": "Nashein Fan the Flames 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8500,
+      "written": "8500",
+      "note": "Prokip combines Fan the Flames and Keep Silent (#1–2) as Genie Nashein, two units for ₦17,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1678",
+        "item": "Genie Nashein",
+        "sku": "5867981",
+        "status": "matched_combined",
+        "invoice_line_number": 6,
+        "invoice_line_quantity": 2,
+        "invoice_line_amount": 17000
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-03",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Nashein Keep silent 50ml",
+      "item": "Nashein Keep Silent 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8500,
+      "written": "8500",
+      "note": "Prokip combines Fan the Flames and Keep Silent (#1–2) as Genie Nashein, two units for ₦17,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1678",
+        "item": "Genie Nashein",
+        "sku": "5867981",
+        "status": "matched_combined",
+        "invoice_line_number": 6,
+        "invoice_line_quantity": 2,
+        "invoice_line_amount": 17000
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-03",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Mufaddal (Naseem) 6ml",
+      "item": "Mufaddal Naseem 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1678",
+        "item": "Mufaddal 6ml Naseem",
+        "sku": "5534611",
+        "status": "matched",
+        "invoice_line_number": 5
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-03",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Arabian oud Almas 6ml",
+      "item": "Arabian Oud Almas 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": "The photo says 6 ml. Unilorin lists this Almas oil at 8 ml only; the price and quantity agree.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1678",
+        "item": "Arabian Oud Almas 8ml",
+        "sku": "4915236",
+        "status": "matched",
+        "invoice_line_number": 4
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-03",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Qaed al-fursan Lattafa body spray 200ml",
+      "item": "Qaed Al Fursan Lattafa body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "Prokip's generic Lattafa spray listing does not specify the Qaed Al Fursan scent.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1678",
+        "item": "LATTAFA 200ML SPRAY",
+        "sku": "4298553",
+        "status": "matched",
+        "invoice_line_number": 3
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-03",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Burhan Naseem 8ml",
+      "item": "Burhan Naseem 8 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1678",
+        "item": "BURHAN NASEEM 8ML",
+        "sku": "4298459",
+        "status": "matched",
+        "invoice_line_number": 1
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-03",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Aventus Blue for him pocket perfum 35ml",
+      "item": "Aventus Blue for Him pocket perfume 35 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "The generic Pencil Perfume listing does not specify the scent or size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1678",
+        "item": "PENCIL PERFUME",
+        "sku": "4298625",
+        "status": "matched",
+        "invoice_line_number": 2
+      }
+    }
+  ]
+}

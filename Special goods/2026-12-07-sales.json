@@ -1,0 +1,67 @@
+{
+  "source_image": "IMG-20261207-WA0009.jpg",
+  "date_as_written": "7th Dec, Monday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 25000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-07",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Unilorin"
+    ],
+    "invoices": {
+      "1694": {
+        "location": "Special Goods",
+        "date": "2026-12-07",
+        "time_as_displayed": "23:25",
+        "status": "Paid",
+        "amount": 25000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73570004",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "The Prokip invoice shows Cash; Moniepoint is marked in the photo margin."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Kore... / Moniepoint",
+      "note": "Part of the name is unclear."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Oud Noir Khadlaj 100ml",
+      "item": "Oud Noir 100 ml (Khadlaj)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 25000,
+      "written": "25,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1694",
+        "item": "Oud Noir Khadlaj 100ML",
+        "sku": "5723807",
+        "status": "matched"
+      }
+    }
+  ]
+}

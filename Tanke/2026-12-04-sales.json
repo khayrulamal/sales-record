@@ -1,0 +1,426 @@
+{
+  "source_image": "IMG-20261204-WA0011.jpg",
+  "date_as_written": "4th Dec, Friday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 17,
+    "units": 31,
+    "written_total": 123600
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-04",
+    "checked_through": "2026-12-10",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1681": {
+        "location": "Tanke",
+        "date": "2026-12-04",
+        "time_as_displayed": "23:49",
+        "status": "Paid",
+        "amount": 71900,
+        "invoice_lines": 14,
+        "url": "https://app.prokip.africa/sells/73343303"
+      },
+      "1684": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-04",
+        "time_as_displayed": "23:56",
+        "status": "Paid",
+        "amount": 5200,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/73343473"
+      }
+    },
+    "notes": [
+      "Fifteen photo lines are recorded in Prokip: 14 under Tanke and one under Extra Goods. Those lines total 75600 on the photo and 75100 in Prokip.",
+      "The user clarified the shared Fantasy Perfume size, the alternate Khamrah entry for Agabson, and the Burmi Oud size substitution. The user confirmed the photo amount of 4500 for line 5; Prokip shows 4000, a difference of 500.",
+      "Genie Exotic 25 ml from Tanke photo line 2 matches Extra Goods invoice #1684. The other line on that invoice is outside this photo.",
+      "No matching sale was found for either bulk Naseem line: Azhar 24 ml (5 units, 20000) or Mufaddal 24 ml (7 units, 28000).",
+      "Rows 6 and 7 were recorded on Tanke invoice INV-1725 on 13 December 2026 after stock arrived. Written amounts were kept: Azhar 4,000 each and Mufaddal 4,000 each."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "[Aromati…] Unilorin",
+      "note": "First word is unclear. This is a margin annotation."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "written": "Moniepoint"
+    },
+    {
+      "rows": [
+        3
+      ],
+      "written": "Boluwatife",
+      "note": "Name reading is tentative."
+    },
+    {
+      "rows": [],
+      "written": "Auchi; OPay; Total 99,700",
+      "note": "The scope of the margin subtotal is unclear. The 17 individual line amounts total 123600."
+    },
+    {
+      "rows": [
+        16
+      ],
+      "written": "Moniepoint"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Cocktail 35ml",
+      "item": "Cocktail 35 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "COCKTAIL 35ML FA",
+        "sku": "4272856",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Genie exotic 25ml",
+      "item": "Genie Exotic 25 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3200,
+      "written": "3200",
+      "note": "Found under Extra Goods on invoice #1684.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1684",
+        "item": "25ml Genie Exotic",
+        "sku": "5604548",
+        "status": "matched_cross_location"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Vanilla crush mist 100ml",
+      "item": "Vanilla Crush mist 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1700,
+      "written": "1700",
+      "note": "The earlier sales ledger identifies Vanilla Crush as a Lasgidi mist. Prokip uses a generic Lasgidi mist label for this line.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Lasgidi Mist Newest",
+        "sku": "4262470",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Genie bombshell 25ml",
+      "item": "Genie Bombshell 25 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": "Earlier sales use the name Genie Secret Bombshell. The Prokip label is shortened to Genie Secret.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "GENIE SECRET 25ML",
+        "sku": "4751224",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Fantacy Perfume 50ml",
+      "item": "Fantasy Perfume 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4500,
+      "written": "4,500",
+      "note": "Both sizes are recorded under one item. The user confirmed ₦4,500 on the photo for 50 ml. Invoice #1681 shows 55 ml at ₦4,000, which is ₦500 lower.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Fantacy Perfumes 55ml",
+        "sku": "6106913",
+        "status": "matched_amount_difference",
+        "amount": 4000
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Azhar Naseem oil 24ml",
+      "item": "Azhar 24 ml (Naseem oil)",
+      "quantity": 5,
+      "unit_price_stated": 4000,
+      "amount": 20000,
+      "written": "20,000",
+      "note": "The Unilorin entry on invoice #1683 is 1 unit of Azhar 24 ml for 5000. The Tanke entry on invoice #1690 is 1 unit of Azhar 8 ml for 1600. Neither matches this sale. Added on 13 December 2026 to a separate Tanke invoice when stock arrived; Prokip did not keep the new line on paid invoice 1681.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1725",
+        "item": "Azhar Nazeem 24Ml new",
+        "sku": "4256659",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Mufaddal Naseem oil 24ml",
+      "item": "Mufaddal 24 ml (Naseem oil)",
+      "quantity": 7,
+      "unit_price_stated": 4000,
+      "amount": 28000,
+      "written": "28,000",
+      "note": "The Unilorin entry on invoice #1696 is 1 unit of Mufaddal 6 ml for 2500, a different sale. Added on 13 December 2026 to a separate Tanke invoice when stock arrived; Prokip did not keep the new line on paid invoice 1681.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1725",
+        "item": "Mufaddal Naseem 24ml",
+        "sku": "4262511",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Mukhallat Naseem oil 24ml",
+      "item": "Mukhallat 24 ml (Naseem oil)",
+      "quantity": 2,
+      "unit_price_stated": 4000,
+      "amount": 8000,
+      "written": "8,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Mukhallat Naseem 24ml new",
+        "sku": "4262514",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Laeqa Naseem 24ml oil",
+      "item": "Laeqa 24 ml (Naseem oil)",
+      "quantity": 2,
+      "unit_price_stated": 4000,
+      "amount": 8000,
+      "written": "8,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Laeqa Naseem24ml",
+        "sku": "4262462",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 10,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Black oud Naseem oil 24ml",
+      "item": "Black Oud 24 ml (Naseem oil)",
+      "quantity": 2,
+      "unit_price_stated": 4000,
+      "amount": 8000,
+      "written": "8,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Black Oud Naseem 24Ml",
+        "sku": "4256679",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 11,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Jameela Naseem oil 24ml",
+      "item": "Jameela 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Jameela 24ml New",
+        "sku": "4262447",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 12,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Ameer Al oudh 50ml",
+      "item": "Ameer Al Oudh 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 7500,
+      "written": "7500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Ameer al Oud 50ml",
+        "sku": "4751227",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 13,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Khamrah 50ml Agabson",
+      "item": "Khamrah 50 ml (Agabson)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5500,
+      "written": "5500",
+      "note": "The alternate Khamra 50ml Genie item was used for Agabson to offset earlier sales recorded under the Agabson item by mistake.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Khamra 50ml Genie",
+        "sku": "4767513",
+        "status": "matched",
+        "amount": 5500
+      }
+    },
+    {
+      "record_number": 14,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Shay oud Naseem 6ml",
+      "item": "Shay Oud 6 ml (Naseem oil)",
+      "quantity": 2,
+      "unit_price_stated": 1500,
+      "amount": 3000,
+      "written": "3,000",
+      "note": "The invoice lists 8 ml. The learned Naseem rule treats 6 ml and 8 ml as equivalent for matching; the photo's 6 ml is retained.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "SHAY OUD 8ML NASEEM",
+        "sku": "4269179",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 15,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Suger 50ml",
+      "item": "Suger 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 7700,
+      "written": "7,700",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "SUGER 50ML",
+        "sku": "4269195",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 16,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Arabian oud 8ml oil Almas",
+      "item": "Arabian Oud oil 8 ml (Almas)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3500,
+      "written": "3,500",
+      "note": "Prokip does not include Almas in the item label.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Arabian Oud 8Ml new",
+        "sku": "4256643",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 17,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Burmi oudh 8ml Almas oil",
+      "item": "Burmi Oud oil 8 ml (Almas)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3500,
+      "written": "3,500",
+      "note": "Tanke lists Burmi Oud Almas 6 ml with no separate 8 ml item. The 6 ml item covers this 8 ml sale.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1681",
+        "item": "Burmi Oud Almas 6ml",
+        "sku": "4906691",
+        "status": "matched",
+        "amount": 3500
+      }
+    }
+  ]
+}

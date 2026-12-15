@@ -1,0 +1,4 @@
+sale_date,source_location,source_image,record_number,item,quantity,amount,currency,status,reason
+2026-12-08,Tanke,IMG-20261208-WA0004.jpg,6,Rayan Zirconia body spray 200 ml,1,4000,NGN,pending_upload,RAYYAN ZIRCONIA SPRAY 200ML (SKU 4269153) still has zero stock in Tanke on 14 December; no Rayyan listing was found in Extra Goods.
+2026-12-08,Unilorin,IMG-20261210-WA0007(1).jpg,2,Be Sugar 6 ml (Naseem oil),1,2300,NGN,pending_upload,"Unilorin keeps no stock of its 8 ml listing (SKU 4298444, zero on 14 December), so the 6 ml sale stays pending for Unilorin. Never record it on a Tanke invoice."
+2026-12-11,Unilorin,IMG-20261212-WA0001.jpg,5,Zamzam Almas 6ml,1,2000,NGN,sold_not_recorded,"Unilorin SKU 4915363 has zero stock on 14 December, so the sale stays pending for Unilorin. Never record it on a Tanke invoice."

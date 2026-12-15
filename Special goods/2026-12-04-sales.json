@@ -1,0 +1,115 @@
+{
+  "source_image": "IMG-20261204-WA0010.jpg",
+  "date_as_written": "4th Dec, Friday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 3,
+    "units": 4,
+    "written_total": 125000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-04",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Unilorin"
+    ],
+    "invoices": {
+      "1682": {
+        "location": "Special Goods",
+        "date": "2026-12-04",
+        "time_as_displayed": "23:49",
+        "status": "Paid",
+        "amount": 125000,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/73343424",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "The Prokip invoice shows Cash; Moniepoint is marked in the photo margin."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Oyin Kwasu / Moniepoint",
+      "note": "The name reading is tentative."
+    },
+    {
+      "rows": [
+        2,
+        3
+      ],
+      "written": "Acc. tip / Moniepoint",
+      "note": "The first part and the alignment across rows #2 and #3 are unclear."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Oud Al Layl Gift set",
+      "item": "Oud Al Layl gift set",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 16000,
+      "written": "16,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1682",
+        "item": "Oud Al Layl Gift Set",
+        "sku": "5723784",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "His Confession 100ml Lattafa",
+      "item": "His Confession 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 45000,
+      "written": "45,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1682",
+        "item": "His Confession 100ML",
+        "sku": "5723772",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Maahir Silver 100ml",
+      "item": "Maahir Silver 100 ml",
+      "quantity": 2,
+      "unit_price_stated": 32000,
+      "amount": 64000,
+      "written": "64,000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1682",
+        "item": "Maahir Silver Legacy Lattafa 100ML",
+        "sku": "5723787",
+        "status": "matched"
+      }
+    }
+  ]
+}

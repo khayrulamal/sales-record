@@ -1,0 +1,156 @@
+{
+  "source_image": "IMG-20261210-WA0006.jpg",
+  "date_as_written": "09/12/2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 6,
+    "written_total": 35000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-09",
+    "checked_through": "2026-12-12",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1703": {
+        "location": "Unilorin",
+        "date": "2026-12-09",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 28000,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/73815825",
+        "payment_method": "Bank Transfer"
+      },
+      "INV-1707": {
+        "location": "Unilorin",
+        "date": "2026-12-09",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 7000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73815936",
+        "payment_method": "Bank Transfer"
+      }
+    },
+    "notes": [
+      "Both invoices use the date on the photo and Bank Transfer from its marked Transfer column. Prokip displays 00:00 because no sale time was written."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "Transfer",
+      "written": "[initials unclear]"
+    },
+    {
+      "rows": [
+        3,
+        4
+      ],
+      "column": "Transfer",
+      "written": "M.P"
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "column": "Cash",
+      "written": "[crossed out]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Saglat Naseem air freshener",
+      "item": "Sadaat air freshener (Naseem)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 7000,
+      "written": "7000",
+      "note": "The user confirmed Saadat Naseem air freshener uses NASEEM AIR FREHNERS 300ML. The 1 in the ML column is a count.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1707",
+        "item": "NASEEM AIR FREHNERS 300ML",
+        "sku": "4298593",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "febreeze Air mist",
+      "item": "Febreze air mist",
+      "quantity": 3,
+      "unit_price_stated": 6500,
+      "amount": 19500,
+      "written": "19,500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1703",
+        "item": "FEBREZE AIR FRESHNER",
+        "sku": "4298499",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Cofetti London Blush 250ml",
+      "item": "Confetti London Blush 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3500,
+      "written": "3,500",
+      "note": "The generic spray label omits London Blush and the written size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1703",
+        "item": "CONFETTI SPRAY",
+        "sku": "4298479",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Dove Original 250ml",
+      "item": "Dove Original 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": "The Prokip label omits Original and the written size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1703",
+        "item": "DOVE SPRAY",
+        "sku": "4298487",
+        "status": "recorded"
+      }
+    }
+  ]
+}

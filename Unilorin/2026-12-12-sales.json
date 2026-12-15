@@ -1,0 +1,66 @@
+{
+  "source_image": "IMG-20261213-WA0000.jpg",
+  "date_as_written": "12/12/2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 5000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-12",
+    "checked_through": "2026-12-13",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1721": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-12",
+        "time_as_displayed": "20:30",
+        "status": "Paid",
+        "amount": 5000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/74037048",
+        "payment_method": "Bank Transfer"
+      }
+    },
+    "notes": [
+      "Recorded on Unilorin invoice INV-1721 on 13 December 2026. The photo was taken on 13 December and carries the written date 12/12/2026."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Transfer MP; Cash crossed out"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "mufaddal 24mL",
+      "item": "Mufaddal 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": 5000,
+      "amount": 5000,
+      "written": "5,000",
+      "note": "Transfer MP marked in the photo; the Cash column is crossed out.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1721",
+        "item": "MUFADDAL NASEEM 24ML",
+        "sku": "4298584",
+        "status": "recorded"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "source_image": "IMG-20261211-WA0024.jpg",
+  "date_as_written": "11th Dec, Friday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 36000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-11",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Unilorin",
+      "Alfawzaan's Store Tanke"
+    ],
+    "invoices": {
+      "INV-1713": {
+        "location": "Special Goods",
+        "date": "2026-12-11",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 36000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73907430",
+        "payment_method": "Other"
+      }
+    },
+    "notes": [
+      "Prokip payment is Other; Moniepoint is marked on the photo and saved in the payment note."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Moniepoint / Isha Scent",
+      "note": "The name after Moniepoint is a tentative reading."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "London City of Contrast Lattafa 100ml",
+      "item": "London City of Contrast 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 36000,
+      "written": "36,000",
+      "note": "Prokip listed ₦40,000 per unit; the invoice uses the handwritten sale price of ₦36,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1713",
+        "item": "London City of Contrast 100ml",
+        "sku": "6511884",
+        "status": "recorded"
+      }
+    }
+  ]
+}

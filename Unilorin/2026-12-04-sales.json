@@ -1,0 +1,298 @@
+{
+  "source_image": "IMG-20261204-WA0012.jpg",
+  "date_as_written": "Friday. 04-12-2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 9,
+    "units": 11,
+    "written_total": 39500
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-04",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1683": {
+        "location": "Unilorin",
+        "date": "2026-12-04",
+        "time_as_displayed": "23:50",
+        "status": "Paid",
+        "amount": 32500,
+        "paid": 32500,
+        "remaining": 0,
+        "invoice_lines": 7,
+        "url": "https://app.prokip.africa/sells/73343428",
+        "payment_method": "Cash"
+      },
+      "1684": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-04",
+        "time_as_displayed": "23:56",
+        "status": "Paid",
+        "amount": 5200,
+        "paid": 5200,
+        "remaining": 0,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/73343473",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "Source row #7 is recorded on Extra Goods invoice #1684 as Desert Genie Body Mist. The other line on #1684 is a separate Tanke sale. The user confirmed two Azhar 24 ml units for ₦10,000 on row #9; the rep omitted the quantity. Invoice #1683 records one unit for ₦5,000, leaving one unit for ₦5,000 pending.",
+      "The photo marks Transfer. Prokip shows Cash on the paid invoice(s).",
+      "Row 9 was written as two units at 10,000. One unit went on invoice 1683 and the second unit on INV-1727."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [],
+      "written": "Aventus Blue for him pocket 35ml 1000",
+      "note": "Clipped above the 4 December heading; this is the same physical line as #7 on the 3 December photo IMG-20261203-WA0019.jpg."
+    },
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "Transfer",
+      "written": "T.F / 12K"
+    },
+    {
+      "rows": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "column": "Transfer",
+      "written": "MP"
+    },
+    {
+      "rows": [
+        8
+      ],
+      "column": "Transfer",
+      "written": "[partly legible name]"
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "column": "Cash",
+      "written": "[crossed-out entries]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Imperio Genie my way 25ml",
+      "item": "Imperio Genie My Way 25 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "The Prokip label does not show the written 25 ml size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1683",
+        "item": "MY WAY IMPERIO NEW",
+        "sku": "4298591",
+        "status": "matched",
+        "invoice_line_number": 6
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Lattafa body mist",
+      "item": "Lattafa body mist",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8000,
+      "written": "8000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1683",
+        "item": "Lattafa Mists",
+        "sku": "5457234",
+        "status": "matched",
+        "invoice_line_number": 5
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Riggs London Chief 250ml",
+      "item": "Riggs London Chief 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "Prokip combines Chief (#3) and Power (#6) as RIGGS SPRAY (RIGGS/CONFETTI), two units for ₦8,000. The label does not show Chief, Power, or 250 ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1683",
+        "item": "RIGGS SPRAY",
+        "sku": "4287162",
+        "status": "matched_combined",
+        "invoice_line_number": 4,
+        "variation": "RIGGS/CONFETTI",
+        "invoice_line_quantity": 2,
+        "invoice_line_amount": 8000
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Mukhalat Naseem 6ml",
+      "item": "Mukhallat Naseem 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2000,
+      "written": "2000",
+      "note": "The photo says 6 ml; the only Unilorin listing in the 6–8 ml range is the 8 ml item. The price and quantity agree.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1683",
+        "item": "MUKHALLAT NASEEM 8ML",
+        "sku": "4298586",
+        "status": "matched",
+        "invoice_line_number": 3
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Ophylia Summer Scent 25ml",
+      "item": "Ophylia Summer Scent 25 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4500,
+      "written": "4500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1683",
+        "item": "SUMMER SCENT 25ML",
+        "sku": "4298698",
+        "status": "matched",
+        "invoice_line_number": 2
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Riggs London power 250ml",
+      "item": "Riggs London Power 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "Prokip combines Chief (#3) and Power (#6) as RIGGS SPRAY (RIGGS/CONFETTI), two units for ₦8,000. The label does not show Chief, Power, or 250 ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1683",
+        "item": "RIGGS SPRAY",
+        "sku": "4287162",
+        "status": "matched_combined",
+        "invoice_line_number": 4,
+        "variation": "RIGGS/CONFETTI",
+        "invoice_line_quantity": 2,
+        "invoice_line_amount": 8000
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Genie dessert collection 40ml x2",
+      "item": "Genie Dessert Collection 40 ml",
+      "quantity": 2,
+      "unit_price_stated": null,
+      "amount": 2000,
+      "written": "2000",
+      "note": "Recorded in Extra Goods as Desert Genie Body Mist, two units for ₦2,000. The Prokip label omits the 40 ml size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1684",
+        "item": "Desert Genie Body Mist",
+        "sku": "6220672",
+        "status": "matched_cross_location",
+        "invoice_line_number": 1
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Hayati pocket perfum 35ml",
+      "item": "Hayati pocket perfume 35 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "The generic Pencil Perfume listing does not specify the scent or size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1683",
+        "item": "PENCIL PERFUME",
+        "sku": "4298625",
+        "status": "matched",
+        "invoice_line_number": 7
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-04",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Azhar Naseem 24ml",
+      "item": "Azhar Naseem 24 ml",
+      "quantity": 2,
+      "unit_price_stated": null,
+      "amount": 10000,
+      "written": "10,000",
+      "note": "The rep omitted the quantity on the photo. The user confirmed 2 units for ₦10,000 total (₦5,000 each). Prokip invoice #1683 shows 1 unit for ₦5,000; 1 unit for ₦5,000 is pending. The first unit is on invoice 1683. The second unit was added on 13 December 2026 to a separate Unilorin invoice, INV-1727, because Prokip did not keep the new line on paid invoice 1683.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1727",
+        "item": "AZHAR NASEEM 24ML",
+        "sku": "4298430",
+        "status": "recorded_balance"
+      }
+    }
+  ]
+}

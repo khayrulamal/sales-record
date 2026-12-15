@@ -1,0 +1,433 @@
+{
+  "source_image": "IMG-20261206-WA0004.jpg",
+  "date_as_written": "6th Dec, Sunday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 16,
+    "units": 21,
+    "written_total": 76400
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-06",
+    "checked_through": "2026-12-07",
+    "invoices": {
+      "1690": {
+        "location": "Tanke",
+        "date": "2026-12-07",
+        "time_as_displayed": "13:16",
+        "status": "Paid",
+        "amount": 70600,
+        "invoice_lines": 13,
+        "url": "https://app.prokip.africa/sells/73512451"
+      },
+      "1692": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-07",
+        "time_as_displayed": "13:31",
+        "status": "Paid",
+        "amount": 1500,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73514003"
+      },
+      "INV-1734": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-06",
+        "time_as_displayed": "23:50",
+        "status": "Paid",
+        "amount": 4300,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74074177",
+        "payment_method": "Other",
+        "note": "Row 1 of IMG-20261206-WA0004.jpg, posted on 14 December 2026 once Munjool Genie 50ml was added to Prokip."
+      }
+    },
+    "notes": [
+      "Tanke invoice #1690 matches 14 handwritten lines totaling 70600. It is dated 7 December in Prokip; the photo dates the sales 6 December.",
+      "Invoice #1690 combines handwritten lines 10 and 15 into one Laeqa line: 5 units at 3800. The photo records 1 unit for 4000 and 4 units at 3750; both totals are 19000.",
+      "The user confirmed that line 11 is Filled oil 6ml, correctly recorded under Extra Goods on invoice #1692.",
+      "The user confirmed that line 1 is Genie Monjoo mud 50ml and the sale is pending because the product has not yet been added to Prokip."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Mustopha Abdulbasit",
+      "note": "Tentative spelling; written in the right margin."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "written": "Moniepoint"
+    },
+    {
+      "rows": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "written": "Moniepoint",
+      "note": "Bracket links these rows."
+    },
+    {
+      "rows": [
+        7,
+        8
+      ],
+      "written": "Scents by Ammie; Moniepoint",
+      "note": "Bracket links these rows; name spelling is tentative."
+    },
+    {
+      "rows": [
+        9,
+        10
+      ],
+      "written": "Aeesha's Scents; Moniepoint",
+      "note": "Bracket links these rows; name spelling is tentative."
+    },
+    {
+      "rows": [
+        11
+      ],
+      "written": "cash"
+    },
+    {
+      "rows": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "written": "Oga",
+      "note": "Appears beside the bracket for these rows."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Genie Monjoo mud 50ml",
+      "item": "Munjool Genie 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4300,
+      "written": "4300",
+      "note": "The user confirmed on 14 December 2026 that the written Genie Monjoo mud 50ml is the Prokip item Munjool Genie 50ml (SKU 6764764). Posted at the written amount 4,300, below the 6,000 listing price.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1734",
+        "item": "Munjool Genie 50ml",
+        "sku": "6764764",
+        "status": "recorded",
+        "url": "https://app.prokip.africa/sells/preview/74074177"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Karis spray 200ml",
+      "item": "Karis spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3300,
+      "written": "3300",
+      "note": "Prokip uses a generic Karis Spray label without a size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Karis Spray",
+        "sku": "5991195",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Naseem oil 24ml Be sugar",
+      "item": "Be Sugar 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Be Sugar 24Ml Naseem",
+        "sku": "4256672",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Khamrah agabson 50ml",
+      "item": "Khamrah 50 ml (Agabson)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 6000,
+      "written": "6000",
+      "note": "The photo names Agabson; the invoice label does not.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Khamrah 50ml New",
+        "sku": "4262459",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Victoria's secret 250ml",
+      "item": "Victoria's Secret 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "VICTORIA SECRET MIST 250ML",
+        "sku": "4269216",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Badee al oud Noble Blush spray 200ml",
+      "item": "Badee Al Oud Noble Blush spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": "Prokip uses a generic Lattafa spray label; the photo identifies Noble Blush.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Lattafa 200ml Spray Latest",
+        "sku": "4262471",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Naseem oil Bushra 6ml",
+      "item": "Bushra 6 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1600,
+      "written": "1600",
+      "note": "The invoice says 8 ml. The learned Naseem rule treats 6 ml and 8 ml as equivalent for matching; the photo's 6 ml is retained.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Bushra 8Ml Nazeem",
+        "sku": "4256693",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Naseem oil Azhar 6ml",
+      "item": "Azhar 6 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1600,
+      "written": "1600",
+      "note": "The invoice says 8 ml. The learned Naseem rule treats 6 ml and 8 ml as equivalent for matching; the photo's 6 ml is retained.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Azhar Nazeem 8Ml",
+        "sku": "4256660",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Almas oil Burmi oudh",
+      "item": "Burmi Oud oil (Almas)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1600,
+      "written": "1600",
+      "note": "No size is written for this line; the Prokip product is 6 ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Burmi Oud Almas 6ml",
+        "sku": "4906691",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 10,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Naseem oil Laeqa 24ml",
+      "item": "Laeqa 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "Prokip combines this with line 15: 5 units at 3800, total 19000. The photo has two separate lines totaling the same amount.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Laeqa Naseem24ml",
+        "sku": "4262462",
+        "status": "matched_combined"
+      }
+    },
+    {
+      "record_number": 11,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "undiluted oil 6ml",
+      "item": "Filled oil 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1500,
+      "written": "1500",
+      "note": "The user confirmed this is Filled oil 6ml and that it was correctly recorded under Extra Goods on invoice #1692.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1692",
+        "item": "Filled oil 6ml",
+        "sku": "5604511",
+        "status": "matched_cross_location"
+      }
+    },
+    {
+      "record_number": 12,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Naseem Bushra 24ml",
+      "item": "Bushra 24 ml (Naseem)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3750,
+      "written": "3750",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Bushra Nazeem 24Ml new",
+        "sku": "4256694",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 13,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Naseem Dani 24ml",
+      "item": "Dani 24 ml (Naseem)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3750,
+      "written": "3750",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Dani Naseem 24ml",
+        "sku": "4262399",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 14,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Naseem Jazi 24ml",
+      "item": "Jazi 24 ml (Naseem)",
+      "quantity": 2,
+      "unit_price_stated": 3750,
+      "amount": 7500,
+      "written": "7500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Jazi Naseem 24ml",
+        "sku": "4262451",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 15,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Naseem Laeqa 24ml",
+      "item": "Laeqa 24 ml (Naseem oil)",
+      "quantity": 4,
+      "unit_price_stated": 3750,
+      "amount": 15000,
+      "written": "15000",
+      "note": "The quantity digit in the multiplication is overwritten; 4 agrees with the written total. Prokip combines this line with line 10.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Laeqa Naseem24ml",
+        "sku": "4262462",
+        "status": "matched_combined"
+      }
+    },
+    {
+      "record_number": 16,
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Naseem Lamsa 24ml",
+      "item": "Lamsa 24 ml (Naseem)",
+      "quantity": 2,
+      "unit_price_stated": 3750,
+      "amount": 7500,
+      "written": "7500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1690",
+        "item": "Lamsa Naseem 24ml",
+        "sku": "4262465",
+        "status": "matched"
+      }
+    }
+  ]
+}

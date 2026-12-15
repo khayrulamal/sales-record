@@ -1,0 +1,167 @@
+{
+  "source_image": "IMG-20261213-WA0002.jpg",
+  "date_as_written": "13th Dec, Sunday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 5,
+    "written_total": 15200,
+    "recorded_lines": 4,
+    "recorded_amount": 15200,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-13",
+    "checked_through": "2026-12-14",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1730": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-13",
+        "time_as_displayed": "22:00",
+        "status": "Paid",
+        "amount": 4200,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/preview/74057162",
+        "payment_method": "Other",
+        "note": "Tanke invoice for rows 3 and 4 of IMG-20261213-WA0002.jpg. Moniepoint is marked on the photo and saved in the payment note."
+      },
+      "INV-1732": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-13",
+        "time_as_displayed": "22:10",
+        "status": "Paid",
+        "amount": 11000,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/preview/74068921",
+        "payment_method": "Other",
+        "note": "Tanke invoice for rows 1 and 2 of IMG-20261213-WA0002.jpg. Made on 14 December 2026 after three tries to add the rows to INV-1730 did not save. The photo is split across INV-1730 and INV-1732."
+      },
+      "INV-1731": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-13",
+        "time_as_displayed": "22:05",
+        "status": "Paid",
+        "amount": 43000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74057224",
+        "payment_method": "Other",
+        "note": "Musammam white 100ml (SKU 4262515) for 43,000. The rep wrote this sale on the Special goods paper by mistake; the user confirmed on 14 December 2026 that it is a Tanke sale, so the invoice stands. The source photo is Special goods/IMG-20261213-WA0001.jpg."
+      }
+    },
+    "notes": [
+      "On 14 December 2026 the user confirmed both open matches: Victory 100ml (SKU 6764789) is the Victory Elixir item, and Candy storm spray 250ml is Storm Men/Ladies 250ml (SKU 6219534).",
+      "Rows 1 and 2 were posted on a new Tanke invoice, INV-1732, on 14 December 2026. Three update requests to INV-1730 (urlencoded and multipart) returned the normal save redirect but kept the two old lines, so the photo is split across INV-1730 and INV-1732.",
+      "No 13 December invoice existed in any stock location before this run.",
+      "Both the Tanke and the Special goods photos of 13 December are dated Sunday.",
+      "The 43,000 Musammam white sale is a Tanke sale on INV-1731, confirmed by the user on 14 December 2026."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "written": "Dautty scent (tentative reading)",
+      "note": "A brace in the right margin covers rows 1 and 2. The first word is hard to read; the same name appears on the Special goods photo of the same day. It is a margin note only, not a sale."
+    },
+    {
+      "rows": [
+        3,
+        4
+      ],
+      "written": "monie point",
+      "note": "Payment method for rows 3 and 4. Prokip payment is Other."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Victory Elixir 100ml",
+      "item": "Victory Elixir 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8000,
+      "written": "8,000",
+      "note": "The user confirmed on 14 December 2026 that the generic Victory 100ml (SKU 6764789) is the Victory Elixir item. Recorded the written amount 8,000 on INV-1732.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1732",
+        "item": "Victory 100ml",
+        "sku": "6764789",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Candy storm spray 250ml",
+      "item": "Candy storm spray 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3000,
+      "written": "3,000",
+      "note": "The user confirmed on 14 December 2026 that Candy storm spray 250ml is Storm Men/Ladies 250ml (SKU 6219534). Recorded the written amount 3,000 on INV-1732.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1732",
+        "item": "Storm Men/Ladies 250ml",
+        "sku": "6219534",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Genie oil 5ml",
+      "item": "Genie oil 5 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": "The Tanke listing price is 1,500. Recorded the written amount 1,000 on INV-1730.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1730",
+        "item": "Genie oil 5Ml",
+        "sku": "4262426",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Lasgidi body mist",
+      "item": "Lasgidi body mist",
+      "quantity": 2,
+      "unit_price_stated": 1600,
+      "amount": 3200,
+      "written": "2 x 1,600 = 3,200",
+      "note": "The Tanke listing price is 2,500 each. Recorded 2 units at the written 1,600 on INV-1730.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1730",
+        "item": "Lasgidi Mist Newest",
+        "sku": "4262470",
+        "status": "recorded"
+      }
+    }
+  ]
+}

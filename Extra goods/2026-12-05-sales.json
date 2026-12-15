@@ -1,0 +1,93 @@
+{
+  "source_image": "IMG-20261205-WA0006.jpg",
+  "date_as_written": "5th Dec, Saturday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 2,
+    "units": 3,
+    "written_total": 6900
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-05",
+    "checked_through": "2026-12-11",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1687": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-05",
+        "time_as_displayed": "22:59",
+        "status": "Paid",
+        "amount": 7800,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/73432495",
+        "payment_method": "Cash"
+      }
+    },
+    "notes": [
+      "Invoice #1687 also includes the separately photographed Tanke Desert Genie Body Mist sale. Cash is shown on the invoice; the photo marks Opay for the Silvy socks and Moniepoint for Zabeeb."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "written": "Opay"
+    },
+    {
+      "rows": [
+        2
+      ],
+      "written": "Moniepoint"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Silvy black and brown",
+      "item": "Silvy socks (black and brown)",
+      "quantity": 2,
+      "unit_price_stated": 2200,
+      "amount": 4400,
+      "written": "4400",
+      "note": "Prokip grouped the two socks under Black Silvy Socks. The photo specifies black and brown.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1687",
+        "item": "Black Silvy Socks",
+        "sku": "5845865",
+        "status": "matched_cross_location"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Zabeb big size",
+      "item": "Zabeeb (big size)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1687",
+        "item": "Zabeeb big",
+        "sku": "5604505",
+        "status": "matched_cross_location"
+      }
+    }
+  ]
+}

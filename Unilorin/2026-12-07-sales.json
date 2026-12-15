@@ -1,0 +1,254 @@
+{
+  "source_image": "IMG-20261207-WA0012.jpg",
+  "date_as_written": "07-12-2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 8,
+    "units": 8,
+    "written_total": 42600
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-07",
+    "checked_through": "2026-12-12",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1696": {
+        "location": "Unilorin",
+        "date": "2026-12-07",
+        "time_as_displayed": "23:32",
+        "status": "Paid",
+        "amount": 41600,
+        "invoice_lines": 7,
+        "url": "https://app.prokip.africa/sells/73570076",
+        "payment_method": "Cash"
+      },
+      "INV-1705": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-07",
+        "time_as_displayed": "00:00",
+        "status": "Paid",
+        "amount": 1000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/73815931",
+        "payment_method": "Bank Transfer"
+      }
+    },
+    "notes": [
+      "The existing invoice is marked paid in Cash; the photograph has entries in its Transfer column.",
+      "Existing invoice #1696 covers seven handwritten lines. Row #3 was recorded under Extra Goods (Both Locations) on INV-1705 as Touch oil 5ml.",
+      "INV-1705 uses Bank Transfer from the marked Transfer column. Prokip displays 00:00 because no sale time was written."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "Additional writing on rows 1 and 4 is not fully clear."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "written": "Friday; on December ... sold out Unilorin",
+      "note": "Stock note beside the line; part is unclear."
+    },
+    {
+      "rows": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "column": "Transfer",
+      "written": "[names and figures along the transfer column]"
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "column": "Cash",
+      "written": "[crossed out]"
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Choco Musk Al Rehab 50ml",
+      "item": "Choco Musk 50 ml (Al Rehab)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5500,
+      "written": "5,500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1696",
+        "item": "CHOKO MUSK 50ML NEW",
+        "sku": "4298470",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Muffaddal (Naseem) 6ml",
+      "item": "Mufaddal 6 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1696",
+        "item": "Mufaddal 6ml Naseem",
+        "sku": "5534611",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Kaly Touch Genie collection 5ml",
+      "item": "Kaly Touch 5 ml (Genie Collection)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "The user confirmed Kaly Touch 5 ml uses Touch oil 5ml in Extra Goods (Both Locations).",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1705",
+        "item": "Touch oil 5ml",
+        "sku": "5856083",
+        "status": "recorded_cross_location"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Hayati Ard Al zaafaran 100ml",
+      "item": "Hayaati 100 ml (Ard Al Zaafaran)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 15000,
+      "written": "15K",
+      "note": null,
+      "question": null,
+      "prokip_match": {
+        "invoice": "1696",
+        "item": "Hayati Black Zaafaran 100ml",
+        "sku": "5614197",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Storm Elixier Noir 200ml",
+      "item": "Storm Elixir Noir body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2600,
+      "written": "2,600 [overwritten]",
+      "note": "The overwritten total reads 2,600; invoice #1696 also shows 2,600. The Prokip label omits Noir and the written size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1696",
+        "item": "STORM ELIXIR SPRAY",
+        "sku": "4298690",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "24k white 30ml",
+      "item": "24K White 30 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000K",
+      "note": "Redundant K after the full amount; invoice #1696 confirms 5,000. The Prokip label groups Rouge and White; the handwritten line specifies White.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1696",
+        "item": "24K ROUGE AND WHITE",
+        "sku": "4298396",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "OMIRU 25ml",
+      "item": "Oniru 25 ml (Summer Scent)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 6000,
+      "written": "6000K",
+      "note": "The handwriting resembles Omiru; Oniru is a Summer Scent 25 ml fragrance. The trailing K follows a complete written amount. Oniru matches the generic Summer Scent listing by brand, size and amount; the Prokip label omits the variant.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1696",
+        "item": "SUMMER SCENT 25ML",
+        "sku": "4298698",
+        "status": "matched"
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Oud Bushra 24ml",
+      "item": "Oud Bushra 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000K",
+      "note": "Redundant K after the full amount; invoice #1696 confirms 5,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1696",
+        "item": "OUD BUSHRA NASEEM 24ML",
+        "sku": "4298620",
+        "status": "matched"
+      }
+    }
+  ]
+}
