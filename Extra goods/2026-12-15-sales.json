@@ -1,0 +1,75 @@
+{
+  "source_image": "IMG-20261216-WA0003.jpg",
+  "date_as_written": "15th Dec, Tuesday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 1500,
+    "recorded_lines": 1,
+    "recorded_amount": 1500,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-15",
+    "checked_through": "2026-12-16",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Tanke"
+    ],
+    "invoices": {
+      "INV-1743": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-15",
+        "time_as_displayed": "21:10",
+        "status": "Paid",
+        "amount": 1500,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74252991",
+        "payment_method": "Other",
+        "note": "Posted on 16 December 2026 for row 1: Zabeeb small at 1,500."
+      }
+    },
+    "notes": [
+      "No invoice existed for 15 December in any store when this photo was read.",
+      "Extra goods photos come from Tanke. Extra Goods was checked first, as the rule requires.",
+      "The sheet has no payment mode column, so the invoice payment is Other."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "right margin",
+      "written": "UMMI FAIZEEN (tentative reading)",
+      "note": "Customer name in the right margin. The reading is unsure."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": "Ummi Faizeen (margin note, uncertain)",
+      "item_as_written": "Zabeb small size",
+      "item": "Zabeeb small",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1500,
+      "written": "1500",
+      "note": "Posted on INV-1743 as Zabeeb small (SKU 5604504, stock 17). Same reading as 9 December row 2 (Zabeb Small size, 1,500). The listing price is 1,500, the same as the written amount.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1743",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Zabeeb small",
+        "sku": "5604504",
+        "status": "recorded"
+      }
+    }
+  ]
+}

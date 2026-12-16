@@ -1,0 +1,177 @@
+{
+  "source_image": "IMG-20261216-WA0004.jpg",
+  "date_as_written": "15th Dec, Tuesday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 4,
+    "written_total": 76000,
+    "recorded_lines": 2,
+    "recorded_amount": 29000,
+    "pending_lines": 2,
+    "pending_amount": 47000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-15",
+    "checked_through": "2026-12-16",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)"
+    ],
+    "invoices": {
+      "INV-1741": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-15",
+        "time_as_displayed": "21:00",
+        "status": "Paid",
+        "amount": 29000,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/preview/74252928",
+        "payment_method": "Other",
+        "note": "Posted on 16 December 2026 for rows 1 and 4: OUD MOOD 100ML at 25,000 and Dove Spray at 4,000."
+      }
+    },
+    "notes": [
+      "No invoice existed for 15 December in any store when this photo was read.",
+      "Rows 2 and 3 are pending and listed in pending-prokip-sales.csv: Angham 100 ml has no Tanke or Extra Goods listing, and Philos Pura 100 ml has zero stock in Tanke.",
+      "A fully crossed-out line between rows 2 and 3 is left out of the rows and the total. It reads Oud Mood ... 100ml with maison Alhambra written under it.",
+      "The sheet total is 76,000: 29,000 on INV-1741, 31,000 pending for Angham and 16,000 pending for Philos Pura.",
+      "Special Goods was not checked for these rows; no row points to that stock location."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "mode of payment",
+      "written": "Opay / Sterling (second word unsure)",
+      "note": "Payment mode for row 1. The sheet mixes Opay and moniepoint, so the invoice payment is Other."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "mode of payment",
+      "written": "Zainab moniepoint",
+      "note": "Payment mode for row 2."
+    },
+    {
+      "rows": [
+        2,
+        3
+      ],
+      "column": "ITEMS",
+      "written": "Oud Mood ... 100ml / maison Alhambra (crossed out)",
+      "note": "A line between rows 2 and 3 is fully crossed out: the item, the unit 0 and the amount are struck through. maison Alhambra is written under it. It is not a sale and is left out of the rows and the total."
+    },
+    {
+      "rows": [
+        3
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint / YAE",
+      "note": "Payment mode for row 3. YAE is written under moniepoint."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint / Zainab",
+      "note": "Payment mode for row 4. Zainab is written under moniepoint."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "Amounts",
+      "written": "4,000 [first digit overwritten]",
+      "note": "The first digit of the Dove amount is written over an older mark. It reads 4,000."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Oud Mood lattafa 100ml",
+      "item": "Oud Mood 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 25000,
+      "written": "25,000",
+      "note": "Posted on INV-1741 as OUD MOOD 100ML. The size 100ml is written above the item name. The Tanke listing price is 30,000; the written 25,000 was kept. Tanke stock of OUD MOOD 100ML was 1 before this sale.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1741",
+        "location": "Tanke",
+        "item": "OUD MOOD 100ML",
+        "sku": "4262564",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Angham lattafa 100ml",
+      "item": "Angham 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 31000,
+      "written": "31,000",
+      "note": "Not recorded. Tanke and Extra Goods have no Angham listing. Special Goods has Angham 100ML (SKU 5723822) at 28,000 with zero stock, but a Tanke sale must not be recorded in Special Goods.",
+      "question": "Angham Lattafa 100 ml, written 31,000, has no listing in Tanke or Extra Goods. Special Goods has Angham 100ML at 28,000 with zero stock. Should the row wait for Tanke stock, or is the item another product?",
+      "prokip_match": null,
+      "prokip_pending": {
+        "status": "pending_upload",
+        "reason": "No Angham listing in Tanke or Extra Goods. Special Goods has Angham 100ML (SKU 5723822) with zero stock and is not a valid location for a Tanke sale."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Philos Pura 100ml",
+      "item": "Philos Pura 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 16000,
+      "written": "16,000",
+      "note": "Not recorded. Tanke lists Philos Pura 100ml (SKU 4767540) at 16,000, the same as the written amount, but stock is zero. Extra Goods has no Philos listing.",
+      "question": "Philos Pura 100 ml at 16,000 has zero stock in Tanke. Should the row wait for stock?",
+      "prokip_match": null,
+      "prokip_pending": {
+        "status": "pending_stock",
+        "reason": "Tanke Philos Pura 100ml (SKU 4767540) has zero stock on 16 December 2026.",
+        "candidate_sku": "4767540"
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Dove Anti-Perspirant spray",
+      "item": "Dove Anti-Perspirant spray",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000 [first digit overwritten]",
+      "note": "Posted on INV-1741 as Dove Spray (SKU 5867954, stock 10). The Tanke listing price is 6,000; the written 4,000 was kept. The other Tanke listing, Dove and sure spray (SKU 4262405), has zero stock and is a Dove and Sure combo.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1741",
+        "location": "Tanke",
+        "item": "Dove Spray",
+        "sku": "5867954",
+        "status": "recorded"
+      }
+    }
+  ]
+}

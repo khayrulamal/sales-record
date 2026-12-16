@@ -1,0 +1,185 @@
+{
+  "source_image": "IMG-20261216-WA0002.jpg",
+  "date_as_written": "15 - 12 - 2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 5,
+    "units": 5,
+    "written_total": 41600,
+    "recorded_lines": 3,
+    "recorded_amount": 18300,
+    "pending_lines": 2,
+    "pending_amount": 23300
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-15",
+    "checked_through": "2026-12-16",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)"
+    ],
+    "invoices": {
+      "INV-1742": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-15",
+        "time_as_displayed": "21:05",
+        "status": "Paid",
+        "amount": 18300,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/preview/74252968",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 16 December 2026 for rows 1, 4 and 5: Lattafa Mists at 7,800, Victory 100ml at 8,000 and Ameer al oud Almas 6ml at 2,500."
+      }
+    },
+    "notes": [
+      "No invoice existed for 15 December in any store when this photo was read.",
+      "Rows 2 and 3 are pending and listed in pending-prokip-sales.csv: Ramz Lattafa 100 ml has no colour written, and Mon jool Addictico 50 ml has no Unilorin listing.",
+      "The sheet total is 41,600: 18,300 on INV-1742, 19,000 pending for Ramz and 4,300 pending for Mon jool Addictico.",
+      "The Transfer column is marked MP on every row and the Cash column is crossed out, so the invoice payment is Bank Transfer.",
+      "2,300 is written in the Transfer column beside rows 3 and 4. It is not clear what it refers to; it is kept as a margin note and not used in any amount."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "column": "Transfer / Cash",
+      "written": "MP marked; Cash crossed out",
+      "note": "Every row has MP ticked in the Transfer column. The Cash column is scribbled out on every row."
+    },
+    {
+      "rows": [
+        1
+      ],
+      "column": "Transfer",
+      "written": "MP Zainab",
+      "note": "Zainab is written beside MP on row 1."
+    },
+    {
+      "rows": [
+        3,
+        4
+      ],
+      "column": "Transfer",
+      "written": "2,300",
+      "note": "2,300 is written in the Transfer column beside rows 3 and 4. The purpose is unclear."
+    },
+    {
+      "rows": [
+        5
+      ],
+      "column": "Cash",
+      "written": "N/A (scribbled)",
+      "note": "The Cash cell of row 5 is scribbled and looks like N/A."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Lattafa Eclaire body mist 250ml",
+      "item": "Lattafa Eclaire body mist 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 7800,
+      "written": "7800",
+      "note": "Posted on INV-1742 as Lattafa Mists (SKU 5457234, stock 6). Unilorin has no Eclaire body mist listing; the generic Lattafa Mists item was used for Lattafa body mists on 4 December row 2. The listing price is 9,000; the written 7,800 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1742",
+        "location": "Unilorin",
+        "item": "Lattafa Mists",
+        "sku": "5457234",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Ramz Lattafa 100ml",
+      "item": "Ramz Lattafa 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 19000,
+      "written": "19,000",
+      "note": "Not recorded. Unilorin lists two Ramz 100 ml items: RAMZ SILVER 100ML (SKU 4324762, 20,000, stock 2) and Ramz Gold (SKU 4632317, 25,000, stock 6). The sheet gives no colour and the written 19,000 matches neither price.",
+      "question": "Ramz Lattafa 100 ml at 19,000: is it RAMZ SILVER 100ML (20,000) or Ramz Gold (25,000)?",
+      "prokip_match": null,
+      "prokip_pending": {
+        "status": "pending_upload",
+        "reason": "Two Ramz 100 ml listings in Unilorin and the sheet gives no colour."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Mon jool Addictico 50ml",
+      "item": "Mon jool Addictico 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4300,
+      "written": "4300",
+      "note": "Not recorded. Unilorin has no Mon jool or Addictico listing. Tanke has Munjool Genie 50ml (SKU 6764764) at 4,300, the item confirmed for the written Genie Monjoo mud 50ml on 6 December, but this is a Unilorin sale and the word Addictico is not on that label.",
+      "question": "Mon jool Addictico 50 ml at 4,300 has no Unilorin listing. Is it the Munjool Genie 50ml item, or another product to add to Unilorin?",
+      "prokip_match": null,
+      "prokip_pending": {
+        "status": "pending_upload",
+        "reason": "No Mon jool Addictico listing in Unilorin."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Victory Elixir 100ml",
+      "item": "Victory Elixir 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 8000,
+      "written": "8000",
+      "note": "Posted on INV-1742 as Victory 100ml (SKU 6801102, stock 1). Victory Elixir 100 ml is the approved alias for the generic Victory 100ml item. The Unilorin listing price is 13,000; the written 8,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1742",
+        "location": "Unilorin",
+        "item": "Victory 100ml",
+        "sku": "6801102",
+        "status": "recorded"
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "name": null,
+      "item_as_written": "Ameer Al Oud 6ml",
+      "item": "Ameer Al Oud 6 ml (Almas)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": "Posted on INV-1742 as Ameer al oud Almas 6ml (SKU 4915317, stock 1). The listing price is 2,500, the same as the written amount.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1742",
+        "location": "Unilorin",
+        "item": "Ameer al oud Almas 6ml",
+        "sku": "4915317",
+        "status": "recorded"
+      }
+    }
+  ]
+}

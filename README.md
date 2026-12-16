@@ -259,18 +259,28 @@ for the login, or set the two environment variables.
 
 - Photos and records from 1 to 15 December 2026 for all four stores. Every photo
   is extracted and sits in its store `Archive/` folder, also the photos that
-  still carry pending rows: 47 photos, 47 records, 47 CSVs.
-- 5 rows still pending, see `pending-prokip-sales.csv`:
+  still carry pending rows: 50 photos, 50 records, 50 CSVs.
+- 9 rows still pending, see `pending-prokip-sales.csv`:
   - Tanke 14 December rows 5 and 9. The user asked on 15 December 2026 to keep
     both pending for the picture date. Row 5 is the unclear `Paper Air freshener`
     at 1,000; its money still sits on INV-1736 as a second AER line and that line
     must come off the invoice or be corrected. Row 9 is `Oud Mood 30ml`, which has
     no 30 ml listing in Tanke.
+  - Tanke 15 December row 2 `Angham lattafa 100ml` at 31,000: no Tanke or Extra
+    Goods listing. Special Goods has Angham 100ML with zero stock, which is not a
+    valid location for a Tanke sale. Row 3 `Philos Pura 100ml` at 16,000: Tanke
+    SKU 4767540 has zero stock.
+  - Unilorin 15 December row 2 `Ramz Lattafa 100ml` at 19,000: the sheet gives no
+    colour, and Unilorin lists RAMZ SILVER 100ML (20,000) and Ramz Gold (25,000).
+    Row 3 `Mon jool Addictico 50ml` at 4,300: no Unilorin listing.
   - Two Unilorin rows that wait for stock, one Tanke row (Rayan) that waits for
     stock.
 - The Special Goods alarm of 13 December stays on its row but is settled in Prokip:
   the user confirmed it is a Tanke sale and INV-1731 stands. Only the physical
   Special goods sheet still needs a correction.
-- Highest invoice seen: INV-1740. The 14 December photo of Tanke is split across
-  INV-1736 (27,500), INV-1738 (15,000) and INV-1740 (14,000).
-- Unrecorded amount: 13,000 on the Tanke 14 December photo, 4,300 on Unilorin.
+- Highest invoice seen: INV-1743. The 15 December photos were posted on 16 December
+  2026: Tanke INV-1741 (29,000), Unilorin INV-1742 (18,300), Extra Goods INV-1743
+  (1,500). The 14 December photo of Tanke is split across INV-1736 (27,500),
+  INV-1738 (15,000) and INV-1740 (14,000).
+- Unrecorded amount: 60,000 on Tanke (13,000 on 14 December, 47,000 on 15
+  December) and 27,600 on Unilorin. Total 87,600.
