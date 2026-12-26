@@ -1,0 +1,350 @@
+{
+  "source_image": "IMG-20261221-WA0017.jpg",
+  "date_as_written": "20th Dec, Sunday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 6,
+    "units": 7,
+    "written_total": 19000,
+    "recorded_lines": 6,
+    "recorded_amount": 19000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-20",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Alfawzaan's Store Tanke",
+      "Extra Goods (Both Locations)",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1770": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-20",
+        "time_as_displayed": "22:10",
+        "status": "Paid",
+        "amount": 17500,
+        "invoice_lines": 5,
+        "url": "https://app.prokip.africa/sells/75613437",
+        "payment_method": "Other",
+        "note": "Posted on 22 December 2026 for rows 3-6, then row 2 Club de Nuit men Spray at the written 4,000 was added on 22 December 2026 after the user confirmed it is Tanke Club de nuit Spray (SKU 6219476). Invoice now holds rows 2-6 for 17,500. Row 1 is on Extra Goods invoice 1772."
+      },
+      "1772": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-20",
+        "time_as_displayed": "22:25",
+        "status": "Paid",
+        "amount": 1500,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/75616817",
+        "payment_method": "Cash",
+        "note": "Tanke sale from this photo, row 1 Desert body mist at the written 1,500, recorded cross-location in Extra Goods on 22 December 2026 as Desert Genie Body Mist (SKU 6220672, list 800) after the user confirmed it is the same Genie desert. The source photo's separate Cash mark is used."
+      }
+    },
+    "notes": [
+      "No invoice existed for 20 or 21 December 2026 before this run.",
+      "Row 1 Desert body mist 1,500: the user confirmed on 22 December 2026 that it is the Extra Goods Genie desert item, Desert Genie Body Mist (SKU 6220672, stock 30, list 800). Recorded cross-location on Extra Goods invoice 1772 at the written 1,500; Tanke has no Desert listing.",
+      "Row 2 Club de Nuit men Spray at the written 4,000: the first digit of the amount is overwritten, and the user confirmed on 22 December 2026 that the item is Tanke Club de nuit Spray (SKU 6219476, stock 2, list 5,000). Added to Tanke invoice 1770 at the written 4,000.",
+      "Row 3 Lattafa body spray at the written 4,000 is recorded on Tanke invoice 1770 as Lattafa 200ml Spray Latest (SKU 4262471, stock 78, list 4,500), the generic Tanke Lattafa spray listing used on 8 and 12 December.",
+      "Row 4 Tayiba Naseem oil 6ml at 1,000 is recorded on TAYYIBA 8ML (SKU 4599031, stock 6, list 2,000) under the approved Naseem oil 6/8 ml rule; the written 6 ml and 1,000 are kept.",
+      "Row 5 Candy Naseem oil 6ml at 1,000 is recorded on Candy 8Ml Nazeem (SKU 4256697, stock 3, list 2,000) under the same Naseem oil 6/8 ml rule; the written 6 ml and 1,000 are kept.",
+      "Row 6 Azhar Naseem oil 24ml is written 2x3750 with 7500 in the amount cell; recorded as 2 units of Azhar Nazeem 24Ml new (SKU 4256659, stock 2, list 5,000) at 3,750 each = 7,500.",
+      "The mode-of-payment column mixes moniepoint marks with Opay on row 6, so invoice 1770 uses Other; the written modes are kept in source_margin_notes. Row 1 is Cash on Extra Goods invoice 1772."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "mode of payment",
+      "written": "Cash",
+      "note": "Cash written beside row 1."
+    },
+    {
+      "rows": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint",
+      "note": "Moniepoint marked beside rows 2-5."
+    },
+    {
+      "rows": [
+        6
+      ],
+      "column": "mode of payment",
+      "written": "Opay",
+      "note": "Opay written beside row 6."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Desert body mist",
+      "item": "Desert Genie Body Mist 40 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1500,
+      "written": "1500",
+      "note": "Posted on 22 December 2026 in Extra Goods (Both Locations) on invoice 1772 as Desert Genie Body Mist (SKU 6220672, list 800) at the written 1,500. The user confirmed on 22 December 2026 that Desert body mist is the same Genie desert item stocked in Extra Goods. Tanke has no Desert listing.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1772",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Desert Genie Body Mist",
+        "sku": "6220672",
+        "status": "recorded_cross_location",
+        "variation_id": 6635594
+      },
+      "website_order": {
+        "order_id": "8ac0e58b-9c11-4aa2-b8e9-dbd5c070ad64",
+        "order_ref": "Order #8ac0e58b",
+        "outlet": "tanke",
+        "product": "Desert Genie Body Mist",
+        "website_product_id": "8ce48ef2-a882-4f27-86a3-52e010618bfa",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 1500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:36:39.700586+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 1 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Club de Nuit men Spray",
+      "item": "Club de nuit Spray",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000 [first digit overwritten]",
+      "note": "Posted on 22 December 2026 on Tanke invoice 1770 as Club de nuit Spray (SKU 6219476, stock 2, list 5,000) at the written 4,000. The user confirmed on 22 December 2026 that Club de Nuit men Spray is the Club de nuit Spray listing. The first digit of the written amount is overwritten; 4,000 was used.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1770",
+        "location": "Tanke",
+        "item": "Club de nuit Spray",
+        "sku": "6219476",
+        "status": "recorded",
+        "variation_id": 6634392
+      },
+      "website_order": {
+        "order_id": "40d4edff-942b-4041-953e-28c7e8ef1029",
+        "order_ref": "Order #40d4edff",
+        "outlet": "tanke",
+        "product": "Club De Nuit Spray",
+        "website_product_id": "21cb7f29-b924-4639-bb28-dfd66f4edbcf",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:09:59.473788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Tanke row 2 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Lattafa body spray",
+      "item": "Lattafa body spray",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000 [first digit overwritten]",
+      "note": "Posted on 22 December 2026 on Tanke invoice 1770 as Lattafa 200ml Spray Latest (SKU 4262471, stock 78) at the written 4,000. The listing price is 4,500 and the generic label omits the scent. Same generic listing as 8 and 12 December row 3 and row 8.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1770",
+        "location": "Tanke",
+        "item": "Lattafa 200ml Spray Latest",
+        "sku": "4262471",
+        "status": "recorded",
+        "variation_id": 4606070
+      },
+      "website_order": {
+        "order_id": "40d4edff-942b-4041-953e-28c7e8ef1029",
+        "order_ref": "Order #40d4edff",
+        "outlet": "tanke",
+        "product": "LATTAFA 200ML SPRAY",
+        "website_product_id": "86ad81b2-7324-40e0-8ae0-9991054bc29c",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:09:59.473788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Tanke row 3 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Tayiba Naseem oil 6ml",
+      "item": "Tayiba Naseem oil 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "Posted on 22 December 2026 on Tanke invoice 1770 as TAYYIBA 8ML (SKU 4599031, stock 6, list 2,000) under the approved Naseem oil 6/8 ml rule. The written 6 ml is retained and the written 1,000 is kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1770",
+        "location": "Tanke",
+        "item": "TAYYIBA 8ML",
+        "sku": "4599031",
+        "status": "recorded",
+        "variation_id": 4958805
+      },
+      "website_order": {
+        "order_id": "40d4edff-942b-4041-953e-28c7e8ef1029",
+        "order_ref": "Order #40d4edff",
+        "outlet": "tanke",
+        "product": "TAYYIBA 8ML",
+        "website_product_id": "a43f4c32-a52b-4b92-9610-af10cda55ae1",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:09:59.473788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Tanke row 4 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Candy Naseem oil 6ml",
+      "item": "Candy Naseem oil 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "Posted on 22 December 2026 on Tanke invoice 1770 as Candy 8Ml Nazeem (SKU 4256697, stock 3, list 2,000) under the approved Naseem oil 6/8 ml rule. The written 6 ml is retained and the written 1,000 is kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1770",
+        "location": "Tanke",
+        "item": "Candy 8Ml Nazeem",
+        "sku": "4256697",
+        "status": "recorded",
+        "variation_id": 4600296
+      },
+      "website_order": {
+        "order_id": "40d4edff-942b-4041-953e-28c7e8ef1029",
+        "order_ref": "Order #40d4edff",
+        "outlet": "tanke",
+        "product": "CANDY 8ML NASEEM",
+        "website_product_id": "af682075-889f-4fdf-addb-26eb1fa2b57c",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:09:59.473788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Tanke row 5 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Azhar Naseem oil 24ml",
+      "item": "Azhar Naseem oil 24 ml",
+      "quantity": 2,
+      "unit_price_stated": 3750,
+      "amount": 7500,
+      "written": "2x3750 / 7500",
+      "note": "Posted on 22 December 2026 on Tanke invoice 1770 as 2 units of Azhar Nazeem 24Ml new (SKU 4256659, stock 2, list 5,000) at 3,750 each = 7,500, using the quantity and unit price written in the row.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1770",
+        "location": "Tanke",
+        "item": "Azhar Nazeem 24Ml new",
+        "sku": "4256659",
+        "status": "recorded",
+        "variation_id": 4600258
+      },
+      "website_order": {
+        "order_id": "97cbd26a-d7de-43dd-b855-7c6f6f766dea",
+        "order_ref": "Order #97cbd26a",
+        "outlet": "tanke",
+        "product": "Azhar Nazeem 24Ml new",
+        "website_product_id": "9fe763f7-402c-4fa3-8869-a467a3e26257",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 3750,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:46:40.583404+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 6 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "40d4edff-942b-4041-953e-28c7e8ef1029": {
+        "order_ref": "Order #40d4edff",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:09:59.473788+00:00",
+        "verified_at": "2026-12-23T11:09:59.473788+00:00",
+        "total_amount": 10000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 2,
+            "product": "Club De Nuit Spray",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 3,
+            "product": "LATTAFA 200ML SPRAY",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 4,
+            "product": "TAYYIBA 8ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1000
+          },
+          {
+            "row": 5,
+            "product": "CANDY 8ML NASEEM",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-20 Tanke handwritten sales (2026-12-20-sales.json) rows 2, 3, 4, 5. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

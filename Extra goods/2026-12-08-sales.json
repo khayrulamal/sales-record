@@ -76,6 +76,20 @@
         "item": "Cup Prayer Mat",
         "sku": "5856087",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "9b289b3a-146c-4771-87f5-7cbdc44c1d09",
+        "order_ref": "Order #9b289b3a",
+        "outlet": "tanke",
+        "product": "Cup Prayer Mat",
+        "website_product_id": "408d033d-b0b7-4691-928b-a165eb5c90ae",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 10000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:48:02.289823+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Extra goods row 1 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -96,6 +110,20 @@
         "item": "Cufflinks grade 2",
         "sku": "5604526",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "9b289b3a-146c-4771-87f5-7cbdc44c1d09",
+        "order_ref": "Order #9b289b3a",
+        "outlet": "tanke",
+        "product": "Cufflinks grade 2",
+        "website_product_id": "b97bb0d6-efac-4424-93ae-f6e0a6327151",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:48:02.289823+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Extra goods row 2 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -116,6 +144,20 @@
         "item": "Gerrard cap",
         "sku": "5604517",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "9b289b3a-146c-4771-87f5-7cbdc44c1d09",
+        "order_ref": "Order #9b289b3a",
+        "outlet": "tanke",
+        "product": "Gerrard cap",
+        "website_product_id": "122a3241-e128-47ec-9d87-e4bef548c61f",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:48:02.289823+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Extra goods row 3 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -129,14 +171,86 @@
       "unit_price_stated": null,
       "amount": 20000,
       "written": "20,000",
-      "note": null,
+      "note": " Website order #cf5d60a9 (outlet tanke, grade extra, 1 x 20,000 written, paid) created 23 Dec 2026 via direct Supabase route to align website stock with Prokip INV-1715.",
       "question": null,
       "prokip_match": {
         "invoice": "INV-1715",
         "item": "Salah Wrist Watch",
         "sku": "6764876",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "cf5d60a9-0e6b-48ed-8ea1-98e13cae334d",
+        "order_ref": "Order #cf5d60a9",
+        "outlet": "tanke",
+        "product": "Salah Wrist Watch",
+        "website_product_id": "c53f3e3f-d41d-42a0-9484-6702b8e20f9a",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 20000,
+        "status": "paid_verified",
+        "verified_at": "2026-12-23",
+        "daily_sales_date": "2026-12-23",
+        "note": "Recorded via direct Supabase route on 23 Dec 2026 to match Prokip INV-1715 (2026-12-08). Daily Sales groups by website order created date, so it appears on 23 Dec 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "mode": "direct_supabase",
+    "orders": {
+      "cf5d60a9-0e6b-48ed-8ea1-98e13cae334d": {
+        "order_ref": "Order #cf5d60a9",
+        "outlet": "tanke",
+        "status": "paid",
+        "total_amount": 20000,
+        "created_at": "2026-12-23T08:40:00+00:00",
+        "verified_at": "2026-12-23T08:40:00+00:00",
+        "daily_sales_date": "2026-12-23",
+        "lines": [
+          {
+            "row": 4,
+            "product": "Salah Wrist Watch",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 20000
+          }
+        ],
+        "note": "Backfill of Extra goods 2026-12-08 row 4 after website product upload; matches Prokip INV-1715."
+      },
+      "9b289b3a-146c-4771-87f5-7cbdc44c1d09": {
+        "order_ref": "Order #9b289b3a",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:48:02.289823+00:00",
+        "verified_at": "2026-12-23T10:48:02.289823+00:00",
+        "total_amount": 15000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Cup Prayer Mat",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 10000
+          },
+          {
+            "row": 2,
+            "product": "Cufflinks grade 2",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 2500
+          },
+          {
+            "row": 3,
+            "product": "Gerrard cap",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 2500
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-08 Extra goods handwritten sales (2026-12-08-sales.json) rows 1, 2, 3. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

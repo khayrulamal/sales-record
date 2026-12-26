@@ -1,0 +1,426 @@
+{
+  "source_image": "IMG-20261218-WA0004.jpg",
+  "date_as_written": "18-12-2026 friday",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 7,
+    "units": 7,
+    "written_total": 37300,
+    "recorded_lines": 7,
+    "recorded_amount": 37300,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-18",
+    "checked_through": "2026-12-19",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1762": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-18",
+        "time_as_displayed": "21:50",
+        "status": "Paid",
+        "amount": 37300,
+        "invoice_lines": 7,
+        "url": "https://app.prokip.africa/sells/75393899",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 19 December 2026 for rows 1-7 at the written amounts on Unilorin invoice 1762 (plain POS number)."
+      }
+    },
+    "notes": [
+      "The 18 December Unilorin photo was read and posted on 19 December 2026 on invoice 1762, total 37,300.",
+      "The Cash column entries are scribbled out on every row and the Transfer column carries ticks/MP, so the invoice uses Bank Transfer.",
+      "The user confirmed on 19 December 2026 that the Transfer column annotations (the 20K bracket over rows 1-2 and the diagonal Helen / 3000 note over rows 5-6) do not affect the prices; both rows 5 and 6 have distinct written prices (3,300 and 3,500), so the written line prices stand and the annotations are kept only as margin notes.",
+      "Row 2 Deniyah Naseem 24ml was confirmed by the user as DALIYA 24ML NASEEM (not Dani 24ml Naseem Oil).",
+      "Row 7 Genie mosuf oil Small 5ml was confirmed by the user as GENIE OIL at the written 1,000.",
+      "Row 1 Tusk Another 31 100ml was confirmed by the user as TUSK PERFUME 100ML at the written 15,000.",
+      "Row 4 Riggs London dynamo, row 5 Confetti Diva and row 3 Bee Sugar Naseem are recorded on the shared generic Unilorin listings RIGGS SPRAY, CONFETTI SPRAY and BE SUGAR 24ML NASEEM; the labels omit the variant words and the written prices differ from the listing prices."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "Transfer",
+      "written": "20K / MP [tick/bracket over rows 1-2]",
+      "note": "20,000 equals the two written line prices (15,000 + 5,000); the user said on 19 December 2026 to disregard the Transfer column. Not used for pricing."
+    },
+    {
+      "rows": [
+        2,
+        3
+      ],
+      "column": "Transfer",
+      "written": "MP [tick spanning rows 2-3]",
+      "note": "Transfer marked MP."
+    },
+    {
+      "rows": [
+        3
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "Transfer marked MP."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "Transfer",
+      "written": "MP [underlined]",
+      "note": "Transfer marked MP."
+    },
+    {
+      "rows": [
+        5,
+        6
+      ],
+      "column": "Transfer",
+      "written": "Helen / 3000 [diagonal bracket spanning rows 5-6]",
+      "note": "Name Helen and 3,000 written diagonally across rows 5-6 in an enclosed bracket/chevron. The user confirmed on 19 December 2026 that the diagonal line does not affect the price and should be disregarded, since rows 5 and 6 have distinct written prices (3,300 and 3,500)."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "column": "Cash",
+      "written": "[scribbled out]",
+      "note": "Cash column entries are scribbled out on every row."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Tusk Another 31 100ml",
+      "item": "Tusk Another 31 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 15000,
+      "written": "15,000",
+      "note": "The user confirmed on 19 December 2026 that Tusk Another 31 100 ml is recorded on Unilorin TUSK PERFUME 100ML (stock 5, listing 12,000). Kept the written 15,000. The Prokip label omits Another 31.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1762",
+        "location": "Unilorin",
+        "item": "TUSK PERFUME 100ML",
+        "sku": "4298708",
+        "status": "recorded",
+        "variation_id": 4643603
+      },
+      "website_order": {
+        "order_id": "809e273f-75cb-4dd0-9419-08b034c0220b",
+        "order_ref": "Order #809e273f",
+        "outlet": "unilorin",
+        "product": "TUSK PERFUME 100ML",
+        "website_product_id": "ec2cf5af-e43b-44b9-97ad-9afd67db5db2",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 15000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:06:53.973777+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Unilorin row 1 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Deniyah Naseem 24ml",
+      "item": "Daliya Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": "The handwriting reads Deniyah/Daniyah; the user confirmed on 19 December 2026 that it is DALIYA 24ML NASEEM (stock 7, listing 5,000). The written 5,000 agrees.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1762",
+        "location": "Unilorin",
+        "item": "DALIYA 24ML NASEEM",
+        "sku": "4298480",
+        "status": "recorded",
+        "variation_id": 4643375
+      },
+      "website_order": {
+        "order_id": "809e273f-75cb-4dd0-9419-08b034c0220b",
+        "order_ref": "Order #809e273f",
+        "outlet": "unilorin",
+        "product": "Daliya Naseem 24ml",
+        "website_product_id": "215d8262-dbb1-4fe0-9d02-4a07dd8403b2",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:06:53.973777+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Unilorin row 2 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Bee Sugar Naseem 24ml",
+      "item": "Be Sugar Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5500,
+      "written": "5500",
+      "note": "Recorded on Unilorin BE SUGAR 24ML NASEEM (stock 5, listing 5,000) at the written 5,500. The label reads BE SUGAR; the photo reads Bee Sugar.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1762",
+        "location": "Unilorin",
+        "item": "BE SUGAR 24ML NASEEM",
+        "sku": "4298443",
+        "status": "recorded",
+        "variation_id": 4643338
+      },
+      "website_order": {
+        "order_id": "809e273f-75cb-4dd0-9419-08b034c0220b",
+        "order_ref": "Order #809e273f",
+        "outlet": "unilorin",
+        "product": "Be Sugar 24Ml Naseem",
+        "website_product_id": "f9aae904-e89d-42af-8431-f7780da69c88",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:06:53.973777+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Unilorin row 3 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Riggs london dynamo 250ml",
+      "item": "Riggs London Dynamo body spray 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "Recorded on the shared Unilorin RIGGS SPRAY listing (stock 25, listing 4,500) at the written 4,000. The label omits London Dynamo; all Riggs sprays are 250 ml under JAN_SKILLS.md S-017.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1762",
+        "location": "Unilorin",
+        "item": "RIGGS SPRAY",
+        "sku": "4287162",
+        "status": "recorded",
+        "variation_id": 4631781
+      },
+      "website_order": {
+        "order_id": "809e273f-75cb-4dd0-9419-08b034c0220b",
+        "order_ref": "Order #809e273f",
+        "outlet": "unilorin",
+        "product": "RIGGS SPRAY LATEST",
+        "website_product_id": "cec85cf4-bda8-46ae-8348-198a658c8ba9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:06:53.973777+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Unilorin row 4 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Confetti Diva 250ml",
+      "item": "Confetti Diva body spray 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3300,
+      "written": "3,300",
+      "note": "Recorded on Unilorin CONFETTI SPRAY (stock 8, listing 4,500) at the written 3,300. The label omits Diva; Confetti Diva spray is 250 ml under JAN_SKILLS.md S-005.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1762",
+        "location": "Unilorin",
+        "item": "CONFETTI SPRAY",
+        "sku": "4298479",
+        "status": "recorded",
+        "variation_id": 4643374
+      },
+      "website_order": {
+        "order_id": "809e273f-75cb-4dd0-9419-08b034c0220b",
+        "order_ref": "Order #809e273f",
+        "outlet": "unilorin",
+        "product": "CONFETTI SPRAY",
+        "website_product_id": "d309fdfd-0ef5-4148-9211-a0303c91deb3",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3300,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:06:53.973777+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Unilorin row 5 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Genie Imperio My way 25ml",
+      "item": "Genie Imperio My Way 25 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3500,
+      "written": "3,500",
+      "note": "Recorded on Unilorin MY WAY IMPERIO NEW (stock 3, listing 4,500) at the written 3,500, matching earlier Unilorin Imperio Genie My Way rows (4 December). The Prokip label omits the 25 ml size.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1762",
+        "location": "Unilorin",
+        "item": "MY WAY IMPERIO NEW",
+        "sku": "4298591",
+        "status": "recorded",
+        "variation_id": 4643486
+      },
+      "website_order": {
+        "order_id": "809e273f-75cb-4dd0-9419-08b034c0220b",
+        "order_ref": "Order #809e273f",
+        "outlet": "unilorin",
+        "product": "IMPERIO MY WAY 25ML GENIE",
+        "website_product_id": "0c0708c8-198c-4e2f-9838-f295abdee8e4",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:06:53.973777+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Unilorin row 6 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Genie mosuf oil Small 5ml",
+      "item": "Genie Mosuf oil 5 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": "Written Genie mosuf oil Small in the 5 ml column; the user confirmed on 19 December 2026 that it is recorded on Unilorin GENIE OIL (stock 183, listing 1,200) at the written 1,000. Unilorin has no Mosuf 5 ml oil listing.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1762",
+        "location": "Unilorin",
+        "item": "GENIE OIL",
+        "sku": "4298510",
+        "status": "recorded",
+        "variation_id": 4643405
+      },
+      "website_order": {
+        "order_id": "809e273f-75cb-4dd0-9419-08b034c0220b",
+        "order_ref": "Order #809e273f",
+        "outlet": "unilorin",
+        "product": "Genie oil 5Ml",
+        "website_product_id": "5ddbb96d-43c8-4d98-9ee6-c8d94deafd9e",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:06:53.973777+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Unilorin row 7 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "809e273f-75cb-4dd0-9419-08b034c0220b": {
+        "order_ref": "Order #809e273f",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T11:06:53.973777+00:00",
+        "verified_at": "2026-12-23T11:06:53.973777+00:00",
+        "total_amount": 37300,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "TUSK PERFUME 100ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 15000
+          },
+          {
+            "row": 2,
+            "product": "Daliya Naseem 24ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          },
+          {
+            "row": 3,
+            "product": "Be Sugar 24Ml Naseem",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5500
+          },
+          {
+            "row": 4,
+            "product": "RIGGS SPRAY LATEST",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 5,
+            "product": "CONFETTI SPRAY",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3300
+          },
+          {
+            "row": 6,
+            "product": "IMPERIO MY WAY 25ML GENIE",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3500
+          },
+          {
+            "row": 7,
+            "product": "Genie oil 5Ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-18 Unilorin handwritten sales (2026-12-18-sales.json) rows 1, 2, 3, 4, 5, 6, 7. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

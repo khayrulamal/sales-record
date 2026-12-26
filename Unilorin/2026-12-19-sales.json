@@ -1,0 +1,220 @@
+{
+  "source_image": "IMG-20261221-WA0012.jpg",
+  "date_as_written": "19/12/2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 3,
+    "units": 4,
+    "written_total": 5100,
+    "recorded_lines": 3,
+    "recorded_amount": 5100,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-19",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1767": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-19",
+        "time_as_displayed": "22:10",
+        "status": "Paid",
+        "amount": 1800,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/75608671",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 22 December 2026 for row 3 genie desert body mist 40ml x2 at 2 x 900 = 1,800, cross-location in Extra Goods as Desert Genie Body Mist (SKU 6220672, stock 30, list 800). Rows 1 and 2 stay pending."
+      },
+      "1771": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-19",
+        "time_as_displayed": "22:20",
+        "status": "Paid",
+        "amount": 3300,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/75614702",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 22 December 2026 for rows 1 and 2: lasgidi pistachio crush and lasgidi gelato crush, recorded on LASGIDI VANILLA CRUSH MIST (SKU 4298551, list 2,000) at 1 unit each for 1,650 each = 3,300. The user confirmed on 22 December 2026 that the diagonal price 3,300 was written for both rows together and is split equally, 1,650 each, and that the Lasgidi Vanilla Crush listing is used."
+      }
+    },
+    "notes": [
+      "No invoice existed for 19, 20 or 21 December 2026 before this run; the 19 December invoices 1763-1766 belong to already-saved Tanke and Extra goods photos.",
+      "Rows 1 and 2 lasgidi pistachio crush 100ml and lasgidi gelato crush 100ml: the slanted price 3,300 is written diagonally once for both rows. The user confirmed on 22 December 2026 to split it equally, 1,650 each, and to record both on LASGIDI VANILLA CRUSH MIST (SKU 4298551, stock 32, list 2,000). Posted on Unilorin invoice 1771 for 3,300. The written 3,300 is the combined amount; per-row amounts 1,650 each are the user-confirmed allocation.",
+      "Row 3 genie desert body mist 40ml x2 at the written 1,800 (2 x 900) follows the earlier cross-location precedent on Unilorin 4 December row 7 and 17 December row 9, which were recorded in Extra Goods as Desert Genie Body Mist (SKU 6220672). It is on Extra Goods invoice 1767; written 1,800 is kept.",
+      "The Transfer column has a bracket/diagonal mark with Aminat MP across rows 1-2 and a second marmamatic / MP scribble across rows 2-3; the Cash column is scribbled out. The annotations are kept as margin notes only.",
+      "The posted invoices use Bank Transfer because the Transfer column carries the MP marks and Cash is crossed out."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "Transfer",
+      "written": "Aminat / MP [bracket and diagonal mark across rows 1-2]",
+      "note": "Name Aminat and MP in the Transfer column with a bracket/diagonal line spanning rows 1 and 2. Not used for pricing; the diagonal price 3,300 across rows 1-2 was confirmed on 22 December 2026 as shared equally, 1,650 each."
+    },
+    {
+      "rows": [
+        2,
+        3
+      ],
+      "column": "Transfer",
+      "written": "marmamatic / MP (tentative reading) [bracket across rows 2-3]",
+      "note": "Second name/word with MP and a bracket spanning rows 2 and 3; cylinder letters unclear. Same word as on 17 December row 9 and 18 December."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "column": "Cash",
+      "written": "[scribbled out]",
+      "note": "Cash column entries are scribbled out."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "lasgidi pistachio crush 100ml",
+      "item": "Lasgidi Vanilla Crush Mist 100 ml",
+      "quantity": 1,
+      "unit_price_stated": 1650,
+      "amount": 1650,
+      "written": "3,300 [written diagonally for rows 1-2; shared, 1,650 each by user confirmation]",
+      "note": "Lasgidi pistachio crush 100ml: the diagonal price 3,300 is written once for rows 1 and 2. The user confirmed on 22 December 2026 to split it equally, 1,650 each, and to record it on Unilorin LASGIDI VANILLA CRUSH MIST (SKU 4298551, stock 32, list 2,000). Posted on Unilorin invoice 1771 at 1,650. The listing price is 2,000; the allocated amount was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1771",
+        "location": "Unilorin",
+        "item": "LASGIDI VANILLA CRUSH MIST",
+        "sku": "4298551",
+        "status": "recorded",
+        "variation_id": 4643446
+      },
+      "website_order": {
+        "order_id": "b3299b02-3c7a-45a3-b63b-8438d0464ac1",
+        "order_ref": "Order #b3299b02",
+        "outlet": "unilorin",
+        "product": "Lasgidi Mist Newest",
+        "website_product_id": "263c6d1a-0ca7-4628-a2e6-c46a52b6bb33",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1650,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:53:56.30327+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Unilorin row 1 (2026-12-19-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "lasgidi gelato crush 100ml",
+      "item": "Lasgidi Vanilla Crush Mist 100 ml",
+      "quantity": 1,
+      "unit_price_stated": 1650,
+      "amount": 1650,
+      "written": "3,300 [written diagonally for rows 1-2; shared, 1,650 each by user confirmation]",
+      "note": "Lasgidi gelato crush 100ml: the diagonal price 3,300 is written once for rows 1 and 2. The user confirmed on 22 December 2026 to split it equally, 1,650 each, and to record it on Unilorin LASGIDI VANILLA CRUSH MIST (SKU 4298551, stock 32, list 2,000). Posted on Unilorin invoice 1771 at 1,650. The listing price is 2,000; the allocated amount was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1771",
+        "location": "Unilorin",
+        "item": "LASGIDI VANILLA CRUSH MIST",
+        "sku": "4298551",
+        "status": "recorded",
+        "variation_id": 4643446
+      },
+      "website_order": {
+        "order_id": "b3299b02-3c7a-45a3-b63b-8438d0464ac1",
+        "order_ref": "Order #b3299b02",
+        "outlet": "unilorin",
+        "product": "Lasgidi Mist Newest",
+        "website_product_id": "263c6d1a-0ca7-4628-a2e6-c46a52b6bb33",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1650,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:53:56.30327+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Unilorin row 2 (2026-12-19-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "genie desert body mist 40ml x2",
+      "item": "Genie Desert Body Mist 40 ml",
+      "quantity": 2,
+      "unit_price_stated": 900,
+      "amount": 1800,
+      "written": "1,800",
+      "note": "Posted on 22 December 2026 in Extra Goods (Both Locations) on invoice 1767 as 2 units of Desert Genie Body Mist (SKU 6220672, stock 30, list 800) at 900 each = 1,800, at the written total. Same cross-location mapping as Unilorin 4 December row 7 and 17 December row 9. The word mist is written above body.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1767",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Desert Genie Body Mist",
+        "sku": "6220672",
+        "status": "recorded_cross_location",
+        "variation_id": 6635594
+      },
+      "website_order": {
+        "order_id": "37e57028-050a-4036-8caa-8788b16f021d",
+        "order_ref": "Order #37e57028",
+        "outlet": "unilorin",
+        "product": "Desert Genie Body Mist",
+        "website_product_id": "8ce48ef2-a882-4f27-86a3-52e010618bfa",
+        "grade": "extra",
+        "quantity": 2,
+        "unit_price": 1800,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:09:01.971446+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Unilorin row 3 (2026-12-19-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "37e57028-050a-4036-8caa-8788b16f021d": {
+        "order_ref": "Order #37e57028",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T11:09:01.971446+00:00",
+        "verified_at": "2026-12-23T11:09:01.971446+00:00",
+        "total_amount": 1800,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 3,
+            "product": "Desert Genie Body Mist",
+            "grade": "extra",
+            "quantity": 2,
+            "unit_price": 1800
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-19 Unilorin handwritten sales (2026-12-19-sales.json) rows 3. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

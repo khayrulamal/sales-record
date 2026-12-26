@@ -1,16 +1,16 @@
 {
-  "source_image": "IMG-20261214-WA0004.jpg",
+  "source_image": "IMG-20261217-WA0005.jpg",
   "date_as_written": "14th Dec, Monday",
   "location": "Tanke",
   "currency": "NGN",
   "summary": {
-    "sale_lines": 9,
-    "units": 10,
-    "written_total": 68500,
+    "sale_lines": 8,
+    "units": 9,
+    "written_total": 56500,
     "recorded_lines": 7,
     "recorded_amount": 55500,
-    "pending_lines": 2,
-    "pending_amount": 13000
+    "pending_lines": 1,
+    "pending_amount": 1000
   },
   "prokip_comparison": {
     "checked_from": "2026-12-14",
@@ -56,9 +56,10 @@
     },
     "notes": [
       "INV-1736 was already in Prokip when this photo was first read. No 14 December Tanke invoice was made in this run for the rows it holds, to avoid duplicate lines.",
-      "Rows 5 and 9 stay pending and are listed in pending-prokip-sales.csv. The user asked on 15 December 2026 to keep them pending for the picture date.",
-      "The photo total is 68,500: 27,500 on INV-1736, 15,000 on INV-1738, 14,000 on INV-1740, and 13,000 pending. The 13,000 holds row 5 at 1,000, which is still carried as a second AER Air Freshner line on INV-1736, and row 9 at 12,000.",
-      "Special Goods was not checked for these rows; no row points to that stock location."
+      "Row 5 stays pending and is listed in pending-prokip-sales.csv. The user asked on 15 December 2026 to keep it pending for the picture date.",
+      "The photo total is 56,500: 27,500 on INV-1736, 15,000 on INV-1738, 14,000 on INV-1740, and 1,000 pending. The 1,000 holds row 5, which is still carried as a second AER Air Freshner line on INV-1736.",
+      "Special Goods was not checked for these rows; no row points to that stock location.",
+      "Row 9 (Oud Mood 30ml Lattafa, 1,000) is crossed out in the replacement photo IMG-20261217-WA0005.jpg and confirmed cancelled by the user on 17 December 2026; it is left out of the rows, the total and pending list."
     ]
   },
   "source_margin_notes": [
@@ -66,18 +67,10 @@
       "rows": [
         1,
         6,
-        7,
-        9
+        7
       ],
       "written": "moniepoint (right margin)",
-      "note": "Payment method for rows 1, 6, 7 and 9. Row 6 also has a second word that is hard to read. Prokip payment is Other."
-    },
-    {
-      "rows": [
-        9
-      ],
-      "written": "Ummah Faizan (tentative reading)",
-      "note": "Name in the right margin of row 9. The reading is unsure; it may be a customer name."
+      "note": "Payment method for rows 1, 6 and 7. Row 6 also has a second word that is hard to read. Prokip payment is Other."
     },
     {
       "rows": [
@@ -85,6 +78,12 @@
       ],
       "written": "Sahood's",
       "note": "Written above the size on row 6. Looks like a customer name, not part of the item."
+    },
+    {
+      "rows": [],
+      "column": "ITEMS",
+      "written": "Oud Mood 30ml lattafa (crossed out)",
+      "note": "Row 9 is fully struck through in the replacement photo IMG-20261217-WA0005.jpg: the item, the unit and the amount are crossed out. The user confirmed on 17 December 2026 that it was cancelled. It is not a sale and is left out of the rows and the total."
     }
   ],
   "records": [
@@ -107,6 +106,20 @@
         "item": "Mukhallat Naseem 24ml new",
         "sku": "4262514",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b1b87fe4-aca2-498f-99b3-0a8f5f7e7ecf",
+        "order_ref": "Order #b1b87fe4",
+        "outlet": "tanke",
+        "product": "Mukhallat Naseem 24ml new",
+        "website_product_id": "c81e1dcd-de97-4d77-b8b4-18b6046786b4",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 10000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:58:31.173612+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-14 Tanke row 1 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -128,6 +141,20 @@
         "item": "Nivea Roll on Newest",
         "sku": "4262536",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b1b87fe4-aca2-498f-99b3-0a8f5f7e7ecf",
+        "order_ref": "Order #b1b87fe4",
+        "outlet": "tanke",
+        "product": "Nivea Roll on Newest 50ML",
+        "website_product_id": "b18e5fa5-aade-4c59-8e8e-6e2aa7a21fa0",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:58:31.173612+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-14 Tanke row 2 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -149,6 +176,20 @@
         "item": "Avanti for him",
         "sku": "4256653",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "cb570374-0e7c-4f59-9aac-265d7cbff2d3",
+        "order_ref": "Order #cb570374",
+        "outlet": "tanke",
+        "product": "Avanti Black 100ml",
+        "website_product_id": "4c6a9135-ffe8-4d12-b058-e2eb17d014a0",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 14000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T17:35:52.102339+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 3 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -170,6 +211,20 @@
         "item": "AER Air Freshner",
         "sku": "5991607",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b1b87fe4-aca2-498f-99b3-0a8f5f7e7ecf",
+        "order_ref": "Order #b1b87fe4",
+        "outlet": "tanke",
+        "product": "Aer Airfreshner",
+        "website_product_id": "d73ed0f9-1b5a-4a70-a89a-611d96cefd9a",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:58:31.173612+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-14 Tanke row 4 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -212,6 +267,20 @@
         "item": "Tesori 100ml",
         "sku": "6764803",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "7ddb48dd-4ad9-4605-9a35-a4d2428672cc",
+        "order_ref": "Order #7ddb48dd",
+        "outlet": "tanke",
+        "product": "TESORI 100ML",
+        "website_product_id": "8b8947ae-ca37-4dd3-8c67-6b7e9f660013",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 8000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:35:19.112241+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 6 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -233,6 +302,20 @@
         "item": "Avanti for him",
         "sku": "4256653",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "cb570374-0e7c-4f59-9aac-265d7cbff2d3",
+        "order_ref": "Order #cb570374",
+        "outlet": "tanke",
+        "product": "Avanti Black 100ml",
+        "website_product_id": "4c6a9135-ffe8-4d12-b058-e2eb17d014a0",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 15000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T17:35:52.102339+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 7 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -254,28 +337,66 @@
         "item": "Burhan 24Ml",
         "sku": "4256690",
         "status": "recorded"
-      }
-    },
-    {
-      "record_number": 9,
-      "date": "2026-12-14",
-      "weekday": "Monday",
-      "name": "Umm Faizan (margin note, uncertain)",
-      "item_as_written": "Oud Mood 30ml lattafa",
-      "item": "Oud Mood 30 ml (Lattafa)",
-      "quantity": 1,
-      "unit_price_stated": null,
-      "amount": 12000,
-      "written": "12,000",
-      "note": "Not recorded. The user asked on 15 December 2026 to keep this row pending for the picture date. Tanke lists only OUD MOOD 50ML (5,000) and OUD MOOD 100ML (30,000). Unilorin has an Oud Mood listing at 25,000, but this is a Tanke sale and must not go to Unilorin.",
-      "question": "Oud Mood 30 ml Lattafa, written 12,000. No 30 ml listing exists. Is the size a slip for the 50 ml item (SKU 4262565, 5,000) or the 100 ml item (SKU 4262564, 30,000)? The written amount matches neither price.",
-      "prokip_match": {
-        "invoice": null,
-        "location": "Tanke",
-        "item": null,
-        "sku": null,
-        "status": "pending_upload"
+      },
+      "website_order": {
+        "order_id": "b1b87fe4-aca2-498f-99b3-0a8f5f7e7ecf",
+        "order_ref": "Order #b1b87fe4",
+        "outlet": "tanke",
+        "product": "BURHAN NASEEM 24ML",
+        "website_product_id": "ed557ca9-227f-4635-8860-c4207f5206d2",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:58:31.173612+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-14 Tanke row 8 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "b1b87fe4-aca2-498f-99b3-0a8f5f7e7ecf": {
+        "order_ref": "Order #b1b87fe4",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:58:31.173612+00:00",
+        "verified_at": "2026-12-23T10:58:31.173612+00:00",
+        "total_amount": 18500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Mukhallat Naseem 24ml new",
+            "grade": "normal",
+            "quantity": 2,
+            "unit_price": 10000
+          },
+          {
+            "row": 2,
+            "product": "Nivea Roll on Newest 50ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 2500
+          },
+          {
+            "row": 4,
+            "product": "Aer Airfreshner",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1000
+          },
+          {
+            "row": 8,
+            "product": "BURHAN NASEEM 24ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-14 Tanke handwritten sales (2026-12-14-sales.json) rows 1, 2, 4, 8. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

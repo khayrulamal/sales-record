@@ -65,6 +65,20 @@
         "item": "Noor Iman 100ml",
         "sku": "6764801",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "13d6c2c3-6ddc-4726-9e9c-0e05bfbb188a",
+        "order_ref": "Order #13d6c2c3",
+        "outlet": "tanke",
+        "product": "Noor Iman 100ml",
+        "website_product_id": "09436cb9-aec7-4974-bcb0-5915f8eec055",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 10000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:34:55.208723+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke photo WA0002 row 1 (2026-12-12-WA0002-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
   ]

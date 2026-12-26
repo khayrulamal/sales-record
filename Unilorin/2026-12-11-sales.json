@@ -143,6 +143,20 @@
         "item": "Genie O Clock",
         "sku": "4334147",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c47e6b76-4563-4f14-9eaf-31e49a9dd58d",
+        "order_ref": "Order #c47e6b76",
+        "outlet": "unilorin",
+        "product": "Genie O clock",
+        "website_product_id": "dac96867-84f8-4521-adc5-084f746fb7a9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:55:29.177708+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-11 Unilorin row 1 (2026-12-11-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -163,6 +177,20 @@
         "item": "MUKHALLAT NASEEM 8ML",
         "sku": "4298586",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c47e6b76-4563-4f14-9eaf-31e49a9dd58d",
+        "order_ref": "Order #c47e6b76",
+        "outlet": "unilorin",
+        "product": "MUKHALLAT NASEEM 8ML",
+        "website_product_id": "261c08e0-5d0b-4822-abf3-6dc7e33acf46",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 2000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:55:29.177708+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-11 Unilorin row 2 (2026-12-11-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -183,6 +211,20 @@
         "item": "LAMSA 24ML NASEEM",
         "sku": "4298542",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c47e6b76-4563-4f14-9eaf-31e49a9dd58d",
+        "order_ref": "Order #c47e6b76",
+        "outlet": "unilorin",
+        "product": "Lamsa Naseem 24ml",
+        "website_product_id": "def5cccb-e804-4949-a5f0-e9b363fbdd34",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:55:29.177708+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-11 Unilorin row 3 (2026-12-11-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -204,6 +246,20 @@
         "sku": "5604525",
         "location": "Extra Goods (Both Locations)",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "44911614-821b-4bce-9c77-7237890c36bc",
+        "order_ref": "Order #44911614",
+        "outlet": "tanke",
+        "product": "Cufflinks grade 1",
+        "website_product_id": "26bbf91c-15d0-45b0-ad0e-28167a34982d",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:54:54.873784+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-11 Unilorin row 4 (2026-12-11-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -245,6 +301,20 @@
         "sku": "5604519",
         "location": "Extra Goods (Both Locations)",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "44911614-821b-4bce-9c77-7237890c36bc",
+        "order_ref": "Order #44911614",
+        "outlet": "tanke",
+        "product": "Net cap",
+        "website_product_id": "5b67423f-2e12-48c8-b708-39455298d63f",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:54:54.873784+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-11 Unilorin row 6 (2026-12-11-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -265,6 +335,20 @@
         "item": "KALY 50ML",
         "sku": "4298531",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c47e6b76-4563-4f14-9eaf-31e49a9dd58d",
+        "order_ref": "Order #c47e6b76",
+        "outlet": "unilorin",
+        "product": "KALY 50ML GENIE",
+        "website_product_id": "4e4cd0d8-ed92-4a3a-ad38-88f8951d2992",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 10000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:55:29.177708+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-11 Unilorin row 7 (2026-12-11-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -286,7 +370,99 @@
         "sku": "6564912",
         "location": "Unilorin",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c47e6b76-4563-4f14-9eaf-31e49a9dd58d",
+        "order_ref": "Order #c47e6b76",
+        "outlet": "unilorin",
+        "product": "London City of Contrast 100ml",
+        "website_product_id": "a5a0b74b-bd09-4efa-8946-e1a2deb97374",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 36000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:55:29.177708+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-11 Unilorin row 8 (2026-12-11-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "44911614-821b-4bce-9c77-7237890c36bc": {
+        "order_ref": "Order #44911614",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:54:54.873784+00:00",
+        "verified_at": "2026-12-23T10:54:54.873784+00:00",
+        "total_amount": 1500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 4,
+            "product": "Cufflinks grade 1",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 500
+          },
+          {
+            "row": 6,
+            "product": "Net cap",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 1000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-11 Unilorin handwritten sales (2026-12-11-sales.json) rows 4, 6. Posted 23 December 2026 at written amounts."
+      },
+      "c47e6b76-4563-4f14-9eaf-31e49a9dd58d": {
+        "order_ref": "Order #c47e6b76",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T10:55:29.177708+00:00",
+        "verified_at": "2026-12-23T10:55:29.177708+00:00",
+        "total_amount": 57500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Genie O clock",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          },
+          {
+            "row": 2,
+            "product": "MUKHALLAT NASEEM 8ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 2000
+          },
+          {
+            "row": 3,
+            "product": "Lamsa Naseem 24ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4500
+          },
+          {
+            "row": 7,
+            "product": "KALY 50ML GENIE",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 10000
+          },
+          {
+            "row": 8,
+            "product": "London City of Contrast 100ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 36000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-11 Unilorin handwritten sales (2026-12-11-sales.json) rows 1, 2, 3, 7, 8. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

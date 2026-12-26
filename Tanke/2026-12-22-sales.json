@@ -1,0 +1,336 @@
+{
+ "source_image": "IMG-20261222-WA0027.jpg",
+ "date_as_written": "22nd Dec, Tuesday",
+ "location": "Tanke",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 5,
+  "units": 5,
+  "written_total": 109000,
+  "recorded_lines": 4,
+  "recorded_amount": 105500,
+  "pending_lines": 1,
+  "pending_amount": 3500
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-22",
+  "checked_through": "2026-12-22",
+  "checked_locations": [
+   "Alfawzaan's Store Tanke",
+   "Extra Goods (Both Locations)",
+   "Special Goods",
+   "Alfawzaan's Store Unilorin"
+  ],
+  "invoices": {
+   "1780": {
+    "location": "Alfawzaan's Store Tanke",
+    "date": "2026-12-22",
+    "time_as_displayed": "21:15",
+    "status": "Paid",
+    "amount": 7500,
+    "invoice_lines": 2,
+    "url": "https://app.prokip.africa/sells/75701359",
+    "payment_method": "Other",
+    "note": "Posted on 22 December 2026 in Tanke for row 5 Riggs Terra 250ml body spray at the written 3,500 on RIGGS SPRAY LATEST (SKU 4269158, stock 64, list 5,000). Row 2 Genie Bakkarat 25ml at the written 4,000 was added on 22 December 2026 after the user confirmed it is Tanke Barakat Genie Collection 25Ml (SKU 4256669, stock 30, list 3,500); invoice now holds rows 2 and 5 for 7,500. Rows 1 and 3 are on Extra Goods invoice 1781; row 4 stays pending. Payment column mixes Alfa, Muf..., moniepoint and Opay, so Other."
+   },
+   "1781": {
+    "location": "Extra Goods (Both Locations)",
+    "date": "2026-12-22",
+    "time_as_displayed": "21:20",
+    "status": "Paid",
+    "amount": 98000,
+    "invoice_lines": 2,
+    "url": "https://app.prokip.africa/sells/75701390",
+    "payment_method": "Other",
+    "note": "Tanke sale from this photo, rows 1 and 3 recorded cross-location in Extra Goods (Both Locations) on 22 December 2026 after user confirmation: row 1 Summer oud 63 A.A at the confirmed 85,000 is Extra Goods Summer oud 100ml (SKU 6483832, stock 1, list 80,000); row 3 Supremacy Desaint 50ml at the written 13,000 is Desert Supremacy 50ml (SKU 6220680, stock 1, list 10,000). Source location is Tanke; the invoice location is Extra Goods."
+   }
+  },
+  "notes": [
+   "No invoice existed for 22 December 2026 in Tanke or Extra Goods before this run.",
+   "Row 1 Summer oud 63 A.A 85,000: on 22 December 2026 the user confirmed the amount is 85,000 and that the item is the Extra Goods Summer oud 100ml (SKU 6483832, list 80,000). Recorded cross-location on Extra Goods invoice 1781 at 85,000; source location remains Tanke.",
+   "Row 2 Genie Bakkarat 25ml 4,000: on 22 December 2026 the user confirmed it is the Tanke Barakat Genie Collection 25Ml (SKU 4256669, stock 30, list 3,500). Added to Tanke invoice 1780 at the written 4,000.",
+   "Row 3 Supremacy Desaint 50ml 13,000: on 22 December 2026 the user confirmed it is Desert Supremacy 50ml, which is stocked in Extra Goods (Both Locations) (SKU 6220680, stock 1, list 10,000). Recorded cross-location on Extra Goods invoice 1781 at the written 13,000; source location remains Tanke.",
+   "Row 4 Original spray 250ml 3,500: kept pending by the user on 22 December 2026. No Original spray listing was found in Tanke or Extra Goods; Unilorin ORIGINAL SPRAY (SKU 4298618) has zero stock and a Tanke sale cannot be recorded in Unilorin. Existing invoice for this photo is Tanke 1780.",
+   "Row 5 Riggs Terra 250ml body spray 3,500: earlier words on the row are crossed out and Riggs Terra is written above; posted in Tanke on invoice 1780 as RIGGS SPRAY LATEST (SKU 4269158), the listing used for Tanke Riggs 250 ml body sprays. The Unilorin Riggs London Tera row was also recorded on the generic RIGGS SPRAY listing there.",
+   "Payment column mixes Alfa, Muf... (tentative reading), moniepoint and Opay, so both invoices are Other."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "mode of payment",
+   "written": "Alfa",
+   "note": "Alfa written beside row 1, with a vertical stroke in the right margin."
+  },
+  {
+   "rows": [
+    2
+   ],
+   "column": "mode of payment",
+   "written": "Mufteu / Muftau (tentative reading)",
+   "note": "Second payment word on the sheet; spelling unsure."
+  },
+  {
+   "rows": [
+    3,
+    4
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 3 with a curly brace down over row 4."
+  },
+  {
+   "rows": [
+    5
+   ],
+   "column": "mode of payment",
+   "written": "Opay",
+   "note": "Opay written beside row 5."
+  },
+  {
+   "rows": [
+    5
+   ],
+   "column": "name",
+   "written": "Riggs Terra (written above crossed-out words)",
+   "note": "The row originally had crossed-out words at the start and middle; Riggs and Terra are written above them, with spray above body spray."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": null,
+   "item_as_written": "Summer oud 63 A.A",
+   "item": "Summer oud 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 85000,
+   "written": "85000",
+   "note": "Posted on 22 December 2026 in Extra Goods (Both Locations) on invoice 1781 as Summer oud 100ml (SKU 6483832, stock 1, list 80,000) at the confirmed 85,000. The user confirmed on 22 December 2026 that Summer oud is 85,000 and that it is the 100 ml item stocked in Extra Goods. Source location is Tanke; the invoice location is Extra Goods. Website product Summer oud 100ml uploaded via admin NEW PRODUCT on 23 December 2026 at 85,000 with Tanke extra stock 1 (from Prokip purchase PO2026/0257 +1). Website order for this row not yet created. Website product Summer oud 100ml uploaded via admin NEW PRODUCT on 23 December 2026 and website order #04a4bce0 created and verified same day (outlet tanke, grade extra, 85,000); website stock now 0. Daily Sales 23 December 2026.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1781",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Summer oud 100ml",
+    "sku": "6483832",
+    "status": "recorded_cross_location",
+    "variation_id": 6905307
+   },
+   "website_order": {
+    "order_id": "04a4bce0-59e9-4c2f-a2f3-b1282b015e61",
+    "order_ref": "Order #04a4bce0",
+    "outlet": "tanke",
+    "product": "Summer oud 100ml",
+    "website_product_id": "ce6a76a6-53b0-42b2-9ad7-6c6698eeb95f",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 85000,
+    "status": "paid_verified",
+    "created_at": "2026-12-23T05:14:04+00:00",
+    "verified_at": "2026-12-23T05:14:59+00:00",
+    "daily_sales_date": "2026-12-23",
+    "note": "Product uploaded via admin NEW PRODUCT on 23 December 2026 (Tanke extra qty 1). Storefront order created and verified same day as Tanke extra at 85,000; website stock now 0. Daily Sales groups by order created date, so it appears on 23 December 2026."
+   }
+  },
+  {
+   "record_number": 2,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": "Genie",
+   "item_as_written": "Genie Bakkarat 25ml",
+   "item": "Genie Barakat 25 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4000,
+   "written": "4.000",
+   "note": "Posted on 22 December 2026 in Tanke on invoice 1780 as Barakat Genie Collection 25Ml (SKU 4256669, stock 30, list 3,500) at the written 4,000. The user confirmed on 22 December 2026 that Genie Bakkarat 25ml is the Tanke Barakat Genie Collection 25Ml. Website order #10296df7 (outlet tanke, grade normal, written 4,000) created and verified on 23 December 2026; Daily Sales 23 December 2026.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1780",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Barakat Genie Collection 25Ml",
+    "sku": "4256669",
+    "status": "recorded",
+    "variation_id": 4600268
+   },
+   "website_order": {
+    "order_id": "10296df7-ca5f-47ca-a428-e42aa1fb214c",
+    "order_ref": "Order #10296df7",
+    "outlet": "tanke",
+    "product": "Barakat Genie Collection 25Ml",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 4000,
+    "status": "paid_verified",
+    "verified_at": "2026-12-23"
+   }
+  },
+  {
+   "record_number": 3,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": null,
+   "item_as_written": "Supremacy Desaint 50ml",
+   "item": "Desert Supremacy 50 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 13000,
+   "written": "13.000",
+   "note": "Posted on 22 December 2026 in Extra Goods (Both Locations) on invoice 1781 as Desert Supremacy 50ml (SKU 6220680, stock 1, list 10,000) at the written 13,000. Tanke has no Supremacy or Desert 50ml listing. The user confirmed on 22 December 2026 that Supremacy Desaint 50ml is Desert Supremacy 50ml. Source location is Tanke; the invoice location is Extra Goods. Website order #10296df7 (outlet tanke, grade extra, written 13,000) created and verified on 23 December 2026; Daily Sales 23 December 2026.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1781",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Desert Supremacy 50ml",
+    "sku": "6220680",
+    "status": "recorded_cross_location",
+    "variation_id": 6635602
+   },
+   "website_order": {
+    "order_id": "10296df7-ca5f-47ca-a428-e42aa1fb214c",
+    "order_ref": "Order #10296df7",
+    "outlet": "tanke",
+    "product": "Desert Supremacy 50ML",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 13000,
+    "status": "paid_verified",
+    "verified_at": "2026-12-23"
+   }
+  },
+  {
+   "record_number": 4,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": null,
+   "item_as_written": "Original spray 250ml",
+   "item": "Original spray 250 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 3500,
+   "written": "3,500",
+   "note": "Kept pending by the user on 22 December 2026. No Original spray listing was found in Tanke or Extra Goods. Unilorin has ORIGINAL SPRAY (SKU 4298618) with zero stock, and a Tanke sale cannot be recorded in Unilorin.",
+   "question": "Which Prokip item is the Original spray 250ml at 3,500? No Original spray listing in Tanke or Extra Goods; kept pending by the user.",
+   "prokip_pending": {
+    "status": "pending_upload",
+    "reason": "No Original spray listing in Tanke or Extra Goods; Unilorin ORIGINAL SPRAY (SKU 4298618) has zero stock and a Tanke sale cannot be recorded in Unilorin. Kept pending by the user on 22 December 2026.",
+    "candidate_skus": [
+     "4298618"
+    ],
+    "edit_invoice": "1780"
+   },
+   "website_order": {
+    "status": "not_created",
+    "reason": "Prokip row still pending; website ORIGINAL SPRAY has no Tanke or Unilorin inventory."
+   }
+  },
+  {
+   "record_number": 5,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": "Riggs Terra",
+   "item_as_written": "Riggs Terra 250ml body spray",
+   "item": "Riggs body spray 250 ml (Terra)",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 3500,
+   "written": "3 500",
+   "note": "Posted on 22 December 2026 in Tanke on invoice 1780 as RIGGS SPRAY LATEST (SKU 4269158, stock 64, list 5,000) at the written 3,500. Earlier words on the row are crossed out with Riggs and Terra written above. Tanke Riggs 250 ml body sprays use RIGGS SPRAY LATEST; the Unilorin Riggs London Tera row was also recorded on its generic RIGGS SPRAY listing. Website order #10296df7 (outlet tanke, grade normal, written 3,500) created and verified on 23 December 2026; Daily Sales 23 December 2026.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1780",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "RIGGS SPRAY LATEST",
+    "sku": "4269158",
+    "status": "recorded",
+    "variation_id": 4612828
+   },
+   "website_order": {
+    "order_id": "10296df7-ca5f-47ca-a428-e42aa1fb214c",
+    "order_ref": "Order #10296df7",
+    "outlet": "tanke",
+    "product": "RIGGS SPRAY LATEST",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 3500,
+    "status": "paid_verified",
+    "verified_at": "2026-12-23"
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-23",
+  "orders": {
+   "10296df7-ca5f-47ca-a428-e42aa1fb214c": {
+    "order_ref": "Order #10296df7",
+    "outlet": "tanke",
+    "created_at": "2026-12-23T01:31:40+00:00",
+    "verified_at": "2026-12-23T01:57:09+00:00",
+    "total_amount": 20500,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 2,
+      "product": "Barakat Genie Collection 25Ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 4000
+     },
+     {
+      "row": 3,
+      "product": "Desert Supremacy 50ML",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 13000
+     },
+     {
+      "row": 5,
+      "product": "RIGGS SPRAY LATEST",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 3500
+     }
+    ],
+    "daily_sales_date": "2026-12-23",
+    "note": "Rows 2, 3 and 5 created in one Tanke website order and verified with grades normal/extra/normal at the written amounts. Daily Sales groups by website order created_at date, so this order appears on 23 December 2026, not 22 December 2026. Row 1 not created: no Summer oud website listing. Row 4 not created: pending in Prokip and website stock unavailable."
+   },
+   "04a4bce0-59e9-4c2f-a2f3-b1282b015e61": {
+    "order_ref": "Order #04a4bce0",
+    "outlet": "tanke",
+    "created_at": "2026-12-23T05:14:04+00:00",
+    "verified_at": "2026-12-23T05:14:59+00:00",
+    "total_amount": 85000,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "Summer oud 100ml",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 85000
+     }
+    ],
+    "daily_sales_date": "2026-12-23",
+    "note": "Company row 1 website order created and verified after product upload. Written amount 85,000."
+   }
+  },
+  "not_created": {
+   "4": "Prokip row pending; website Original Spray has no Tanke/Unilorin inventory."
+  },
+  "product_uploads": [
+   {
+    "product": "Summer oud 100ml",
+    "product_id": "ce6a76a6-53b0-42b2-9ad7-6c6698eeb95f",
+    "price": 85000,
+    "category": "100MLs",
+    "tanke_extra_qty": 1,
+    "created_at": "2026-12-23T02:34:55Z",
+    "prokip_source": "Extra Goods (Both Locations) SKU 6483832; stock history purchase +1 PO2026/0257 09 Oct 2026, sold -1 INV-1781 22 Dec 2026, current 0"
+   }
+  ]
+ }
+}

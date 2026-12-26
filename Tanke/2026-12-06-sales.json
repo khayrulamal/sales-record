@@ -131,6 +131,20 @@
         "sku": "6764764",
         "status": "recorded",
         "url": "https://app.prokip.africa/sells/preview/74074177"
+      },
+      "website_order": {
+        "order_id": "7f93ef3a-21d2-4ef4-a5af-c670e4230702",
+        "order_ref": "Order #7f93ef3a",
+        "outlet": "tanke",
+        "product": "Genie Munjul 50ml",
+        "website_product_id": "00720d9a-d582-4c97-bf37-6b43a9dca38e",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4300,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:33:54.604609+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 1 (2026-12-06-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {

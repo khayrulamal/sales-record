@@ -1,0 +1,275 @@
+{
+  "source_image": "IMG-20261221-WA0014.jpg",
+  "date_as_written": "20/12/2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 5,
+    "written_total": 83400,
+    "recorded_lines": 4,
+    "recorded_amount": 83400,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-20",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1768": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-20",
+        "time_as_displayed": "22:00",
+        "status": "Paid",
+        "amount": 81600,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/75613040",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 22 December 2026 for rows 2 and 3, then row 1 Badee Al oud white 100ml at the written 29,000 was added on 22 December 2026 after the user confirmed it is Badee al oud Hnour and Glory (SKU 5457237). Invoice now holds rows 1-3 for 81,600; row 4 is on Extra Goods invoice 1769."
+      },
+      "1769": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-20",
+        "time_as_displayed": "22:05",
+        "status": "Paid",
+        "amount": 1800,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/75613092",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 22 December 2026 for row 4 Genie body mist Dessert collection 40ml x2 at the written 1,800, cross-location in Extra Goods as 2 units of Desert Genie Body Mist (SKU 6220672, stock 30, list 800) at 900 each. Same mapping as Unilorin 4 December row 7 and 17 December row 9."
+      }
+    },
+    "notes": [
+      "No invoice existed for 20 or 21 December 2026 before this run.",
+      "Row 1 Badee Al oud white 100ml at 29,000: the user confirmed on 22 December 2026 that it is Unilorin Badee al oud Hnour and Glory (SKU 5457237, stock 2, list 30,000). Added to Unilorin invoice 1768 at the written 29,000; the Prokip label omits White.",
+      "Row 2 Club de nuit intense man 105ml at 50,000 is recorded on Unilorin invoice 1768 as Club de nuit Intense man 105ml (SKU 6513273, stock 1, list 55,000); the written 50,000 is kept.",
+      "Row 3 Storm Elixir body spray Sensation 200ml at 2,600 is recorded on Unilorin invoice 1768 as STORM ELIXIR SPRAY (SKU 4298690, stock 8, list 4,000); the generic label omits Sensation and the written 2,600 is kept. Same mapping as 7 December row 5.",
+      "Row 4 Genie body mist Dessert collection 40ml x2 at 1,800 (900 each) is recorded in Extra Goods on invoice 1769 as 2 units of Desert Genie Body Mist (SKU 6220672, stock 30, list 800), as on 4 December row 7 and 17 December row 9; written 1,800 is kept.",
+      "The Transfer column has Khamrah / MP / 19 near the top and a vertical repackaging / collection / N.P. note with a bracket, and the Cash column is scribbled out. The annotations are kept as margin notes; the four rows have distinct written prices.",
+      "Invoices 1768 and 1769 use Bank Transfer because the Transfer column carries the MP marks and Cash is crossed out."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "Transfer",
+      "written": "Khamrah / MP / 19 (tentative reading)",
+      "note": "Written near the top of the Transfer column above the prices/rows. Khamrah and 19 are tentative; MP is marked. Not used for pricing."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "column": "Transfer",
+      "written": "repackaging / collection / N.P. (tentative reading) [vertical note with bracket]",
+      "note": "Vertical writing in the Transfer column with a bracket line spanning the rows; words are tentative. Not used for pricing."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "column": "Cash",
+      "written": "[scribbled out]",
+      "note": "Cash column entries are scribbled out."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Badee Al oud white 100ml",
+      "item": "Badee Al Oud Hnour and Glory 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 29000,
+      "written": "29,000",
+      "note": "Posted on 22 December 2026 on Unilorin invoice 1768 as Badee al oud Hnour and Glory (SKU 5457237, stock 2) at the written 29,000. The user confirmed on 22 December 2026 that written Badee Al oud white 100ml is the Honour and Glory listing; the listing price is 30,000 and the written 29,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1768",
+        "location": "Unilorin",
+        "item": "Badee al oud Hnour and Glory",
+        "sku": "5457237",
+        "status": "recorded",
+        "variation_id": 5836198
+      },
+      "website_order": {
+        "order_id": "694e52d2-059f-41c3-b1ef-9451ed39e26b",
+        "order_ref": "Order #694e52d2",
+        "outlet": "unilorin",
+        "product": "Badee Al oud Honour and Glory",
+        "website_product_id": "c8ede16c-d1b0-4d16-951c-e89f71949de6",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 29000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:10:32.773854+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Unilorin row 1 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Club de nuit intense man 105ml",
+      "item": "Club de Nuit Intense Man 105 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 50000,
+      "written": "50,000",
+      "note": "Posted on 22 December 2026 on Unilorin invoice 1768 as Club de nuit Intense man 105ml (SKU 6513273, stock 1) at the written 50,000. The listing price is 55,000. The word man is written above intense.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1768",
+        "location": "Unilorin",
+        "item": "Club de nuit Intense man 105ml",
+        "sku": "6513273",
+        "status": "recorded",
+        "variation_id": 6937678
+      },
+      "website_order": {
+        "order_id": "2c018c67-107c-46de-b14f-5ffb86c3ab38",
+        "order_ref": "Order #2c018c67",
+        "outlet": "unilorin",
+        "product": "Club de nuit 105ml black",
+        "website_product_id": "a6b76414-5e9d-4559-8463-fefd303126c4",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 50000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:20:27.176291+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Unilorin row 2 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Storm Elixir body spray Sensation 200ml",
+      "item": "Storm Elixir Sensation body spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2600,
+      "written": "2,600",
+      "note": "Posted on 22 December 2026 on Unilorin invoice 1768 as STORM ELIXIR SPRAY (SKU 4298690, stock 8) at the written 2,600. The generic label omits Sensation and the size; the listing price is 4,000. Same mapping as 7 December row 5.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1768",
+        "location": "Unilorin",
+        "item": "STORM ELIXIR SPRAY",
+        "sku": "4298690",
+        "status": "recorded",
+        "variation_id": 4643585
+      },
+      "website_order": {
+        "order_id": "694e52d2-059f-41c3-b1ef-9451ed39e26b",
+        "order_ref": "Order #694e52d2",
+        "outlet": "unilorin",
+        "product": "STORM ELIXIR SPRAY",
+        "website_product_id": "e1365a5b-e6af-4f33-8750-cf50b3ea406a",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 2600,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:10:32.773854+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Unilorin row 3 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Genie body mist Dessert collection 40ml x2",
+      "item": "Genie Desert Collection body mist 40 ml",
+      "quantity": 2,
+      "unit_price_stated": 900,
+      "amount": 1800,
+      "written": "40 ml x2 / 1,800",
+      "note": "Posted on 22 December 2026 in Extra Goods (Both Locations) on invoice 1769 as 2 units of Desert Genie Body Mist (SKU 6220672, stock 30, list 800) at 900 each = 1,800, at the written total. Same cross-location mapping as Unilorin 4 December row 7 and 17 December row 9.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1769",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Desert Genie Body Mist",
+        "sku": "6220672",
+        "status": "recorded_cross_location",
+        "variation_id": 6635594
+      },
+      "website_order": {
+        "order_id": "694e52d2-059f-41c3-b1ef-9451ed39e26b",
+        "order_ref": "Order #694e52d2",
+        "outlet": "unilorin",
+        "product": "Desert Genie Body Mist",
+        "website_product_id": "8ce48ef2-a882-4f27-86a3-52e010618bfa",
+        "grade": "extra",
+        "quantity": 2,
+        "unit_price": 1800,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:10:32.773854+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Unilorin row 4 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "694e52d2-059f-41c3-b1ef-9451ed39e26b": {
+        "order_ref": "Order #694e52d2",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T11:10:32.773854+00:00",
+        "verified_at": "2026-12-23T11:10:32.773854+00:00",
+        "total_amount": 33400,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Badee Al oud Honour and Glory",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 29000
+          },
+          {
+            "row": 3,
+            "product": "STORM ELIXIR SPRAY",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 2600
+          },
+          {
+            "row": 4,
+            "product": "Desert Genie Body Mist",
+            "grade": "extra",
+            "quantity": 2,
+            "unit_price": 1800
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-20 Unilorin handwritten sales (2026-12-20-sales.json) rows 1, 3, 4. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

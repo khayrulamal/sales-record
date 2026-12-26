@@ -1,0 +1,318 @@
+{
+ "source_image": "IMG-20261222-WA0014.jpg",
+ "date_as_written": "22nd Dec, Tuesday",
+ "location": "Extra goods",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 5,
+  "units": 8,
+  "written_total": 47500,
+  "recorded_lines": 5,
+  "recorded_amount": 47500,
+  "pending_lines": 0,
+  "pending_amount": 0
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-22",
+  "checked_through": "2026-12-23",
+  "checked_locations": [
+   "Extra Goods (Both Locations)"
+  ],
+  "invoices": {
+   "1782": {
+    "location": "Extra Goods (Both Locations)",
+    "date": "2026-12-22",
+    "time_as_displayed": "21:25",
+    "status": "Paid",
+    "amount": 47500,
+    "invoice_lines": 5,
+    "url": "https://app.prokip.africa/sells/75701432",
+    "payment_method": "Other",
+    "note": "Posted on 23 December 2026 in Extra Goods (Both Locations) for all rows 1-5 at the written amounts: Arabiyat Car Diffuser 2 x 4,000, Zabeeb small 2 x 1,500, Nedens Diffuser 2 x 7,000, Salah Wrist Watch 1 x 20,000 and Stick Car Diffusers 1 x 2,500. Payment column has Alfa and a second unclear name (Muftau), so Other."
+   }
+  },
+  "notes": [
+   "No invoice existed for 22 December 2026 in Extra Goods before this run.",
+   "All five rows matched Extra Goods (Both Locations) stock; no cross-location split needed.",
+   "Row 1 Arabiyat Car diffuser 2 x 4,000 = 8,000 is Arabiyat Car Diffuser (SKU 5876695, stock 28, list 5,500). The amount written in the total column is overwritten; 8,000 agrees with 2 x 4,000.",
+   "Row 2 Zabeeb Small size 2 x 1,500 = 3,000 is Zabeeb small (SKU 5604504, stock 15, list 1,500). The total 3,000 is heavily overwritten.",
+   "Row 3 Nedens reed diffuser 110ml 2 x 7,000 = 14,000 is Nedens Diffuser (SKU 5604534, stock 36, list 6,500), the Extra Goods listing used for the 16 and 19 December Tanke Nedens rows.",
+   "Row 4 Al salah Wrist Watch 1 x 20,000 is Salah Wrist Watch (SKU 6764876, stock 18, list 20,000).",
+   "Row 5 Car diffuser stick 1 x 2,500 is Stick Car Diffusers (SKU 5856091, stock 33, list 3,000), the listing confirmed for the 19 December Tanke stick car diffuser row.",
+   "Payment column has Alfa beside row 1 and an unclear second word (Muftau) beside row 2, so Other."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "mode of payment",
+   "written": "Alfa",
+   "note": "Alfa written beside row 1."
+  },
+  {
+   "rows": [
+    2
+   ],
+   "column": "mode of payment",
+   "written": "Muftau (tentative reading)",
+   "note": "Second payment word beside row 2; spelling unsure."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": null,
+   "item_as_written": "Arabiyat Car diffuser",
+   "item": "Arabiyat Car Diffuser",
+   "quantity": 2,
+   "unit_price_stated": 4000,
+   "amount": 8000,
+   "written": "2 x 41000? total 8,000 (overwritten)",
+   "note": "Posted on 23 December 2026 in Extra Goods (Both Locations) on invoice 1782 as Arabiyat Car Diffuser (SKU 5876695, stock 28, list 5,500) at 2 x 4,000 = 8,000. The unit price looks like 4,000 (possibly 4,100) and the written total is overwritten; 8,000 agrees with 2 x 4,000. Website order #8e1c62a6 (outlet tanke, grade extra, written 8,000) created and verified on 23 December 2026 via direct Supabase route; Daily Sales 23 December 2026.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1782",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Arabiyat Car Diffuser",
+    "sku": "5876695",
+    "status": "recorded",
+    "variation_id": 6278224
+   },
+   "website_order": {
+    "order_id": "8e1c62a6-1f5a-4995-b118-d496b38af187",
+    "order_ref": "Order #8e1c62a6",
+    "outlet": "tanke",
+    "product": "Arabiyat Car Diffuser",
+    "grade": "extra",
+    "quantity": 2,
+    "unit_price": 4000,
+    "status": "paid_verified",
+    "verified_at": "2026-12-23",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded via direct Supabase route on 23 December 2026. Daily Sales groups by website order created date, so it appears on 23 December 2026."
+   }
+  },
+  {
+   "record_number": 2,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": null,
+   "item_as_written": "Zabeeb Small size",
+   "item": "Zabeeb small",
+   "quantity": 2,
+   "unit_price_stated": 1500,
+   "amount": 3000,
+   "written": "2 x 1,500 total 3,000 (overwritten)",
+   "note": "Posted on 23 December 2026 in Extra Goods (Both Locations) on invoice 1782 as Zabeeb small (SKU 5604504, stock 15, list 1,500) at 2 x 1,500 = 3,000. The written total 3,000 is heavily overwritten. Website order #8e1c62a6 (outlet tanke, grade extra, written 3,000) created and verified on 23 December 2026 via direct Supabase route; Daily Sales 23 December 2026.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1782",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Zabeeb small",
+    "sku": "5604504",
+    "status": "recorded",
+    "variation_id": 5994152
+   },
+   "website_order": {
+    "order_id": "8e1c62a6-1f5a-4995-b118-d496b38af187",
+    "order_ref": "Order #8e1c62a6",
+    "outlet": "tanke",
+    "product": "Zabeeb small",
+    "grade": "extra",
+    "quantity": 2,
+    "unit_price": 1500,
+    "status": "paid_verified",
+    "verified_at": "2026-12-23",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded via direct Supabase route on 23 December 2026. Daily Sales groups by website order created date, so it appears on 23 December 2026."
+   }
+  },
+  {
+   "record_number": 3,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": null,
+   "item_as_written": "Nedens reed diffuser 110ml",
+   "item": "Nedens reed diffuser 110 ml",
+   "quantity": 2,
+   "unit_price_stated": 7000,
+   "amount": 14000,
+   "written": "2 x 7,000 = 14,000",
+   "note": "Posted on 23 December 2026 in Extra Goods (Both Locations) on invoice 1782 as Nedens Diffuser (SKU 5604534, stock 36, list 6,500) at 2 x 7,000 = 14,000. The Extra Goods label omits the 110 ml size and reed wording. Website order #8e1c62a6 (outlet tanke, grade extra, written 14,000) created and verified on 23 December 2026 via direct Supabase route; Daily Sales 23 December 2026.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1782",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Nedens Diffuser",
+    "sku": "5604534",
+    "status": "recorded",
+    "variation_id": 5994182
+   },
+   "website_order": {
+    "order_id": "8e1c62a6-1f5a-4995-b118-d496b38af187",
+    "order_ref": "Order #8e1c62a6",
+    "outlet": "tanke",
+    "product": "Nedens Diffuser",
+    "grade": "extra",
+    "quantity": 2,
+    "unit_price": 7000,
+    "status": "paid_verified",
+    "verified_at": "2026-12-23",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded via direct Supabase route on 23 December 2026. Daily Sales groups by website order created date, so it appears on 23 December 2026."
+   }
+  },
+  {
+   "record_number": 4,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": null,
+   "item_as_written": "Al salah Wrist Watch",
+   "item": "Salah Wrist Watch",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 20000,
+   "written": "20,000",
+   "note": "Posted on 23 December 2026 in Extra Goods (Both Locations) on invoice 1782 as Salah Wrist Watch (SKU 6764876, stock 18, list 20,000) at the written 20,000. Website order #169a7e42 (outlet tanke, grade extra, 1 x 20,000 written, paid) created 23 Dec 2026 via direct Supabase route to align website stock with Prokip 1782.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1782",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Salah Wrist Watch",
+    "sku": "6764876",
+    "status": "recorded",
+    "variation_id": 7183661
+   },
+   "website_order": {
+    "order_id": "169a7e42-b6af-4064-a939-1d778fe7f237",
+    "order_ref": "Order #169a7e42",
+    "outlet": "tanke",
+    "product": "Salah Wrist Watch",
+    "website_product_id": "c53f3e3f-d41d-42a0-9484-6702b8e20f9a",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 20000,
+    "status": "paid_verified",
+    "verified_at": "2026-12-23",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded via direct Supabase route on 23 Dec 2026 to match Prokip 1782 (2026-12-22). Daily Sales groups by website order created date, so it appears on 23 Dec 2026."
+   }
+  },
+  {
+   "record_number": 5,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": null,
+   "item_as_written": "Car diffuser stick",
+   "item": "Stick Car Diffusers",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 2500,
+   "written": "2500",
+   "note": "Posted on 23 December 2026 in Extra Goods (Both Locations) on invoice 1782 as Stick Car Diffusers (SKU 5856091, stock 33, list 3,000) at the written 2,500; the listing was confirmed for the 19 December Tanke stick car diffuser row. Website order #8e1c62a6 (outlet tanke, grade extra, written 2,500) created and verified on 23 December 2026 via direct Supabase route; Daily Sales 23 December 2026.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1782",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Stick Car Diffusers",
+    "sku": "5856091",
+    "status": "recorded",
+    "variation_id": 6257194
+   },
+   "website_order": {
+    "order_id": "8e1c62a6-1f5a-4995-b118-d496b38af187",
+    "order_ref": "Order #8e1c62a6",
+    "outlet": "tanke",
+    "product": "Stick Car Diffusers",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 2500,
+    "status": "paid_verified",
+    "verified_at": "2026-12-23",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded via direct Supabase route on 23 December 2026. Daily Sales groups by website order created date, so it appears on 23 December 2026."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-23",
+  "mode": "direct_supabase",
+  "orders": {
+   "8e1c62a6-1f5a-4995-b118-d496b38af187": {
+    "order_ref": "Order #8e1c62a6",
+    "outlet": "tanke",
+    "created_at": "2026-12-23T08:24:18+00:00",
+    "verified_at": "2026-12-23T08:24:18+00:00",
+    "total_amount": 27500,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "Arabiyat Car Diffuser",
+      "grade": "extra",
+      "quantity": 2,
+      "unit_price": 4000
+     },
+     {
+      "row": 2,
+      "product": "Zabeeb small",
+      "grade": "extra",
+      "quantity": 2,
+      "unit_price": 1500
+     },
+     {
+      "row": 3,
+      "product": "Nedens Diffuser",
+      "grade": "extra",
+      "quantity": 2,
+      "unit_price": 7000
+     },
+     {
+      "row": 5,
+      "product": "Stick Car Diffusers",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 2500
+     }
+    ],
+    "daily_sales_date": "2026-12-23",
+    "note": "Direct Supabase order for Extra goods 22 Dec rows 1,2,3,5 under outlet tanke, grade extra, at written amounts. Row 4 Salah Wrist Watch unlisted on website. Daily Sales 23 December 2026."
+   },
+   "169a7e42-b6af-4064-a939-1d778fe7f237": {
+    "order_ref": "Order #169a7e42",
+    "outlet": "tanke",
+    "status": "paid",
+    "total_amount": 20000,
+    "created_at": "2026-12-23T08:40:00+00:00",
+    "verified_at": "2026-12-23T08:40:00+00:00",
+    "daily_sales_date": "2026-12-23",
+    "lines": [
+     {
+      "row": 4,
+      "product": "Salah Wrist Watch",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 20000
+     }
+    ],
+    "note": "Backfill of Extra goods 2026-12-22 row 4 after website product upload; matches Prokip 1782."
+   }
+  },
+  "product_uploads": {
+   "c53f3e3f-d41d-42a0-9484-6702b8e20f9a": {
+    "name": "Salah Wrist Watch",
+    "category": "Accessories",
+    "price": 20000,
+    "uploaded_on": "2026-12-23",
+    "outlet": "tanke",
+    "grade": "extra",
+    "quantity": 17,
+    "note": "Uploaded via direct Supabase route after checking Prokip Extra Goods stock ledger: PO2026/0284 +21 on 10 Dec 2026, 4 sold => current 17. Four prior sales recorded on website 23 Dec 2026 (8, 9, 16, 22 Dec), website stock now 17."
+   }
+  }
+ }
+}

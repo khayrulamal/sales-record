@@ -1,0 +1,541 @@
+{
+  "source_image": "IMG-20261217-WA0008.jpg",
+  "date_as_written": "17th Dec, Thursday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 10,
+    "units": 11,
+    "written_total": 52100,
+    "recorded_lines": 10,
+    "recorded_amount": 52100,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-17",
+    "checked_through": "2026-12-18",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)",
+      "Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1749": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-17",
+        "time_as_displayed": "21:30",
+        "status": "Paid",
+        "amount": 37100,
+        "invoice_lines": 9,
+        "url": "https://app.prokip.africa/sells/preview/74418124",
+        "payment_method": "Other",
+        "note": "Posted on 17 December 2026 for rows 1, 3, 4, 5, 6, 8, 9 and 10 at the written amounts. Row 2 Genie Club luxe Man 25ml was added on 18 December 2026 as Genie Club De Nuit 25ml at the written 5,500 after the user confirmed Club luxe is Genie Club De Nuit. Row 7 D'nill Almas oil 100ml is on Extra Goods INV-1755."
+      },
+      "INV-1755": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-17",
+        "time_as_displayed": "21:46",
+        "status": "Paid",
+        "amount": 15000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74435494",
+        "payment_method": "Other",
+        "note": "Posted on 17 December 2026 for row 7 D'nill Almas oil 100ml at the written 15,000, after the user confirmed on 18 December 2026 that it is Dn hill (Extra Goods). The Extra Goods listing Dn hill (SKU 5604541, stock 3) is 14,000."
+      }
+    },
+    "notes": [
+      "No invoice existed for 17 December in any store when this photo was read.",
+      "Row 1 Mousuf Alya Genie 50ml is recorded on MOUSUF GENIE 50ML (SKU 4285749, stock 63) at the written 4,000; the listing price is 6,000 and the label omits Alya.",
+      "Row 2 Genie Club luxe Man 25ml at 5,500: the user confirmed on 18 December 2026 that Club luxe is Genie Club De Nuit; added to INV-1749 as Genie Club De Nuit 25ml (SKU 4262423, stock 18, 6,000) at the written 5,500.",
+      "Row 3 Al Aqmar 24ml Naseem is recorded on Al Aqmar 24ml Nazeem (SKU 4256623, stock 8) at the written 4,000; listing price 5,000.",
+      "Row 4 Laeqa Naseem 24ml is recorded on Laeqa Naseem24ml (SKU 4262462, stock 6) at the written 4,000; listing price 4,500.",
+      "Row 5 Burmi oud 8ml Almas is recorded on Burmi Oud Almas 6ml (SKU 4906691, stock 14) under the approved 6/8 ml alias at the written 2,600; listing price 3,500.",
+      "Row 6 Lasgidi mist 100ml is written 2 x 2,500 = 5,000 and is recorded as 2 units of Lasgidi Mist Newest (SKU 4262470, stock 124).",
+      "Row 7 D'nill Almas oil 100ml at 15,000: the user confirmed on 18 December 2026 that it is Dn hill in Extra Goods; posted there on INV-1755 at the written 15,000 (listing Dn hill SKU 5604541, 14,000). Bushra 100Ml Almas oil (SKU 4256692) came only from a Prokip Almas search and is not written in the photo.",
+      "Row 8 Dani 24ml Naseem is recorded on Dani Naseem 24ml (SKU 4262399, stock 6) at the written 4,000; listing price 5,000.",
+      "Row 9 Bushra Naseem oil 24ml is recorded on Bushra Nazeem 24Ml new (SKU 4256694, stock 27) at the written 4,000; listing price 5,500.",
+      "Row 10 Tutti berry 24ml oil Naseem is recorded on Tutti Berry Naseem 24ml (SKU 6335179, stock 2) at the written 4,000; listing price 5,500.",
+      "The right-hand column mixes moniepoint marks and names, so INV-1749 uses Other.",
+      "The only Bushra line in the photo is row 9 Bushra Naseem oil 24ml at 4,000, recorded on Tanke INV-1749 as Bushra Nazeem 24Ml new."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        3,
+        6,
+        9
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint",
+      "note": "Moniepoint marked beside these rows."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "mode of payment",
+      "written": "memorytek scent (tentative reading)",
+      "note": "Unclear word beside row 2; not a clear payment mode."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "mode of payment",
+      "written": "Tema / moniepoint",
+      "note": "Name or label above moniepoint."
+    },
+    {
+      "rows": [
+        5
+      ],
+      "column": "mode of payment",
+      "written": "Aibinu",
+      "note": "Name written in the payment column for row 5."
+    },
+    {
+      "rows": [
+        8
+      ],
+      "column": "mode of payment",
+      "written": "Maj / scent (tentative reading)",
+      "note": "Unclear entry in the payment column."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Mousuf Alya Genie 50ml",
+      "item": "Mousuf Alya Genie 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Posted on 17 December 2026 on INV-1749 as MOUSUF GENIE 50ML (SKU 4285749, stock 63). The label omits Alya; the listing price is 6,000 and the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1749",
+        "location": "Tanke",
+        "item": "MOUSUF GENIE 50ML",
+        "sku": "4285749",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b4b7bc0d-67e8-4be0-8f09-72de8627d460",
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "product": "MOUSUF 50ML GENIE",
+        "website_product_id": "9ef9601f-4960-409b-8033-90797f118932",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Tanke row 1 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Genie Club luxe Man 25ml",
+      "item": "Genie Club Luxe Man 25 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5500,
+      "written": "5,500",
+      "note": "Posted on 17 December 2026 on INV-1749 as Genie Club De Nuit 25ml (SKU 4262423, stock 18) at the written 5,500. The user confirmed on 18 December 2026 that written Club luxe is Genie Club De Nuit. The listing price is 6,000; the written 5,500 was kept. Added to INV-1749 on 18 December 2026.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1749",
+        "location": "Tanke",
+        "item": "Genie Club De Nuit 25ml",
+        "sku": "4262423",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b4b7bc0d-67e8-4be0-8f09-72de8627d460",
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "product": "GENIE CLUB DE NUIT 25ML",
+        "website_product_id": "b9e3d49e-22be-4004-a680-febd1489476b",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Tanke row 2 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Al Aqmar 24ml Naseem",
+      "item": "Al Aqmar 24 ml Naseem",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Posted on 17 December 2026 on INV-1749 as Al Aqmar 24ml Nazeem (SKU 4256623, stock 8). The listing price is 5,000; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1749",
+        "location": "Tanke",
+        "item": "Al Aqmar 24ml Nazeem",
+        "sku": "4256623",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b4b7bc0d-67e8-4be0-8f09-72de8627d460",
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "product": "AL AQMAR 24ML NASEEM",
+        "website_product_id": "6949e472-959e-4f62-9d9e-6133cbb835b5",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Tanke row 3 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Laeqa Naseem 24ml",
+      "item": "Laeqa Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Posted on 17 December 2026 on INV-1749 as Laeqa Naseem24ml (SKU 4262462, stock 6). The listing price is 4,500; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1749",
+        "location": "Tanke",
+        "item": "Laeqa Naseem24ml",
+        "sku": "4262462",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b4b7bc0d-67e8-4be0-8f09-72de8627d460",
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "product": "Laeqa Naseem24ml",
+        "website_product_id": "9b28803e-8ede-440b-b1fc-41cebb2c9847",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Tanke row 4 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Burmi oud 8ml Almas",
+      "item": "Burmi Oud Almas 8 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2600,
+      "written": "2,600",
+      "note": "Posted on 17 December 2026 on INV-1749 as Burmi Oud Almas 6ml (SKU 4906691, stock 14). The approved Burmi Oud Almas 6/8 ml alias applies; the written 8 ml is kept and the listing price is 3,500 against the written 2,600.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1749",
+        "location": "Tanke",
+        "item": "Burmi Oud Almas 6ml",
+        "sku": "4906691",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b4b7bc0d-67e8-4be0-8f09-72de8627d460",
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "product": "Burmi Oud Almas 6ml",
+        "website_product_id": "3f2bc6e0-7219-4d7f-86b2-73bd8d8a7c0b",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 2600,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Tanke row 5 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Lasgidi mist 100ml",
+      "item": "Lasgidi Mist 100 ml",
+      "quantity": 2,
+      "unit_price_stated": 2500,
+      "amount": 5000,
+      "written": "2 x 2,500 = 5,000",
+      "note": "Posted on 17 December 2026 on INV-1749 as 2 units of Lasgidi Mist Newest (SKU 4262470, stock 124) at 2,500 each; the listing price is 2,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1749",
+        "location": "Tanke",
+        "item": "Lasgidi Mist Newest",
+        "sku": "4262470",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b4b7bc0d-67e8-4be0-8f09-72de8627d460",
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "product": "Lasgidi Mist Newest",
+        "website_product_id": "263c6d1a-0ca7-4628-a2e6-c46a52b6bb33",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Tanke row 6 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "D'nill Almas oil 100ml",
+      "item": "D'nill Almas oil 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 15000,
+      "written": "15,000",
+      "note": "Posted on 17 December 2026 under Extra Goods (Both Locations) on INV-1755 as Dn hill (SKU 5604541, stock 3) at the written 15,000. The user confirmed on 18 December 2026 that written D'nill Almas oil 100ml is Dn hill in Extra Goods. The listing price is 14,000; the written 15,000 was kept. A Tanke Almas search also returned Bushra 100Ml Almas oil (SKU 4256692, stock 0) as a search candidate only; that name is not on the photo. The only Bushra line in the photo is row 9 Bushra Naseem oil 24ml at 4,000, posted on INV-1749.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1755",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Dn hill",
+        "sku": "5604541",
+        "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "18d4de73-fcc9-4434-a901-84d0e0da7767",
+        "order_ref": "Order #18d4de73",
+        "outlet": "tanke",
+        "product": "Dn hill",
+        "website_product_id": "b0d7c6ca-4e03-4ca7-8188-9ad06dcba75f",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 15000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:36:26.008508+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 7 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Dani 24ml Naseem",
+      "item": "Dani Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Posted on 17 December 2026 on INV-1749 as Dani Naseem 24ml (SKU 4262399, stock 6). The listing price is 5,000; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1749",
+        "location": "Tanke",
+        "item": "Dani Naseem 24ml",
+        "sku": "4262399",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b4b7bc0d-67e8-4be0-8f09-72de8627d460",
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "product": "Dani Naseem 24ml",
+        "website_product_id": "d7a2577b-cba9-4a22-ad1f-5be0830eeafe",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Tanke row 8 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Bushra Naseem oil 24ml",
+      "item": "Bushra Naseem oil 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Posted on 17 December 2026 on INV-1749 as Bushra Nazeem 24Ml new (SKU 4256694, stock 27). The listing price is 5,500; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1749",
+        "location": "Tanke",
+        "item": "Bushra Nazeem 24Ml new",
+        "sku": "4256694",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b4b7bc0d-67e8-4be0-8f09-72de8627d460",
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "product": "Bushra Nazeem 24Ml new",
+        "website_product_id": "64467567-4079-497f-ae6d-1c2c6e21439e",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Tanke row 9 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 10,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Tutti berry 24ml oil Naseem",
+      "item": "Tutti Berry Naseem 24 ml oil",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Posted on 17 December 2026 on INV-1749 as Tutti Berry Naseem 24ml (SKU 6335179, stock 2). The listing price is 5,500; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1749",
+        "location": "Tanke",
+        "item": "Tutti Berry Naseem 24ml",
+        "sku": "6335179",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b4b7bc0d-67e8-4be0-8f09-72de8627d460",
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "product": "Tutti Berry Naseem 24ml",
+        "website_product_id": "bd2334d4-d5eb-4f82-9d8a-72014ec18294",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Tanke row 10 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "b4b7bc0d-67e8-4be0-8f09-72de8627d460": {
+        "order_ref": "Order #b4b7bc0d",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:03:46.321875+00:00",
+        "verified_at": "2026-12-23T11:03:46.321875+00:00",
+        "total_amount": 37100,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "MOUSUF 50ML GENIE",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 2,
+            "product": "GENIE CLUB DE NUIT 25ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5500
+          },
+          {
+            "row": 3,
+            "product": "AL AQMAR 24ML NASEEM",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 4,
+            "product": "Laeqa Naseem24ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 5,
+            "product": "Burmi Oud Almas 6ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 2600
+          },
+          {
+            "row": 6,
+            "product": "Lasgidi Mist Newest",
+            "grade": "normal",
+            "quantity": 2,
+            "unit_price": 5000
+          },
+          {
+            "row": 8,
+            "product": "Dani Naseem 24ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 9,
+            "product": "Bushra Nazeem 24Ml new",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 10,
+            "product": "Tutti Berry Naseem 24ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-17 Tanke handwritten sales (2026-12-17-sales.json) rows 1, 2, 3, 4, 5, 6, 8, 9, 10. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

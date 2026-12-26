@@ -1,0 +1,1305 @@
+{
+ "source_image": "IMG-20261224-WA0043.jpg",
+ "date_as_written": "24th Dec, Thursday",
+ "location": "Tanke",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 24,
+  "units": 24,
+  "written_total": 189300,
+  "recorded_lines": 24,
+  "recorded_amount": 189300,
+  "pending_lines": 0,
+  "pending_amount": 0
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-24",
+  "checked_through": "2026-12-24",
+  "checked_locations": [
+   "Alfawzaan's Store Tanke",
+   "Extra Goods (Both Locations)",
+   "Special Goods",
+   "Alfawzaan's Store Unilorin"
+  ],
+  "invoices": {
+   "1789": {
+    "location": "Alfawzaan's Store Tanke",
+    "date": "2026-12-24",
+    "time_as_displayed": "20:38",
+    "status": "Paid",
+    "amount": 91300,
+    "invoice_lines": 20,
+    "url": "https://app.prokip.africa/sells/75890336",
+    "payment_method": "Other",
+    "note": "Posted on 24 December 2026 in Tanke for the ready rows at the written amounts. Rows 1, 13 and 14 were added on 25 December 2026 after user confirmation: row 1 Genie Mousuf Musk as MOUSUF GENIE 50ML at 4,200, row 13 Sugar White as SUGER 50ML at 7,700, row 14 Genie mosuf Remadi as Mousuf 25ml at 2,800. Invoice now 20 lines, 91,300."
+   },
+   "1790": {
+    "location": "Extra Goods (Both Locations)",
+    "date": "2026-12-24",
+    "time_as_displayed": "20:40",
+    "status": "Paid",
+    "amount": 98000,
+    "invoice_lines": 4,
+    "url": "https://app.prokip.africa/sells/75890521",
+    "payment_method": "Other",
+    "note": "Tanke sale from this photo, rows 15, 22 and 24 recorded cross-location in Extra Goods (Both Locations) on 24 December 2026. Row 16 Supremacy Collectors Ext 100ml was added on 25 December 2026 after user confirmation as Supremacy By Afnan 100ml at the written 80,000. Source location is Tanke; invoice location is Extra Goods. Invoice now 4 lines, 98,000."
+   }
+  },
+  "notes": [
+   "No invoice existed for 24 December 2026 in Tanke or Extra Goods before this run.",
+   "Row 1 Genie Mousuf Musk 4,200: no Mousuf Musk listing in Tanke or Extra Goods. Closest Tanke item is MOUSUF GENIE 50ML (SKU 4285749, stock 61, list 6,000). Kept pending for the user.",
+   "Row 2 Lattafa body spray 200ml 4,000: Tanke Lattafa 200ml Spray Latest (SKU 4262471, stock 77, list 4,500).",
+   "Row 3 Afzal Naseem oil 24ml 5,000: Tanke Afzal Nazeem 24ML (SKU 4256622, stock 3, list 5,000).",
+   "Row 4 Summer Scent Ramz Gold 25ml 4,500: Tanke SUMMER SCENTS 25ML (SKU 4269197, stock 125, list 4,500); Ramz Gold is the written variant.",
+   "Rows 5-7 Black oud, Azhar and Dani 6ml Naseem oil 1,500 each: recorded on the 8 ml Naseem listings (Black Oud Naseem 8Ml SKU 4256680, Azhar Nazeem 8Ml SKU 4256660, Dani 8ml Naseem SKU 4262398) per the Naseem 6/8 ml rule.",
+   "Row 8 Be sugar 6ml Naseem oil 1,500: Tanke Be Sugar 6ml Naseem (SKU 5534567, stock 2, list 2,000).",
+   "Rows 9 and 10 Ameer al oud Surrati oil and Black oud Surrati oil 6ml, 1,800 each: Tanke generic SURRATI 6MLS OIL (SKU 4269198, stock 53, list 2,000); the written variants are kept in the notes.",
+   "Row 11 Nivea Dry comfort 25ml Full on 1,200: Tanke Nivea roll on 25ml (SKU 4818049, stock 19, list 1,500).",
+   "Rows 12 and 19 Victoria Secret 250ml body mist 3,300 and 4,500: Tanke VICTORIA SECRET MIST 250ML (SKU 4269216, stock 35, list 4,500).",
+   "Row 13 Sugar White 50ml 7,700: no Sugar White listing in Tanke or Extra Goods. Kept pending for the user.",
+   "Row 14 Genie mosuf Remadi 25ml: amount read tentatively as 2,800; Tanke MOUSUF RAMADI 100ML (SKU 4272850) has zero stock and is 100ml. Kept pending for the user.",
+   "Row 15 Supremacy Collector Efunan 50ml 14,000: Tanke has no Supremacy listing; Extra Goods Supremacy Efunaan 50ml (SKU 6220660, stock 5, list 12,000) recorded cross-location on invoice 1790.",
+   "Row 16 Supremacy Collectors Ext 100ml 80,000: Extra Goods Collector's Edition 100ml (SKU 5871681) has zero stock on 24 December. Kept pending.",
+   "Row 17 Hayathi black Lattafa 100ml 22,000: Tanke Hayati black 100ml (SKU 5422186, stock 2, list 20,000).",
+   "Row 18 Phonogotas 100ml body mist 4,500: Tanke Monogotas mist (SKU 4262494, stock 13, list 5,000); Phonogotas is the written rendering.",
+   "Row 20 Pikasso Pink 100ml 12,000: Tanke Pikasso 100ml (SKU 6764796, stock 2, list 12,000).",
+   "Row 21 Jazi Naseem oil 24ml 5,000: Tanke Jazi Naseem 24ml (SKU 4262451, stock 3, list 4,500).",
+   "Row 22 Genie desert collection 40ml mist 800: Extra Goods Desert Genie Body Mist (SKU 6220672, stock 25, list 800), recorded cross-location on invoice 1790.",
+   "Row 23 Genie oil 5ml 1,000: Tanke Genie oil 5Ml (SKU 4262426, stock 118, list 1,500).",
+   "Row 24 Genie exotic 25ml 3,200: Extra Goods 25ml Genie Exotic (SKU 5604548, stock 75, list 4,000), recorded cross-location on invoice 1790.",
+   "Payment column mixes moniepoint, Scentique, Bilforin (tentative), Offa (tentative), Samira and Zulfa, so both invoices use Other.",
+   "On 25 December 2026 the user confirmed row 1 Genie Mousuf Musk is MOUSUF GENIE 50ML at 4,200, row 13 Sugar White is SUGER 50ML at 7,700, row 14 Genie mosuf Remadi is Mousuf 25ml at the confirmed 2,800, and row 16 Supremacy Collectors Ext 100ml is Supremacy By Afnan 100ml at 80,000. Rows 1, 13 and 14 were added to invoice 1789 (now 91,300, 20 lines); row 16 was added to Extra Goods invoice 1790 (now 98,000, 4 lines)."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "mode of payment",
+   "written": "Scentique / Bilforin (tentative)",
+   "note": "Two words written beside row 1 in the payment column; readings are tentative."
+  },
+  {
+   "rows": [
+    2
+   ],
+   "column": "mode of payment",
+   "written": "Offa (tentative)",
+   "note": "Word written beside row 2 in the payment column; reading is tentative."
+  },
+  {
+   "rows": [
+    5
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 5."
+  },
+  {
+   "rows": [
+    6
+   ],
+   "column": "mode of payment",
+   "written": "Samira",
+   "note": "Samira written beside row 6."
+  },
+  {
+   "rows": [
+    1
+   ],
+   "column": "name",
+   "written": "Variant",
+   "note": "Variant written above row 1."
+  },
+  {
+   "rows": [
+    1
+   ],
+   "column": "amount",
+   "written": "4,200",
+   "note": "Amount has a scribble over the second digit; read as 4,200."
+  },
+  {
+   "rows": [
+    4
+   ],
+   "column": "name",
+   "written": "Ramz Gold",
+   "note": "25ml and Ramz Gold written above the row."
+  },
+  {
+   "rows": [
+    5
+   ],
+   "column": "name",
+   "written": "oil",
+   "note": "oil written above Naseem."
+  },
+  {
+   "rows": [
+    11
+   ],
+   "column": "name",
+   "written": "Full on",
+   "note": "Full on written above Nivea Dry comfort."
+  },
+  {
+   "rows": [
+    12
+   ],
+   "column": "name",
+   "written": "body mist",
+   "note": "body mist written above 250ml."
+  },
+  {
+   "rows": [
+    14
+   ],
+   "column": "amount",
+   "written": "2,800 (tentative)",
+   "note": "Second digit is looped; read tentatively as 2,800."
+  },
+  {
+   "rows": [
+    15
+   ],
+   "column": "payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 15."
+  },
+  {
+   "rows": [
+    16
+   ],
+   "column": "payment",
+   "written": "moniepoint / Zulfa",
+   "note": "Moniepoint and Zulfa written beside row 16."
+  },
+  {
+   "rows": [
+    17
+   ],
+   "column": "name",
+   "written": "Lattafa",
+   "note": "Lattafa written above Black 100ml; payment column reads moniepoint."
+  },
+  {
+   "rows": [
+    18
+   ],
+   "column": "name",
+   "written": "body mist",
+   "note": "body mist written above 100ml."
+  },
+  {
+   "rows": [
+    19
+   ],
+   "column": "name",
+   "written": "mist body",
+   "note": "mist body written above 250ml."
+  },
+  {
+   "rows": [
+    20
+   ],
+   "column": "payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 20."
+  },
+  {
+   "rows": [
+    21
+   ],
+   "column": "amount",
+   "written": "5,000",
+   "note": "First digit overwritten; read as 5,000."
+  },
+  {
+   "rows": [
+    22
+   ],
+   "column": "name",
+   "written": "40ml mist",
+   "note": "40ml mist written above collection; payment column reads moniepoint."
+  },
+  {
+   "rows": [
+    23
+   ],
+   "column": "mode of payment",
+   "written": "-",
+   "note": "Payment column blank."
+  },
+  {
+   "rows": [
+    24
+   ],
+   "column": "size",
+   "written": "25ml",
+   "note": "25ml written above Genie exotic."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": "Genie",
+   "item_as_written": "Genie Mousuf Musk",
+   "item": "Mousuf Genie 50 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4200,
+   "written": "4,200",
+   "note": "Confirmed by the user on 25 December 2026 as the 50ml Genie Mousuf. Added to Tanke invoice 1789 as MOUSUF GENIE 50ML (SKU 4285749, list 6,000) at the written 4,200.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "MOUSUF GENIE 50ML",
+    "sku": "4285749",
+    "status": "recorded",
+    "variation_id": 4630218
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "MOUSUF 50ML GENIE",
+    "website_product_id": "9ef9601f-4960-409b-8033-90797f118932",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 4200,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 2,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Lattafa body spray 200ml",
+   "item": "Lattafa 200 ml spray",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4000,
+   "written": "4,000",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Lattafa 200ml Spray Latest (SKU 4262471, stock 77, list 4,500) at the written 4,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Lattafa 200ml Spray Latest",
+    "sku": "4262471",
+    "status": "recorded",
+    "variation_id": 4606070
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "LATTAFA 200ML SPRAY",
+    "website_product_id": "86ad81b2-7324-40e0-8ae0-9991054bc29c",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 4000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 3,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Afzal Naseem oil 24ml",
+   "item": "Afzal Nazeem 24 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 5000,
+   "written": "5,000",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Afzal Nazeem 24ML (SKU 4256622, stock 3, list 5,000) at the written 5,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Afzal Nazeem 24ML",
+    "sku": "4256622",
+    "status": "recorded",
+    "variation_id": 4600221
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "AFZAL NASEEM 24ML",
+    "website_product_id": "432da981-19d5-4508-bd23-110ee7a398c5",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 5000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 4,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Summer Scent Ramz Gold 25ml",
+   "item": "Summer Scent 25 ml (Ramz Gold)",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4500,
+   "written": "4,500",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as SUMMER SCENTS 25ML (SKU 4269197, stock 125, list 4,500) at the written 4,500. Ramz Gold is written above the row as a variant note.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "SUMMER SCENTS 25ML",
+    "sku": "4269197",
+    "status": "recorded",
+    "variation_id": 4612867
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "SUMMER SCENTS 25ML",
+    "website_product_id": "78bc2c67-7e8d-4d8a-b0e4-2dc544fe16ee",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 4500,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 5,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Black oud 6ml Naseem oil",
+   "item": "Black Oud Naseem 8 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 1500,
+   "written": "1,500",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Black Oud Naseem 8Ml (SKU 4256680, stock 7, list 2,000) at the written 1,500. Per the Naseem 6/8 ml rule the written 6 ml is recorded on the 8 ml listing.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Black Oud Naseem 8Ml",
+    "sku": "4256680",
+    "status": "recorded",
+    "variation_id": 4600279
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Black Oud Naseem 8Ml",
+    "website_product_id": "24501360-74ac-4284-9f12-ccb510249c2f",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 1500,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 6,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Azhar 6ml Naseem oil",
+   "item": "Azhar Nazeem 8 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 1500,
+   "written": "1,500",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Azhar Nazeem 8Ml (SKU 4256660, stock 6, list 2,000) at the written 1,500. Per the Naseem 6/8 ml rule the written 6 ml is recorded on the 8 ml listing.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Azhar Nazeem 8Ml",
+    "sku": "4256660",
+    "status": "recorded",
+    "variation_id": 4600259
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Azhar Nazeem 8Ml",
+    "website_product_id": "9caf5cc8-e09d-4486-8be6-19d9ded65268",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 1500,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 7,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Dani 6ml Naseem oil",
+   "item": "Dani 8 ml Naseem",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 1500,
+   "written": "1,500",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Dani 8ml Naseem (SKU 4262398, stock 14, list 2,000) at the written 1,500. Per the Naseem 6/8 ml rule the written 6 ml is recorded on the 8 ml listing.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Dani 8ml Naseem",
+    "sku": "4262398",
+    "status": "recorded",
+    "variation_id": 4605997
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Dani 8ml Naseem",
+    "website_product_id": "fd6438ac-5075-49af-a58d-0a34a0427e83",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 1500,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 8,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Be sugar 6ml Naseem oil",
+   "item": "Be Sugar 6 ml Naseem",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 1500,
+   "written": "1,500",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Be Sugar 6ml Naseem (SKU 5534567, stock 2, list 2,000) at the written 1,500.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Be Sugar 6ml Naseem",
+    "sku": "5534567",
+    "status": "recorded",
+    "variation_id": 5916532
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Be Sugar 6ml Naseem",
+    "website_product_id": "f6c20da0-e876-4be3-af5e-6cadd0d22f26",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 1500,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 9,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Ameer al oud Surrati oil",
+   "item": "Surrati 6 ml oil (Ameer al oud)",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 1800,
+   "written": "1,800",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as SURRATI 6MLS OIL (SKU 4269198, stock 53, list 2,000) at the written 1,800; Ameer al oud is kept as the written variant.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "SURRATI 6MLS OIL",
+    "sku": "4269198",
+    "status": "recorded",
+    "variation_id": 4612868
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "SURRATI 6ML NEW",
+    "website_product_id": "272bf0f7-12cb-4598-b763-2e9f8457e046",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 1800,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 10,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Black oud Surrati oil 6ml",
+   "item": "Surrati 6 ml oil (Black oud)",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 1800,
+   "written": "1,800",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as SURRATI 6MLS OIL (SKU 4269198, stock 53, list 2,000) at the written 1,800; Black oud is kept as the written variant.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "SURRATI 6MLS OIL",
+    "sku": "4269198",
+    "status": "recorded",
+    "variation_id": 4612868
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "SURRATI 6ML NEW",
+    "website_product_id": "272bf0f7-12cb-4598-b763-2e9f8457e046",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 1800,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 11,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Nivea Dry comfort 25ml Full on",
+   "item": "Nivea Roll on 25 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 1200,
+   "written": "1,200",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Nivea roll on 25ml (SKU 4818049, stock 19, list 1,500) at the written 1,200. Dry comfort and Full on are written variant notes.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Nivea roll on 25ml",
+    "sku": "4818049",
+    "status": "recorded",
+    "variation_id": 5184548
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Nivea roll on 25ml",
+    "website_product_id": "acb03151-74c7-4283-b187-b3fb1cb68057",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 1200,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 12,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Victoria Secret 250ml body mist",
+   "item": "Victoria Secret Mist 250 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 3300,
+   "written": "3,300",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as VICTORIA SECRET MIST 250ML (SKU 4269216, stock 35, list 4,500) at the written 3,300.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "VICTORIA SECRET MIST 250ML",
+    "sku": "4269216",
+    "status": "recorded",
+    "variation_id": 4612886
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "VICTORIA SECRET MIST 250ML",
+    "website_product_id": "764a73eb-6b18-4f46-ab50-085ca71cc8ed",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 3300,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 13,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Sugar White 50ml",
+   "item": "SUGER 50 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 7700,
+   "written": "7,700",
+   "note": "Confirmed by the user on 25 December 2026 as Sugar 50ml. Added to Tanke invoice 1789 as SUGER 50ML (SKU 4269195, list 8,500) at the written 7,700.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "SUGER 50ML",
+    "sku": "4269195",
+    "status": "recorded",
+    "variation_id": 4612865
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "SUGER 50ML",
+    "website_product_id": "520d74d3-ac82-40c5-9ca0-37c6606ef440",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 7700,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 14,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": "Genie",
+   "item_as_written": "Genie mosuf Remadi 25ml",
+   "item": "Mousuf 25 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 2800,
+   "written": "2,800",
+   "note": "Amount confirmed by the user on 25 December 2026 as 2,800. Confirmed as Mousuf 25ml and added to Tanke invoice 1789 as Mousuf 25ml (SKU 4262496, list 3,500).",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Mousuf 25ml",
+    "sku": "4262496",
+    "status": "recorded",
+    "variation_id": 4606095
+   },
+   "website_order": {
+    "order_id": "5c42706b-c2ce-484c-b392-9d83848ccd90",
+    "order_ref": "Order #5c42706b",
+    "outlet": "tanke",
+    "product": "Mousuf 25ml Newest",
+    "website_product_id": "d0bd918c-0972-4eb0-8442-c4b96e145c23",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 2800,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T10:20:26.564796+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "User confirmed on 25 December 2026 that website Mousuf 25ml Newest is Prokip Mousuf 25ml. Recorded on the website in the Tanke outlet at the written 2,800."
+   }
+  },
+  {
+   "record_number": 15,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Supremacy Collector Efunan 50ml",
+   "item": "Supremacy Efunaan 50 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 14000,
+   "written": "14,000",
+   "note": "Tanke has no Supremacy listing. Extra Goods (Both Locations) has Supremacy Efunaan 50ml (SKU 6220660, stock 5, list 12,000); recorded on 24 December 2026 cross-location in Extra Goods on invoice 1790 at the written 14,000. Source location is Tanke; invoice location is Extra Goods.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1790",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Supremacy Efunaan 50ml",
+    "sku": "6220660",
+    "status": "recorded_cross_location",
+    "variation_id": 6635582
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Supremacy Efunaan",
+    "website_product_id": "88b19da1-5780-48d6-b55d-ac7b5d9d3ace",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 14000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 16,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Supremacy Collectors Ext 100ml",
+   "item": "Supremacy By Afnan 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 80000,
+   "written": "80,000",
+   "note": "Confirmed by the user on 25 December 2026 as Supremacy By Afnan 100ml. Added cross-location to Extra Goods invoice 1790 at the written 80,000 (SKU 5856097, list 100,000). Source location is Tanke; invoice location is Extra Goods.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1790",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Supremacy By Afnan 100ml",
+    "sku": "5856097",
+    "status": "recorded_cross_location",
+    "variation_id": 6257200
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Supremacy By Afnan 100ml",
+    "website_product_id": "944ff0be-38c0-4bb5-a0e4-beefc49718c1",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 80000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 17,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Hayathi black Lattafa 100ml",
+   "item": "Hayati Black 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 22000,
+   "written": "22,000",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Hayati black 100ml (SKU 5422186, stock 2, list 20,000) at the written 22,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Hayati black 100ml",
+    "sku": "5422186",
+    "status": "recorded",
+    "variation_id": 5800249
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Hayaati Black 100ml",
+    "website_product_id": "dc955ba5-9d1f-4117-8775-4ed56c0b25b2",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 22000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 18,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Phonogotas 100ml body mist",
+   "item": "Monogotas mist 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4500,
+   "written": "4,500",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Monogotas mist (SKU 4262494, stock 13, list 5,000) at the written 4,500.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Monogotas mist",
+    "sku": "4262494",
+    "status": "recorded",
+    "variation_id": 4606093
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Monogotas mist",
+    "website_product_id": "9f73059f-7187-4ed6-a061-a402030ef8ce",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 4500,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 19,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Victoria Secret 250ml mist body",
+   "item": "Victoria Secret Mist 250 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4500,
+   "written": "4,500",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as VICTORIA SECRET MIST 250ML (SKU 4269216, stock 35, list 4,500) at the written 4,500.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "VICTORIA SECRET MIST 250ML",
+    "sku": "4269216",
+    "status": "recorded",
+    "variation_id": 4612886
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "VICTORIA SECRET MIST 250ML",
+    "website_product_id": "764a73eb-6b18-4f46-ab50-085ca71cc8ed",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 4500,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 20,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Pikasso Pink 100ml",
+   "item": "Pikasso 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 12000,
+   "written": "12,000",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Pikasso 100ml (SKU 6764796, stock 2, list 12,000) at the written 12,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Pikasso 100ml",
+    "sku": "6764796",
+    "status": "recorded",
+    "variation_id": 7183581
+   },
+   "website_order": {
+    "order_id": "5c42706b-c2ce-484c-b392-9d83848ccd90",
+    "order_ref": "Order #5c42706b",
+    "outlet": "tanke",
+    "product": "Pikasso 100ml",
+    "website_product_id": "b5c064e3-45e3-493f-ad22-2d0c91a32884",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 12000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T10:20:26.564796+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Pikasso 100ml uploaded to the website on 25 December 2026 from the Prokip stock detail (₦12,000, tanke normal 2) and the sale recorded at the written 12,000."
+   }
+  },
+  {
+   "record_number": 21,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Jazi Naseem oil 24ml",
+   "item": "Jazi Naseem 24 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 5000,
+   "written": "5,000",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Jazi Naseem 24ml (SKU 4262451, stock 3, list 4,500) at the written 5,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Jazi Naseem 24ml",
+    "sku": "4262451",
+    "status": "recorded",
+    "variation_id": 4606050
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Jazi Naseem 24ml",
+    "website_product_id": "dfbf2c63-1d1f-4c57-a132-f323e079f9d0",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 5000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 22,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Genie desert collection 40ml mist",
+   "item": "Desert Genie Body Mist",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 800,
+   "written": "800",
+   "note": "Tanke has no Desert Genie listing. Extra Goods (Both Locations) has Desert Genie Body Mist (SKU 6220672, stock 25, list 800); recorded on 24 December 2026 cross-location in Extra Goods on invoice 1790 at the written 800. Source location is Tanke; invoice location is Extra Goods.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1790",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Desert Genie Body Mist",
+    "sku": "6220672",
+    "status": "recorded_cross_location",
+    "variation_id": 6635594
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Desert Genie Body Mist",
+    "website_product_id": "8ce48ef2-a882-4f27-86a3-52e010618bfa",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 800,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 23,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": "Genie",
+   "item_as_written": "Genie oil 5ml",
+   "item": "Genie oil 5 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 1000,
+   "written": "1,000",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1789 as Genie oil 5Ml (SKU 4262426, stock 118, list 1,500) at the written 1,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1789",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Genie oil 5Ml",
+    "sku": "4262426",
+    "status": "recorded",
+    "variation_id": 4606025
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "Genie oil 5Ml",
+    "website_product_id": "5ddbb96d-43c8-4d98-9ee6-c8d94deafd9e",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 1000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 24,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": "Genie",
+   "item_as_written": "Genie exotic 25ml",
+   "item": "25 ml Genie Exotic",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 3200,
+   "written": "3,200",
+   "note": "Tanke has no Genie Exotic listing. Extra Goods (Both Locations) has 25ml Genie Exotic (SKU 5604548, stock 75, list 4,000); recorded on 24 December 2026 cross-location in Extra Goods on invoice 1790 at the written 3,200. Source location is Tanke; invoice location is Extra Goods.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1790",
+    "location": "Extra Goods (Both Locations)",
+    "item": "25ml Genie Exotic",
+    "sku": "5604548",
+    "status": "recorded_cross_location",
+    "variation_id": 5994196
+   },
+   "website_order": {
+    "order_id": "eea24402-78ed-4eaf-b2d2-b24fd33638c2",
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "product": "25ml Genie Exotic",
+    "website_product_id": "43b77798-05b3-46f7-a9a6-9c8e75501e13",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 3200,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-25",
+  "orders": {
+   "eea24402-78ed-4eaf-b2d2-b24fd33638c2": {
+    "order_ref": "Order #eea24402",
+    "outlet": "tanke",
+    "created_at": "2026-12-25T09:27:59.902599+00:00",
+    "total_amount": 174500,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "MOUSUF 50ML GENIE",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 4200
+     },
+     {
+      "row": 2,
+      "product": "LATTAFA 200ML SPRAY",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 4000
+     },
+     {
+      "row": 3,
+      "product": "AFZAL NASEEM 24ML",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 5000
+     },
+     {
+      "row": 4,
+      "product": "SUMMER SCENTS 25ML",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 4500
+     },
+     {
+      "row": 5,
+      "product": "Black Oud Naseem 8Ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 1500
+     },
+     {
+      "row": 6,
+      "product": "Azhar Nazeem 8Ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 1500
+     },
+     {
+      "row": 7,
+      "product": "Dani 8ml Naseem",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 1500
+     },
+     {
+      "row": 8,
+      "product": "Be Sugar 6ml Naseem",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 1500
+     },
+     {
+      "row": 9,
+      "product": "SURRATI 6ML NEW",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 1800
+     },
+     {
+      "row": 10,
+      "product": "SURRATI 6ML NEW",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 1800
+     },
+     {
+      "row": 11,
+      "product": "Nivea roll on 25ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 1200
+     },
+     {
+      "row": 12,
+      "product": "VICTORIA SECRET MIST 250ML",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 3300
+     },
+     {
+      "row": 13,
+      "product": "SUGER 50ML",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 7700
+     },
+     {
+      "row": 15,
+      "product": "Supremacy Efunaan",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 14000
+     },
+     {
+      "row": 16,
+      "product": "Supremacy By Afnan 100ml",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 80000
+     },
+     {
+      "row": 17,
+      "product": "Hayaati Black 100ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 22000
+     },
+     {
+      "row": 18,
+      "product": "Monogotas mist",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 4500
+     },
+     {
+      "row": 19,
+      "product": "VICTORIA SECRET MIST 250ML",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 4500
+     },
+     {
+      "row": 21,
+      "product": "Jazi Naseem 24ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 5000
+     },
+     {
+      "row": 22,
+      "product": "Desert Genie Body Mist",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 800
+     },
+     {
+      "row": 23,
+      "product": "Genie oil 5Ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 1000
+     },
+     {
+      "row": 24,
+      "product": "25ml Genie Exotic",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 3200
+     }
+    ],
+    "daily_sales_date": "2026-12-25",
+    "note": "22 of 24 rows recorded in one Tanke website order at the written amounts; grades per the Prokip invoice location. Rows 14 Mousuf 25ml and 20 Pikasso 100ml were not created (no confirmed website listing)."
+   },
+   "5c42706b-c2ce-484c-b392-9d83848ccd90": {
+    "order_ref": "Order #5c42706b",
+    "outlet": "tanke",
+    "created_at": "2026-12-25T10:20:26.564796+00:00",
+    "total_amount": 14800,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 14,
+      "product": "Mousuf 25ml Newest",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 2800
+     },
+     {
+      "row": 20,
+      "product": "Pikasso 100ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 12000
+     }
+    ],
+    "daily_sales_date": "2026-12-25",
+    "note": "Remaining two rows of photo WA0043 recorded after user confirmation on 25 December 2026."
+   }
+  }
+ }
+}

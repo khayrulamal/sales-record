@@ -105,6 +105,20 @@
         "item": "RIGGS SPRAY",
         "sku": "4287162",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "9602becf-067d-403b-b157-98dbb72263ba",
+        "order_ref": "Order #9602becf",
+        "outlet": "unilorin",
+        "product": "RIGGS SPRAY LATEST",
+        "website_product_id": "cec85cf4-bda8-46ae-8348-198a658c8ba9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:49:20.377425+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Unilorin row 1 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -144,6 +158,20 @@
         "item": "SUMMER SCENT 25ML",
         "sku": "4298698",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "9602becf-067d-403b-b157-98dbb72263ba",
+        "order_ref": "Order #9602becf",
+        "outlet": "unilorin",
+        "product": "SUMMER SCENTS 25ML",
+        "website_product_id": "78bc2c67-7e8d-4d8a-b0e4-2dc544fe16ee",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:49:20.377425+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Unilorin row 3 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -164,6 +192,20 @@
         "item": "MAAHIR SILVER NEW",
         "sku": "4298561",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "52a1413e-5fa3-4e80-ab84-3c6991a20c2f",
+        "order_ref": "Order #52a1413e",
+        "outlet": "unilorin",
+        "product": "Maahir Silver Legacy Lattafa 100ML",
+        "website_product_id": "02adae98-3421-4609-a396-7543a3e038d7",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 31000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T17:35:32.708524+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Unilorin row 4 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -184,6 +226,20 @@
         "item": "Zamzam Almas 6ml",
         "sku": "4915363",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "9602becf-067d-403b-b157-98dbb72263ba",
+        "order_ref": "Order #9602becf",
+        "outlet": "unilorin",
+        "product": "Zamzam Almas 6ml",
+        "website_product_id": "e4b8742c-cf04-4c83-a60d-dcb21041d7c0",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:49:20.377425+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Unilorin row 5 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -204,7 +260,66 @@
         "item": "Ameer al Oud 50ml",
         "sku": "4751248",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "9602becf-067d-403b-b157-98dbb72263ba",
+        "order_ref": "Order #9602becf",
+        "outlet": "unilorin",
+        "product": "Ameer al Oud 50ml",
+        "website_product_id": "14a50beb-8369-4830-85b7-b0d26bfdaec9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:49:20.377425+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Unilorin row 6 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "9602becf-067d-403b-b157-98dbb72263ba": {
+        "order_ref": "Order #9602becf",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T10:49:20.377425+00:00",
+        "verified_at": "2026-12-23T10:49:20.377425+00:00",
+        "total_amount": 17000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "RIGGS SPRAY LATEST",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 3,
+            "product": "SUMMER SCENTS 25ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          },
+          {
+            "row": 5,
+            "product": "Zamzam Almas 6ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 2500
+          },
+          {
+            "row": 6,
+            "product": "Ameer al Oud 50ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5500
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-08 Unilorin handwritten sales (2026-12-08-sales.json) rows 1, 3, 5, 6. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

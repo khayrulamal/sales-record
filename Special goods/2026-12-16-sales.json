@@ -1,0 +1,157 @@
+{
+  "source_image": "IMG-20261216-WA0009.jpg",
+  "date_as_written": "16th Dec, Wednesday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 2,
+    "units": 2,
+    "written_total": 34500,
+    "recorded_lines": 2,
+    "recorded_amount": 34500,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-16",
+    "checked_through": "2026-12-16",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin"
+    ],
+    "invoices": {
+      "INV-1746": {
+        "location": "Special Goods",
+        "date": "2026-12-16",
+        "time_as_displayed": "21:17",
+        "status": "Paid",
+        "amount": 34500,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/preview/74304480",
+        "payment_method": "Other",
+        "note": "Posted on 16 December 2026 for both rows in the Special Goods stock location: Hayaati Elixir 100Ml at 17,500 and Najdia Intense 100ML at 17,000."
+      }
+    },
+    "notes": [
+      "Posted on 16 December 2026 in the Special Goods stock location only, after Prokip stopped rate limiting requests.",
+      "Special Goods lists Hayaati Elixir 100Ml (SKU 5723774, stock 2) at 18,000 and Najdia Intense 100ML (SKU 5723819, stock 2) at 20,000; the written amounts 17,500 and 17,000 were kept.",
+      "The right-hand margin marks moniepoint, so the invoice payment is Other."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "right margin",
+      "written": "moniepoint / menon (tentative reading)",
+      "note": "Mode of payment for row 1; the second word is unsure."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "right margin",
+      "written": "moniepoint / YAE",
+      "note": "Mode of payment for row 2 with YAE written under it."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Hayaati Gold Elixir 100ml",
+      "item": "Hayaati Gold Elixir 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 17500,
+      "written": "17,500",
+      "note": "Posted on 16 December 2026 in Special Goods on INV-1746 as Hayaati Elixir 100Ml (SKU 5723774) at 17,500. Special Goods has Hayaati Elixir 100Ml (SKU 5723774, stock 2, list price 18,000); the written 17,500 is kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1746",
+        "location": "Special Goods",
+        "item": "Hayaati Elixir 100Ml",
+        "sku": "5723774",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "e02ed6b2-20c9-4385-99b6-1a31bfa07a62",
+        "order_ref": "Order #e02ed6b2",
+        "outlet": "tanke",
+        "product": "Hayaati Gold Elixir",
+        "website_product_id": "0d9f08c7-0e13-4205-bc54-0077744ebb47",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 17500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:00:41.635727+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Special goods row 1 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Najdia Intense 100ml",
+      "item": "Najdia Intense 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 17000,
+      "written": "17,000",
+      "note": "Posted on 16 December 2026 in Special Goods on INV-1746 as Najdia Intense 100ML (SKU 5723819) at 17,000. Special Goods stock still needs to be checked for Najdia Intense 100ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1746",
+        "location": "Special Goods",
+        "item": "Najdia Intense 100ML",
+        "sku": "5723819",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "1d9324af-1666-4518-a044-e6b39440bce4",
+        "order_ref": "Order #1d9324af",
+        "outlet": "tanke",
+        "product": "Najdia Intense 100ml",
+        "website_product_id": "fa3ce6aa-25b1-47dc-accf-e38d96417a41",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 17000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:36:01.276598+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Special goods row 2 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "e02ed6b2-20c9-4385-99b6-1a31bfa07a62": {
+        "order_ref": "Order #e02ed6b2",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:00:41.635727+00:00",
+        "verified_at": "2026-12-23T11:00:41.635727+00:00",
+        "total_amount": 17500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Hayaati Gold Elixir",
+            "grade": "special",
+            "quantity": 1,
+            "unit_price": 17500
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-16 Special goods handwritten sales (2026-12-16-sales.json) rows 1. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

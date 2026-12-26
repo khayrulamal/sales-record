@@ -1,0 +1,300 @@
+{
+  "source_image": "IMG-20261222-WA0008.jpg",
+  "date_as_written": "21 - 12 - 2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 4,
+    "written_total": 106500,
+    "recorded_lines": 4,
+    "recorded_amount": 106500,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-21",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Alfawzaan's Store Unilorin",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1779": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-21",
+        "time_as_displayed": "21:15",
+        "status": "Paid",
+        "amount": 92500,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/75700449",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 22 December 2026 in Unilorin for rows 1-3 at the written amounts: DALIYA 24ML NASEEM 4,500, Musammam Black 100ml 46,000, ISHQ SHUYUUKH 42,000. Transfer column carries MP marks and Cash is crossed out, so Bank Transfer. Row 4 prayer mat pending."
+      },
+      "1784": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-21",
+        "time_as_displayed": "21:30",
+        "status": "Paid",
+        "amount": 14000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/75707154",
+        "payment_method": "Bank Transfer",
+        "note": "Unilorin 21 December row 4 Thanks Giving Home prayer Mat 120cm 14K recorded on 23 December 2026 in Extra Goods (Both Locations) as Velvet prayer mat (SKU 5604512, stock 11, list 10,000) at the written 14,000 after the user confirmed it on 23 December 2026. Source location is Unilorin; the invoice location is Extra Goods. Unilorin invoice 1779 holds rows 1-3."
+      }
+    },
+    "notes": [
+      "No invoice existed for 21 December 2026 before this run.",
+      "Row 1 Daliya Naseem oil 24ml at 4,500 is Unilorin DALIYA 24ML NASEEM (SKU 4298480, stock 6, list 5,000); written 4,500 kept. Same listing as 17 and 18 December.",
+      "Row 2 Musammam Black intense 100ml at 46,000 is Unilorin Musammam Black 100ml (SKU 6724833, stock 1, list 50,000); written 46,000 kept. Tagged Lattafa, same as 2 December row 7.",
+      "Row 3 Ishq Al Shuyukh 100ml (Gold Lattafa written under the name) at 42,000 is Unilorin ISHQ SHUYUUKH (SKU 4298549, stock 2, list 50,000); written 42,000 kept. Tanke lists Ishq Shuyuukh 100ml at 45,000 but has zero stock; Unilorin is the source store.",
+      "Row 4 Thanks Giving Home prayer Mat 120cm at 14K (14,000): recorded on 23 December 2026 in Extra Goods (Both Locations) invoice 1784 as Velvet prayer mat (SKU 5604512, stock 11, list 10,000) at the written 14,000 after the user confirmed the match on 23 December 2026. Source location is Unilorin; invoice location is Extra Goods. Unilorin invoice 1779 holds rows 1-3.",
+      "Invoices use Bank Transfer because the Transfer column carries the MP marks and Cash is crossed out.",
+      "User confirmed on 23 December 2026 that the Unilorin 21 December row 4 Thanks Giving Home prayer mat 120cm is Prokip Velvet prayer mat (Extra Goods SKU 5604512)."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "Transfer",
+      "written": "MP Adisomad (tentative reading)",
+      "note": "MP and a name, looks like Adisomad, written beside row 1 under Transfer with a bracket line; the name is tentative. Not used for pricing."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "MP marked beside row 2 with a bracket line."
+    },
+    {
+      "rows": [
+        3
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "MP marked beside row 3 with a bracket line."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "MP marked beside row 4 with a bracket line."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "column": "Cash",
+      "written": "[scribbled out]",
+      "note": "Cash column entries are scribbled out on every row."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Daliya Naseem oil 24ml",
+      "item": "Daliya Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4500,
+      "written": "4,500",
+      "note": "Posted on 22 December 2026 in Unilorin on invoice 1779 as DALIYA 24ML NASEEM (SKU 4298480, stock 6, list 5,000) at the written 4,500. Same listing as 17 and 18 December.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1779",
+        "location": "Unilorin",
+        "item": "DALIYA 24ML NASEEM",
+        "sku": "4298480",
+        "status": "recorded",
+        "variation_id": 4643375
+      },
+      "website_order": {
+        "order_id": "cc7a05b7-3626-455a-abd1-6752cf643499",
+        "order_ref": "Order #cc7a05b7",
+        "outlet": "unilorin",
+        "product": "Daliya Naseem 24ml",
+        "website_product_id": "215d8262-dbb1-4fe0-9d02-4a07dd8403b2",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:11:45.378086+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-21 Unilorin row 1 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Musammam Black intans 100ml",
+      "item": "Musammam Black Intense Lattafa 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 46000,
+      "written": "46,000",
+      "note": "Posted on 22 December 2026 in Unilorin on invoice 1779 as Musammam Black 100ml (SKU 6724833, stock 1, list 50,000) at the written 46,000. The word after Black is written small and looks like intans/intense; Lattafa is not written on this line but is the same listing as 2 December row 7.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1779",
+        "location": "Unilorin",
+        "item": "Musammam Black 100ml",
+        "sku": "6724833",
+        "status": "recorded",
+        "variation_id": 7144089
+      },
+      "website_order": {
+        "order_id": "077530ed-8777-463d-8c5b-4b9b638f76b1",
+        "order_ref": "Order #077530ed",
+        "outlet": "unilorin",
+        "product": "Musammam Black 100ml",
+        "website_product_id": "15e468a6-8cd6-4c2b-81f3-a651f8e088cc",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 46000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:20:06.644584+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Unilorin row 2 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Ishq Al Shuyukh 100ml (Gold Lattafa written under)",
+      "item": "Ishq Shuyuukh 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 42000,
+      "written": "42,000",
+      "note": "Posted on 22 December 2026 in Unilorin on invoice 1779 as ISHQ SHUYUUKH (SKU 4298549, stock 2, list 50,000) at the written 42,000. Gola/Gold Lattafa is written on the second line under the name.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1779",
+        "location": "Unilorin",
+        "item": "ISHQ SHUYUUKH",
+        "sku": "4298549",
+        "status": "recorded",
+        "variation_id": 4643444
+      },
+      "website_order": {
+        "order_id": "cc7a05b7-3626-455a-abd1-6752cf643499",
+        "order_ref": "Order #cc7a05b7",
+        "outlet": "unilorin",
+        "product": "Ishq Shuyuukh 100ml",
+        "website_product_id": "f71ec853-3933-4a06-ad37-f2246fbe0185",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 42000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:11:45.378086+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-21 Unilorin row 3 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Thanks Giving Home prayer Mat 120cm",
+      "item": "Thanks Giving Home prayer mat 120 cm",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 14000,
+      "written": "14K",
+      "note": "Posted on 23 December 2026 in Extra Goods (Both Locations) on invoice 1784 as Velvet prayer mat (SKU 5604512, stock 11, list 10,000) at the written 14,000. The user confirmed on 23 December 2026 that Thanks Giving Home prayer mat 120cm is the Prokip Velvet prayer mat. Source location is Unilorin; the invoice location is Extra Goods. Unilorin invoice 1779 holds rows 1-3.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1784",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Velvet prayer mat",
+        "sku": "5604512",
+        "status": "recorded_cross_location",
+        "variation_id": 5994160
+      },
+      "prokip_pending": null,
+      "website_order": {
+        "order_id": "39a17503-1ae2-4b12-8cd3-79d3b10b6f9a",
+        "order_ref": "Order #39a17503",
+        "outlet": "tanke",
+        "product": "Velvet prayer mat",
+        "website_product_id": "ca659e2e-9108-4bd8-901b-1c6c88494563",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 14000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:11:27.181873+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-21 Unilorin row 4 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "39a17503-1ae2-4b12-8cd3-79d3b10b6f9a": {
+        "order_ref": "Order #39a17503",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:11:27.181873+00:00",
+        "verified_at": "2026-12-23T11:11:27.181873+00:00",
+        "total_amount": 14000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 4,
+            "product": "Velvet prayer mat",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 14000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-21 Unilorin handwritten sales (2026-12-21-sales.json) rows 4. Posted 23 December 2026 at written amounts."
+      },
+      "cc7a05b7-3626-455a-abd1-6752cf643499": {
+        "order_ref": "Order #cc7a05b7",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T11:11:45.378086+00:00",
+        "verified_at": "2026-12-23T11:11:45.378086+00:00",
+        "total_amount": 46500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Daliya Naseem 24ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4500
+          },
+          {
+            "row": 3,
+            "product": "Ishq Shuyuukh 100ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 42000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-21 Unilorin handwritten sales (2026-12-21-sales.json) rows 1, 3. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

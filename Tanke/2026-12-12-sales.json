@@ -22,28 +22,28 @@
       "Special Goods"
     ],
     "invoices": {
-                  "INV-1728": {
-                "location": "Alfawzaan's Store Tanke",
-                "date": "2026-12-12",
-                "time_as_displayed": "21:05",
-                "status": "Paid",
-                "amount": 88100,
-                "invoice_lines": 8,
-                "url": "https://app.prokip.africa/sells/74044438",
-                "payment_method": "Other",
-                "note": "Tanke invoice for rows 3, 4, 5, 6, 7, 8 and 10 and the single row of IMG-20261212-WA0002.jpg. It replaced INV-1722 (87,900), which was deleted on 13 December 2026 after the written amounts were corrected."
-            },
-            "INV-1729": {
-                "location": "Extra Goods (Both Locations)",
-                "date": "2026-12-12",
-                "time_as_displayed": "21:10",
-                "status": "Paid",
-                "amount": 10000,
-                "invoice_lines": 1,
-                "url": "https://app.prokip.africa/sells/74044590",
-                "payment_method": "Other",
-                "note": "Row 1. The item is stocked as Desert Supremacy 50ml under Extra Goods."
-            },
+      "INV-1728": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-12",
+        "time_as_displayed": "21:05",
+        "status": "Paid",
+        "amount": 88100,
+        "invoice_lines": 8,
+        "url": "https://app.prokip.africa/sells/74044438",
+        "payment_method": "Other",
+        "note": "Tanke invoice for rows 3, 4, 5, 6, 7, 8 and 10 and the single row of IMG-20261212-WA0002.jpg. It replaced INV-1722 (87,900), which was deleted on 13 December 2026 after the written amounts were corrected."
+      },
+      "INV-1729": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-12",
+        "time_as_displayed": "21:10",
+        "status": "Paid",
+        "amount": 10000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/74044590",
+        "payment_method": "Other",
+        "note": "Row 1. The item is stocked as Desert Supremacy 50ml under Extra Goods."
+      },
       "INV-1723": {
         "location": "Extra Goods (Both Locations)",
         "date": "2026-12-12",
@@ -58,9 +58,9 @@
     },
     "notes": [
       "The source has two 12 December pages for Tanke. Photo IMG-20261212-WA0002.jpg holds the Noor uman row; this photo holds ten rows.",
-                  "Rows 1, 2 and 9 are reported under Extra Goods (Both Locations) even though the photo is from Tanke.",
-            "On 13 December 2026 the shop confirmed the amounts for rows 7 and 8 as 3,400 and 3,200, and the names for rows 1 and 6 as Desert Supremacy 50ml and Musammam Black 100ml.",
-            "All ten rows are now recorded: rows 2 and 9 on INV-1723, row 1 on INV-1729, and the rest on INV-1728."
+      "Rows 1, 2 and 9 are reported under Extra Goods (Both Locations) even though the photo is from Tanke.",
+      "On 13 December 2026 the shop confirmed the amounts for rows 7 and 8 as 3,400 and 3,200, and the names for rows 1 and 6 as Desert Supremacy 50ml and Musammam Black 100ml.",
+      "All ten rows are now recorded: rows 2 and 9 on INV-1723, row 1 on INV-1729, and the rest on INV-1728."
     ]
   },
   "source_margin_notes": [
@@ -114,6 +114,20 @@
         "item": "Desert Supremacy 50ml",
         "sku": "6220680",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "8e67b284-4044-4dfb-96d4-229807afab4b",
+        "order_ref": "Order #8e67b284",
+        "outlet": "tanke",
+        "product": "Desert Supremacy 50ML",
+        "website_product_id": "7c7e0190-257b-4463-99af-5109843c292c",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 10000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:56:18.77783+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-12 Tanke row 1 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -134,6 +148,20 @@
         "item": "Nedens Diffuser",
         "sku": "5604534",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "8e67b284-4044-4dfb-96d4-229807afab4b",
+        "order_ref": "Order #8e67b284",
+        "outlet": "tanke",
+        "product": "Nedens Diffuser",
+        "website_product_id": "5b1b311c-6de7-4f5d-8346-5973d0731fe5",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 5800,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:56:18.77783+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-12 Tanke row 2 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -154,6 +182,20 @@
         "item": "Hayaati Official Crystal Series",
         "sku": "4751241",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "8e67b284-4044-4dfb-96d4-229807afab4b",
+        "order_ref": "Order #8e67b284",
+        "outlet": "tanke",
+        "product": "Hayaati Official Crystal Series 30ml",
+        "website_product_id": "d8311412-e8f9-4c3d-85fa-a284dfc82e23",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5200,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:56:18.77783+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-12 Tanke row 3 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -174,6 +216,20 @@
         "item": "Imagination Spray",
         "sku": "6764859",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "aad0c8f3-bddf-470f-8624-5ec8374b1daf",
+        "order_ref": "Order #aad0c8f3",
+        "outlet": "tanke",
+        "product": "Imagination Spray",
+        "website_product_id": "3b8f4ffd-c490-4b6a-8115-77689a9c1f9d",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3200,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:34:43.520976+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 4 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -194,6 +250,20 @@
         "item": "Be Sugar 24Ml Naseem",
         "sku": "4256672",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "8e67b284-4044-4dfb-96d4-229807afab4b",
+        "order_ref": "Order #8e67b284",
+        "outlet": "tanke",
+        "product": "Be Sugar 24Ml Naseem",
+        "website_product_id": "f9aae904-e89d-42af-8431-f7780da69c88",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:56:18.77783+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-12 Tanke row 5 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -214,6 +284,20 @@
         "item": "Musammam Black 100ml",
         "sku": "6764768",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "0d6549fa-0173-4843-871d-b042f3dc7bae",
+        "order_ref": "Order #0d6549fa",
+        "outlet": "tanke",
+        "product": "Musammam Black 100ml",
+        "website_product_id": "15e468a6-8cd6-4c2b-81f3-a651f8e088cc",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 58000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:19:57.428836+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 6 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -234,6 +318,20 @@
         "item": "SUMMER SCENTS 25ML",
         "sku": "4269197",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "8e67b284-4044-4dfb-96d4-229807afab4b",
+        "order_ref": "Order #8e67b284",
+        "outlet": "tanke",
+        "product": "SUMMER SCENTS 25ML",
+        "website_product_id": "78bc2c67-7e8d-4d8a-b0e4-2dc544fe16ee",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3400,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:56:18.77783+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-12 Tanke row 7 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -254,6 +352,20 @@
         "item": "Lattafa 200ml Spray Latest",
         "sku": "4262471",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "8e67b284-4044-4dfb-96d4-229807afab4b",
+        "order_ref": "Order #8e67b284",
+        "outlet": "tanke",
+        "product": "LATTAFA 200ML SPRAY",
+        "website_product_id": "86ad81b2-7324-40e0-8ae0-9991054bc29c",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3200,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:56:18.77783+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-12 Tanke row 8 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -274,6 +386,20 @@
         "item": "Desert Genie Body Mist",
         "sku": "6220672",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "8e67b284-4044-4dfb-96d4-229807afab4b",
+        "order_ref": "Order #8e67b284",
+        "outlet": "tanke",
+        "product": "Desert Genie Body Mist",
+        "website_product_id": "8ce48ef2-a882-4f27-86a3-52e010618bfa",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 900,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:56:18.77783+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-12 Tanke row 9 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -294,7 +420,94 @@
         "item": "TAG ROLL ON",
         "sku": "4269201",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "8e67b284-4044-4dfb-96d4-229807afab4b",
+        "order_ref": "Order #8e67b284",
+        "outlet": "tanke",
+        "product": "TAG ROLL ON",
+        "website_product_id": "c567af67-1d4c-4292-bd5d-3c15f4a4a3e6",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1100,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:56:18.77783+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-12 Tanke row 10 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "8e67b284-4044-4dfb-96d4-229807afab4b": {
+        "order_ref": "Order #8e67b284",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:56:18.77783+00:00",
+        "verified_at": "2026-12-23T10:56:18.77783+00:00",
+        "total_amount": 33600,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Desert Supremacy 50ML",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 10000
+          },
+          {
+            "row": 2,
+            "product": "Nedens Diffuser",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 5800
+          },
+          {
+            "row": 3,
+            "product": "Hayaati Official Crystal Series 30ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5200
+          },
+          {
+            "row": 5,
+            "product": "Be Sugar 24Ml Naseem",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 7,
+            "product": "SUMMER SCENTS 25ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3400
+          },
+          {
+            "row": 8,
+            "product": "LATTAFA 200ML SPRAY",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3200
+          },
+          {
+            "row": 9,
+            "product": "Desert Genie Body Mist",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 900
+          },
+          {
+            "row": 10,
+            "product": "TAG ROLL ON",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1100
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-12 Tanke handwritten sales (2026-12-12-sales.json) rows 1, 2, 3, 5, 7, 8, 9, 10. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

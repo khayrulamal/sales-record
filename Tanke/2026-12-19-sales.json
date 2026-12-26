@@ -1,0 +1,259 @@
+{
+  "source_image": "IMG-20261219-WA0005.jpg",
+  "date_as_written": "19th Dec, Saturday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 4,
+    "written_total": 22500,
+    "recorded_lines": 4,
+    "recorded_amount": 22500,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-19",
+    "checked_through": "2026-12-19",
+    "checked_locations": [
+      "Alfawzaan's Store Tanke",
+      "Extra Goods (Both Locations)",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1763": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-19",
+        "time_as_displayed": "19:00",
+        "status": "Paid",
+        "amount": 6000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/75441723",
+        "payment_method": "Other",
+        "note": "Posted on 19 December 2026 for Tanke row 1 Nedens reed diffuser 110ml at the written 6,000, cross-location in Extra Goods as Nedens Diffuser (SKU 5604534, stock 37, list 6,500). Tanke Nedens listings both have zero stock."
+      },
+      "1766": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-19",
+        "time_as_displayed": "21:25",
+        "status": "Paid",
+        "amount": 16500,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/75452042",
+        "payment_method": "Other",
+        "note": "Posted on 19 December 2026 for rows 2-4 after the user confirmed the listings: Dove Spray 1 x 5,000, Hawas 50ml 1 x 6,000 and My man Mini 1 x 5,500 at the written amounts."
+      }
+    },
+    "notes": [
+      "Row 1 Nedens reed diffuser 110ml 6,000 is recorded on Extra Goods invoice 1763 as Nedens Diffuser (SKU 5604534, stock 37, list 6,500) because both Tanke Nedens diffuser listings have zero stock; same mapping as 16 December row 1.",
+      "Rows 2, 3 and 4 were confirmed by the user on 19 December 2026 and posted together on Tanke invoice 1766 at 21:25 (16,500, Other): row 2 written Dolce Anti-perspirant spray 5,000 as Dove Spray (SKU 5867954, stock 7, list 6,000); row 3 Hawas Ice 50ml 6,000 as Hawas 50ml (SKU 6219449, stock 1, list 7,000); row 4 Fragrance deal my man 50ml 5,500 as My man Mini (SKU 6106914, stock 1, list 6,500). The written amounts were kept.",
+      "The right-hand margin has moniepoint marks beside the rows; the invoices use Other."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint",
+      "note": "Moniepoint marked beside row 1."
+    },
+    {
+      "rows": [
+        2,
+        3
+      ],
+      "column": "mode of payment",
+      "written": "Omar / moniepoint (tentative reading)",
+      "note": "Name above moniepoint; bracket appears to cover rows 2 and 3. Name reading is unsure."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Nedens reed diffuser 110ml",
+      "item": "Nedens reed diffuser 110 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 6000,
+      "written": "6,000",
+      "note": "Posted on 19 December 2026 on Extra Goods invoice 1763 as Nedens Diffuser (SKU 5604534, stock 37) at the written 6,000. Both Tanke Nedens diffuser listings have zero stock; the Extra Goods listing price is 6,500. Same mapping as 16 December row 1.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1763",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Nedens Diffuser",
+        "sku": "5604534",
+        "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "c0cb4622-ea86-4c8f-907c-c00e7897550d",
+        "order_ref": "Order #c0cb4622",
+        "outlet": "tanke",
+        "product": "Nedens Diffuser",
+        "website_product_id": "5b1b311c-6de7-4f5d-8346-5973d0731fe5",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 6000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:08:28.973807+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Tanke row 1 (2026-12-19-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Dolce Anti-perspirant spray",
+      "item": "Dolce Anti-perspirant spray",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5,000",
+      "note": "Posted on 19 December 2026 on Tanke invoice 1766 as Dove Spray (SKU 5867954, stock 7) at the written 5,000. The user confirmed on 19 December 2026 that the written Dolce is the Tanke Dove Spray. The listing price is 6,000; the written 5,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1766",
+        "location": "Tanke",
+        "item": "Dove Spray",
+        "sku": "5867954",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c0cb4622-ea86-4c8f-907c-c00e7897550d",
+        "order_ref": "Order #c0cb4622",
+        "outlet": "tanke",
+        "product": "Dove Spray",
+        "website_product_id": "4214aa21-5936-4183-8112-72f5e7abe0a9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:08:28.973807+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Tanke row 2 (2026-12-19-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Hawas Ice 50ml",
+      "item": "Hawas Ice 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 6000,
+      "written": "6,000",
+      "note": "Posted on 19 December 2026 on Tanke invoice 1766 as Hawas 50ml (SKU 6219449, stock 1) at the written 6,000. The user confirmed on 19 December 2026 that Hawas Ice 50ml uses the Tanke Hawas 50ml listing. The listing price is 7,000; the written 6,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1766",
+        "location": "Tanke",
+        "item": "Hawas 50ml",
+        "sku": "6219449",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c0cb4622-ea86-4c8f-907c-c00e7897550d",
+        "order_ref": "Order #c0cb4622",
+        "outlet": "tanke",
+        "product": "Hawas 50ML",
+        "website_product_id": "dfb7f598-9bd4-4767-a554-3cdd7408d3bf",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 6000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:08:28.973807+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Tanke row 3 (2026-12-19-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Fragrance deal my man 50ml",
+      "item": "Fragrance World My Man 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5500,
+      "written": "5,500",
+      "note": "Posted on 19 December 2026 on Tanke invoice 1766 as My man Mini (SKU 6106914, stock 1) at the written 5,500. The user confirmed on 19 December 2026 that Fragrance deal my man 50ml uses the Tanke My man Mini listing. The listing price is 6,500; the written 5,500 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1766",
+        "location": "Tanke",
+        "item": "My man Mini",
+        "sku": "6106914",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c0cb4622-ea86-4c8f-907c-c00e7897550d",
+        "order_ref": "Order #c0cb4622",
+        "outlet": "tanke",
+        "product": "My man",
+        "website_product_id": "80f7e2ea-21b9-4c1f-bfb9-4858499612d4",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:08:28.973807+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Tanke row 4 (2026-12-19-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "c0cb4622-ea86-4c8f-907c-c00e7897550d": {
+        "order_ref": "Order #c0cb4622",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:08:28.973807+00:00",
+        "verified_at": "2026-12-23T11:08:28.973807+00:00",
+        "total_amount": 22500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Nedens Diffuser",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 6000
+          },
+          {
+            "row": 2,
+            "product": "Dove Spray",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          },
+          {
+            "row": 3,
+            "product": "Hawas 50ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 6000
+          },
+          {
+            "row": 4,
+            "product": "My man",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5500
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-19 Tanke handwritten sales (2026-12-19-sales.json) rows 1, 2, 3, 4. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

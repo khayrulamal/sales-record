@@ -1,0 +1,149 @@
+{
+ "source_image": "IMG-20261224-WA0041.jpg",
+ "date_as_written": "24th Dec, Thursday",
+ "location": "Special goods",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 2,
+  "units": 2,
+  "written_total": 40000,
+  "recorded_lines": 1,
+  "recorded_amount": 18000,
+  "pending_lines": 1,
+  "pending_amount": 22000
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-24",
+  "checked_through": "2026-12-24",
+  "checked_locations": [
+   "Special Goods",
+   "Alfawzaan's Store Tanke",
+   "Extra Goods (Both Locations)",
+   "Alfawzaan's Store Unilorin"
+  ],
+  "invoices": {
+   "1794": {
+    "location": "Special Goods",
+    "date": "2026-12-24",
+    "time_as_displayed": "18:39",
+    "status": "Paid",
+    "amount": 18000,
+    "invoice_lines": 1,
+    "url": "https://app.prokip.africa/sells/75897245",
+    "payment_method": "Other",
+    "note": "Posted on 25 December 2026 in Special Goods for row 2 at the written 18,000: Hayaati Black 100ml (SKU 5824466, stock 2, list 20,000). Row 1 Now Black 100ml is kept on Special Goods alarm."
+   }
+  },
+  "notes": [
+   "Row 1 Now Black 100ml 22,000: Special Goods does not stock it; its only Now black item is Rave Now black 100ml (SKU 5835455) with zero stock. Unilorin stocks NOW BLACK 100ML (SKU 4298608, stock 1, list 25,000). Alarm raised; the row is not posted.",
+   "Row 2 Hayaati Black 100ml 18,000: Special Goods Hayaati Black 100ml (SKU 5824466, stock 2, list 20,000) at the written 18,000.",
+   "Payment column mixes moniepoint and Zen sign (tentative), so invoice 1794 uses Other."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint / Zen sign (tentative)",
+   "note": "Moniepoint and a second word (reads Zen sign) written beside row 1."
+  },
+  {
+   "rows": [
+    2
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 2."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Now Black 100ml",
+   "item": "Now Black 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 22000,
+   "written": "22,000",
+   "note": "Special Goods alarm, kept on the row. Special Goods does not stock Now Black 100ml: its only Now black listing is Rave Now black 100ml (SKU 5835455), which has zero stock. Unilorin stocks NOW BLACK 100ML (SKU 4298608, stock 1, list 25,000). Do not post this row; ask the user before recording it.",
+   "question": "Special Goods has no stock of Now Black 100ml (Rave Now black 100ml, SKU 5835455, is zero). Unilorin stocks NOW BLACK 100ML (SKU 4298608, stock 1, list 25,000). Should this Special goods row be recorded in Unilorin, or does the Special goods sheet need correcting?",
+   "status": "alarm",
+   "prokip_pending": {
+    "status": "Special Goods alarm",
+    "reason": "Special Goods does not stock Now Black 100ml (Rave Now black 100ml SKU 5835455, zero stock); Unilorin has NOW BLACK 100ML (SKU 4298608, stock 1, list 25,000).",
+    "candidate_skus": [
+     "4298608",
+     "5835455"
+    ]
+   },
+   "website_order": {
+    "status": "not_created",
+    "reason": "Special Goods alarm; row is not posted in Prokip, so no website order was created."
+   }
+  },
+  {
+   "record_number": 2,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Hayaati Black 100ml",
+   "item": "Hayaati Black 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 18000,
+   "written": "18,000",
+   "note": "Posted on 25 December 2026 in Special Goods on invoice 1794 as Hayaati Black 100ml (SKU 5824466, stock 2, list 20,000) at the written 18,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1794",
+    "location": "Special Goods",
+    "item": "Hayaati Black 100ml",
+    "sku": "5824466",
+    "status": "recorded",
+    "variation_id": 6224459
+   },
+   "website_order": {
+    "order_id": "5b43ec36-35c4-4afc-bcb5-7f87d7eac04d",
+    "order_ref": "Order #5b43ec36",
+    "outlet": "tanke",
+    "product": "Hayaati Black 100ml",
+    "website_product_id": "dc955ba5-9d1f-4117-8775-4ed56c0b25b2",
+    "grade": "special",
+    "quantity": 1,
+    "unit_price": 18000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:29:55.451492+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-25",
+  "orders": {
+   "5b43ec36-35c4-4afc-bcb5-7f87d7eac04d": {
+    "order_ref": "Order #5b43ec36",
+    "outlet": "tanke",
+    "created_at": "2026-12-25T09:29:55.451492+00:00",
+    "total_amount": 18000,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 2,
+      "product": "Hayaati Black 100ml",
+      "grade": "special",
+      "quantity": 1,
+      "unit_price": 18000
+     }
+    ],
+    "daily_sales_date": "2026-12-25",
+    "note": "Row 2 recorded in one Tanke website order at the written amount, grade special. Row 1 stays on Special Goods alarm and is not created."
+   }
+  }
+ }
+}

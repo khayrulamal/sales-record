@@ -1,0 +1,164 @@
+{
+  "source_image": "IMG-20261217-WA0006.jpg",
+  "date_as_written": "17th Dec, Thursday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 2,
+    "units": 2,
+    "written_total": 4000,
+    "recorded_lines": 2,
+    "recorded_amount": 4000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-17",
+    "checked_through": "2026-12-18",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Tanke"
+    ],
+    "invoices": {
+      "INV-1750": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-17",
+        "time_as_displayed": "21:32",
+        "status": "Paid",
+        "amount": 4000,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/preview/74418819",
+        "payment_method": "Other",
+        "note": "Posted on 17 December 2026 for both rows: Zabeeb big at 2,500 and Zabeeb small at 1,500."
+      }
+    },
+    "notes": [
+      "Extra Goods photo, source store Tanke. Both rows are stocked in Extra Goods (Both Locations).",
+      "Row 1 Zabeeb big size is written 2,500 and recorded on Zabeeb big (SKU 5604505, stock 106, 2,500).",
+      "Row 2 Zabeeb small size is written 1,500 and recorded on Zabeeb small (SKU 5604504, stock 16, 1,500).",
+      "The right margin has names, not a payment column, so INV-1750 uses Other."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "right margin",
+      "written": "Aby / Abu (tentative reading)",
+      "note": "Short name written in the right margin beside row 1."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "right margin",
+      "written": "fas... / Faizan (tentative reading)",
+      "note": "Name written in the right margin beside row 2; partly unclear."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Zabeeb big size",
+      "item": "Zabeeb big",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2500,
+      "written": "2500",
+      "note": "Posted on 17 December 2026 in Extra Goods on INV-1750 as Zabeeb big (SKU 5604505, stock 106). The listing price is 2,500, the same as written.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1750",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Zabeeb big",
+        "sku": "5604505",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "1fd7ba22-dac6-4d1a-b4ab-3020b2744f1d",
+        "order_ref": "Order #1fd7ba22",
+        "outlet": "tanke",
+        "product": "Zabeeb big",
+        "website_product_id": "b2bed688-73d6-4aa5-988f-61c512efe953",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:02:24.473863+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Extra goods row 1 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Zabeeb small size",
+      "item": "Zabeeb small",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1500,
+      "written": "1500",
+      "note": "Posted on 17 December 2026 in Extra Goods on INV-1750 as Zabeeb small (SKU 5604504, stock 16). The listing price is 1,500, the same as written.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1750",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Zabeeb small",
+        "sku": "5604504",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "1fd7ba22-dac6-4d1a-b4ab-3020b2744f1d",
+        "order_ref": "Order #1fd7ba22",
+        "outlet": "tanke",
+        "product": "Zabeeb small",
+        "website_product_id": "c2a50da5-9c6c-4885-bd33-3d478acf14eb",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 1500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:02:24.473863+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Extra goods row 2 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "1fd7ba22-dac6-4d1a-b4ab-3020b2744f1d": {
+        "order_ref": "Order #1fd7ba22",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:02:24.473863+00:00",
+        "verified_at": "2026-12-23T11:02:24.473863+00:00",
+        "total_amount": 4000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Zabeeb big",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 2500
+          },
+          {
+            "row": 2,
+            "product": "Zabeeb small",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 1500
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-17 Extra goods handwritten sales (2026-12-17-sales.json) rows 1, 2. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

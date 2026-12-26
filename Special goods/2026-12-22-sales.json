@@ -1,0 +1,113 @@
+{
+ "source_image": "IMG-20261222-WA0025.jpg",
+ "date_as_written": "22nd Dec, Tuesday",
+ "location": "Special goods",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 1,
+  "units": 1,
+  "written_total": 20000,
+  "recorded_lines": 1,
+  "recorded_amount": 20000,
+  "pending_lines": 0,
+  "pending_amount": 0
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-22",
+  "checked_through": "2026-12-23",
+  "checked_locations": [
+   "Special Goods"
+  ],
+  "invoices": {
+   "1783": {
+    "location": "Special Goods",
+    "date": "2026-12-22",
+    "time_as_displayed": "21:30",
+    "status": "Paid",
+    "amount": 20000,
+    "invoice_lines": 1,
+    "url": "https://app.prokip.africa/sells/75701435",
+    "payment_method": "Other",
+    "note": "Posted on 23 December 2026 in the Special Goods stock location only for row 1 Oud Al Layl Gift set at the written 20,000 as Oud Al Layl Gift Set (SKU 5723784, stock 2, list 18,000). No alarm; the item is stocked in Special Goods. Payment column has Muftau and Alfa, so Other."
+   }
+  },
+  "notes": [
+   "No invoice existed for 22 December 2026 in Special Goods before this run.",
+   "Row 1 Oud Al Layl Gift set 1 x 20,000 is Special Goods Oud Al Layl Gift Set (SKU 5723784, stock 2, list 18,000). Written amount 20,000 kept. Recorded in Special Goods only.",
+   "Payment column has muftau (above) and Alfa (below), so Other."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "mode of payment",
+   "written": "Muftau / Alfa",
+   "note": "Two payment words beside row 1: muftau above and Alfa below."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "name": null,
+   "item_as_written": "Oud Al Layl Gift set",
+   "item": "Oud Al Layl Gift Set",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 20000,
+   "written": "20,000",
+   "note": "Posted on 23 December 2026 in Special Goods only on invoice 1783 as Oud Al Layl Gift Set (SKU 5723784, stock 2, list 18,000) at the written 20,000. Website order #6a38f3cf (outlet tanke, grade special, written 20,000) created and verified on 23 December 2026 via direct Supabase route; Daily Sales 23 December 2026.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1783",
+    "location": "Special Goods",
+    "item": "Oud Al Layl Gift Set",
+    "sku": "5723784",
+    "status": "recorded",
+    "variation_id": 6120794
+   },
+   "website_order": {
+    "order_id": "6a38f3cf-cd46-4027-8a56-a92c7127933d",
+    "order_ref": "Order #6a38f3cf",
+    "outlet": "tanke",
+    "product": "Oud Al Layl Gift Set",
+    "grade": "special",
+    "quantity": 1,
+    "unit_price": 20000,
+    "status": "paid_verified",
+    "verified_at": "2026-12-23",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded via direct Supabase route on 23 December 2026. Daily Sales groups by website order created date, so it appears on 23 December 2026."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-23",
+  "mode": "direct_supabase",
+  "orders": {
+   "6a38f3cf-cd46-4027-8a56-a92c7127933d": {
+    "order_ref": "Order #6a38f3cf",
+    "outlet": "tanke",
+    "created_at": "2026-12-23T08:24:36+00:00",
+    "verified_at": "2026-12-23T08:24:36+00:00",
+    "total_amount": 20000,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "Oud Al Layl Gift Set",
+      "grade": "special",
+      "quantity": 1,
+      "unit_price": 20000
+     }
+    ],
+    "daily_sales_date": "2026-12-23",
+    "note": "Direct Supabase order for Special goods 22 Dec row 1 under outlet tanke, grade special, at written 20,000. Daily Sales 23 December 2026."
+   }
+  },
+  "not_created": {}
+ }
+}

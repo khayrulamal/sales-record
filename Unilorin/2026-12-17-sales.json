@@ -1,0 +1,321 @@
+{
+  "source_image": "IMG-20261217-WA0009.jpg",
+  "date_as_written": "17-12-2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 5,
+    "units": 6,
+    "written_total": 21000,
+    "recorded_lines": 5,
+    "recorded_amount": 21000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-17",
+    "checked_through": "2026-12-18",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)"
+    ],
+    "invoices": {
+      "INV-1752": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-17",
+        "time_as_displayed": "21:36",
+        "status": "Paid",
+        "amount": 21000,
+        "invoice_lines": 5,
+        "url": "https://app.prokip.africa/sells/preview/74418927",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 17 December 2026 for rows 1-5 at the written amounts. Rows 2 and 3 are two separate Lattafa 200ml Spray lines: row 2 is 2 units x 3,500 = 7,000 and row 3 is 1 unit at 4,000."
+      }
+    },
+    "notes": [
+      "This is the first photo for 17 December. Rows 6-9 are on the continuation photo IMG-20261217-WA0010.jpg.",
+      "Row 1 Azhar Naseem 24ml is recorded on AZHAR NASEEM 24ML (SKU 4298430, stock 3, 5,000) at the written 4,000.",
+      "Row 2 Ramz lattafa body spray 200ml is written 200ml x2 at 7,000 total and recorded on LATTAFA 200ML SPRAY (SKU 4298553, stock 72, 4,500) as 2 units at 3,500 each.",
+      "Row 3 Oud Mood lattafa spray 200ml is recorded on the same generic LATTAFA 200ML SPRAY (SKU 4298553) as a separate line at the written 4,000; the label omits the scent.",
+      "Row 4 Dalya Naseem 24ml is recorded on DALIYA 24ML NASEEM (SKU 4298480, stock 8, 5,000) at the written 5,000.",
+      "Row 5 Hayaati pocket perfume 35ml is recorded on PENCIL PERFUME (SKU 4298625, stock 88, 1,000) at the written 1,000, following earlier Unilorin pocket perfume rows; the label omits the scent and size.",
+      "The Transfer column is marked for every row with MP and names; the Cash column entries are scribbled out, so INV-1752 uses Bank Transfer."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "Transfer",
+      "written": "Bank / scent / MP (tentative reading)",
+      "note": "Transfer column has a mark and MP with an unclear word above."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "MP marked in the Transfer column."
+    },
+    {
+      "rows": [
+        3
+      ],
+      "column": "Transfer",
+      "written": "Hameed / MP (tentative reading)",
+      "note": "Name above MP in the Transfer column."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "MP marked in the Transfer column."
+    },
+    {
+      "rows": [
+        5
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "MP marked in the Transfer column."
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "column": "Cash",
+      "written": "[scribbled out]",
+      "note": "Cash column entries are crossed out."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Azhar Naseem 24ml",
+      "item": "Azhar Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "Posted on 17 December 2026 on INV-1752 as AZHAR NASEEM 24ML (SKU 4298430, stock 3). The listing price is 5,000; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1752",
+        "location": "Unilorin",
+        "item": "AZHAR NASEEM 24ML",
+        "sku": "4298430",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "dfcce6df-9b80-4714-8b86-f5e674e69dc8",
+        "order_ref": "Order #dfcce6df",
+        "outlet": "unilorin",
+        "product": "AZHAR NASEEM 24ML",
+        "website_product_id": "b0a95c4e-a866-41da-bd32-3e1275891825",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:54:27.599553+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Unilorin row 1 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Ramz lattafa bodyspray 200ml x2",
+      "item": "Ramz Lattafa body spray 200 ml",
+      "quantity": 2,
+      "unit_price_stated": null,
+      "amount": 7000,
+      "written": "200ml x2 / 7000",
+      "note": "Posted on 17 December 2026 on INV-1752 as 2 units of LATTAFA 200ML SPRAY (SKU 4298553, stock 72) at 3,500 each = 7,000, using the quantity written in the size column. The listing price is 4,500 and the label omits Ramz.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1752",
+        "location": "Unilorin",
+        "item": "LATTAFA 200ML SPRAY",
+        "sku": "4298553",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b28a014d-b3b7-4a11-a291-513f4361fcc4",
+        "order_ref": "Order #b28a014d",
+        "outlet": "unilorin",
+        "product": "LATTAFA 200ML SPRAY",
+        "website_product_id": "86ad81b2-7324-40e0-8ae0-9991054bc29c",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 7000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:05.041747+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Unilorin row 2 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Oud Mood lattafa sp 200ml",
+      "item": "Oud Mood Lattafa spray 200 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4000",
+      "note": "Posted on 17 December 2026 on INV-1752 as LATTAFA 200ML SPRAY (SKU 4298553, stock 72) at the written 4,000. The generic label omits Oud Mood; the listing price is 4,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1752",
+        "location": "Unilorin",
+        "item": "LATTAFA 200ML SPRAY",
+        "sku": "4298553",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b28a014d-b3b7-4a11-a291-513f4361fcc4",
+        "order_ref": "Order #b28a014d",
+        "outlet": "unilorin",
+        "product": "LATTAFA 200ML SPRAY",
+        "website_product_id": "86ad81b2-7324-40e0-8ae0-9991054bc29c",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:05.041747+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Unilorin row 3 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Dalya Naseem 24ml",
+      "item": "Dalya Naseem 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": "Posted on 17 December 2026 on INV-1752 as DALIYA 24ML NASEEM (SKU 4298480, stock 8). The listing price is 5,000, the same as written.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1752",
+        "location": "Unilorin",
+        "item": "DALIYA 24ML NASEEM",
+        "sku": "4298480",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b28a014d-b3b7-4a11-a291-513f4361fcc4",
+        "order_ref": "Order #b28a014d",
+        "outlet": "unilorin",
+        "product": "Daliya Naseem 24ml",
+        "website_product_id": "215d8262-dbb1-4fe0-9d02-4a07dd8403b2",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:05.041747+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Unilorin row 4 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Hayaati pocket perfume 35ml",
+      "item": "Hayaati pocket perfume 35 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1000",
+      "note": "Posted on 17 December 2026 on INV-1752 as PENCIL PERFUME (SKU 4298625, stock 88) at the written 1,000. Earlier Unilorin pocket perfume rows use this generic listing, which omits the scent and size; the listing price is 1,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1752",
+        "location": "Unilorin",
+        "item": "PENCIL PERFUME",
+        "sku": "4298625",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b28a014d-b3b7-4a11-a291-513f4361fcc4",
+        "order_ref": "Order #b28a014d",
+        "outlet": "unilorin",
+        "product": "PENCIL PERFUME",
+        "website_product_id": "dcb68a50-cfc0-4691-94e4-ce7c7dd5172d",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:05.041747+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Unilorin row 5 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "b28a014d-b3b7-4a11-a291-513f4361fcc4": {
+        "order_ref": "Order #b28a014d",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T11:05:05.041747+00:00",
+        "verified_at": "2026-12-23T11:05:05.041747+00:00",
+        "total_amount": 17000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 2,
+            "product": "LATTAFA 200ML SPRAY",
+            "grade": "normal",
+            "quantity": 2,
+            "unit_price": 7000
+          },
+          {
+            "row": 3,
+            "product": "LATTAFA 200ML SPRAY",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 4,
+            "product": "Daliya Naseem 24ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          },
+          {
+            "row": 5,
+            "product": "PENCIL PERFUME",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-17 Unilorin handwritten sales (2026-12-17-sales.json) rows 2, 3, 4, 5. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

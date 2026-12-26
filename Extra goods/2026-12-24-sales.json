@@ -1,0 +1,113 @@
+{
+ "source_image": "IMG-20261224-WA0040.jpg",
+ "date_as_written": "24th Dec, Thursday",
+ "location": "Extra goods",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 1,
+  "units": 1,
+  "written_total": 4000,
+  "recorded_lines": 1,
+  "recorded_amount": 4000,
+  "pending_lines": 0,
+  "pending_amount": 0
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-24",
+  "checked_through": "2026-12-24",
+  "checked_locations": [
+   "Extra Goods (Both Locations)",
+   "Alfawzaan's Store Tanke",
+   "Special Goods",
+   "Alfawzaan's Store Unilorin"
+  ],
+  "invoices": {
+   "1793": {
+    "location": "Extra Goods (Both Locations)",
+    "date": "2026-12-24",
+    "time_as_displayed": "18:39",
+    "status": "Paid",
+    "amount": 4000,
+    "invoice_lines": 1,
+    "url": "https://app.prokip.africa/sells/75897244",
+    "payment_method": "Other",
+    "note": "Posted on 25 December 2026 in Extra Goods (Both Locations) for row 1 at the written 4,000: Honey half litre as Filled honey 500ml (SKU 5604508, stock 2, list 4,000)."
+   }
+  },
+  "notes": [
+   "Extra Goods has Filled honey 500ml (SKU 5604508, stock 2, list 4,000) which matches half a litre at the written 4,000; recorded in Extra Goods (Both Locations). The photo is an Extra goods photo (Tanke source).",
+   "The payment column reads moniepoint, so the invoice uses Other."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 1."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Honey half litre",
+   "item": "Filled honey 500 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4000,
+   "written": "4,000",
+   "note": "Posted on 25 December 2026 in Extra Goods (Both Locations) on invoice 1793 as Filled honey 500ml (SKU 5604508, stock 2, list 4,000) at the written 4,000. The Extra goods photo comes from Tanke; source store is Tanke, invoice location Extra Goods. This is the half-litre filled honey, not the Tanke Al burj Honey small item.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1793",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Filled honey 500ml",
+    "sku": "5604508",
+    "status": "recorded",
+    "variation_id": 5994156
+   },
+   "website_order": {
+    "order_id": "73183e5e-8932-4649-8865-d597726ddaa4",
+    "order_ref": "Order #73183e5e",
+    "outlet": "tanke",
+    "product": "Filled honey 500ml",
+    "website_product_id": "63bc502a-d689-4437-941e-6cd3c4d1bc72",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 4000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:29:50.366402+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-25",
+  "orders": {
+   "73183e5e-8932-4649-8865-d597726ddaa4": {
+    "order_ref": "Order #73183e5e",
+    "outlet": "tanke",
+    "created_at": "2026-12-25T09:29:50.366402+00:00",
+    "total_amount": 4000,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "Filled honey 500ml",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 4000
+     }
+    ],
+    "daily_sales_date": "2026-12-25",
+    "note": "All ready rows of the photo recorded in one Tanke website order at the written amounts; grades per the Prokip invoice location."
+   }
+  }
+ }
+}

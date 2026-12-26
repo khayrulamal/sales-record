@@ -1,0 +1,436 @@
+{
+ "source_image": "IMG-20261225-WA0006.jpg",
+ "date_as_written": "25th Dec, Friday",
+ "location": "Tanke",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 7,
+  "units": 7,
+  "written_total": 312000,
+  "recorded_lines": 7,
+  "recorded_amount": 312000,
+  "pending_lines": 0,
+  "pending_amount": 0
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-25",
+  "checked_through": "2026-12-25",
+  "checked_locations": [
+   "Alfawzaan's Store Tanke",
+   "Extra Goods (Both Locations)",
+   "Special Goods",
+   "Alfawzaan's Store Unilorin"
+  ],
+  "invoices": {
+   "1795": {
+    "location": "Alfawzaan's Store Tanke",
+    "date": "2026-12-25",
+    "time_as_displayed": "21:30",
+    "status": "Paid",
+    "amount": 122500,
+    "invoice_lines": 4,
+    "url": "https://app.prokip.africa/sells/75954117",
+    "payment_method": "Other",
+    "note": "Posted on 25 December 2026 in Tanke for ready rows 2 Mask off black 39,500, 3 Attacks Assaf 100ml 68,000, 6 Caribbean Vanilla 100ml 5,000 and 7 Genie Haramain 60ml 10,000, all at the written amounts. Rows 1, 4 and 5 were later confirmed by the user and recorded cross-location in Extra Goods (Both Locations) on invoice 1796 at the written amounts, so they are not on this Tanke invoice. Payment column mixes moniepoint, Ile Albert and Alida, so Other."
+   },
+   "1796": {
+    "location": "Extra Goods (Both Locations)",
+    "date": "2026-12-25",
+    "time_as_displayed": "21:50",
+    "status": "Paid",
+    "amount": 189500,
+    "invoice_lines": 3,
+    "url": "https://app.prokip.africa/sells/75954324",
+    "payment_method": "Other",
+    "note": "Tanke sales from this photo, rows 1, 4 and 5 recorded cross-location in Extra Goods (Both Locations) on 25 December 2026 after user confirmation: row 1 Ignite oud by A.A 60ml at the written 70,000 and row 5 at the written 73,000 are Ignite oud 100ml (SKU 6483625, stock 5, list 80,000); row 4 King of Arabia 100ml Pride Lattafa at the written 46,500 is King of Arabia 100ml (SKU 5997110, stock 2, list 55,000). Source location is Tanke; the invoice location is Extra Goods."
+   }
+  },
+  "notes": [
+   "No invoice existed for 25 December 2026 in Tanke or Extra Goods before this run.",
+   "Row 2 Mask off black 39,500: Tanke Mask Off 100ml (SKU 6842861, stock 5, list 45,000) posted at the written 39,500. The word black is kept as a written variant note.",
+   "Row 3 Attacks Assaf 100ml 68,000: Tanke Attacks by Assaf 100ml (SKU 6842865, stock 2, list 75,000) posted at the written 68,000.",
+   "Row 6 Caribbean Vanilla 100ml 5,000: Tanke Carrbean Vanilla (SKU 4256700, stock 2, list 4,000) posted at the written 5,000. The handwritten size is read as 100ml (cursive, tentative).",
+   "Row 7 Genie Haramain 60ml 10,000: Tanke Genie Haramain (SKU 5867936, stock 8, list 10,000) posted at the written 10,000; the Prokip label has no size.",
+   "Rows 1 and 5 Ignite oud by A.A 60ml (70,000 and 73,000): on 25 December 2026 the user confirmed the Extra Goods Ignite oud 100ml (SKU 6483625, stock 5, list 80,000). Recorded cross-location in Extra Goods on invoice 1796 at the written amounts; source location remains Tanke.",
+   "Row 4 King of Arabia 100ml Pride Lattafa 46,500: on 25 December 2026 the user confirmed the Extra Goods King of Arabia 100ml (SKU 5997110, stock 2, list 55,000). Recorded cross-location in Extra Goods on invoice 1796 at the written 46,500; source location remains Tanke.",
+   "Payment column mixes moniepoint, Ile Albert and Alida, so invoices 1795 and 1796 use Other.",
+   "Website orders for the 25 December rows have not been posted yet."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 1."
+  },
+  {
+   "rows": [
+    2
+   ],
+   "column": "mode of payment",
+   "written": "Ile Albert",
+   "note": "Ile Albert written beside row 2."
+  },
+  {
+   "rows": [
+    4
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint / Alida",
+   "note": "Moniepoint and Alida written beside row 4."
+  },
+  {
+   "rows": [
+    5
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 5, with an unclear note above it read as 15kg."
+  },
+  {
+   "rows": [
+    5
+   ],
+   "column": "margin",
+   "written": "15kg",
+   "note": "Unclear note above moniepoint beside row 5; read tentatively as 15kg."
+  },
+  {
+   "rows": [
+    7
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 7."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": "Ignite",
+   "item_as_written": "Ignite oud by A.A 60ml",
+   "item": "Ignite oud 60 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 70000,
+   "written": "70,000",
+   "note": "Confirmed by the user on 25 December 2026 as Extra Goods Ignite oud 100ml (SKU 6483625, stock 5, list 80,000). Recorded on 25 December 2026 cross-location in Extra Goods (Both Locations) on invoice 1796 at the written 70,000. Source location is Tanke; invoice location is Extra Goods. Website order not posted yet.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1796",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Ignite oud 100ml",
+    "sku": "6483625",
+    "status": "recorded_cross_location",
+    "variation_id": 6905100
+   },
+   "website_order": {
+    "order_id": "c2aeafc8-77f2-446c-a587-830e3483593c",
+    "order_ref": "Order #c2aeafc8",
+    "outlet": "tanke",
+    "product": "Ignite Oud",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 70000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T23:53:42.451596+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 25 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 2,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": "Mask off",
+   "item_as_written": "Mask off black",
+   "item": "Mask Off 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 39500,
+   "written": "39,500",
+   "note": "Posted on 25 December 2026 in Tanke on invoice 1795 as Mask Off 100ml (SKU 6842861, stock 5, list 45,000) at the written 39,500. The word black is kept as a written variant note.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1795",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Mask Off 100ml",
+    "sku": "6842861",
+    "status": "recorded",
+    "variation_id": 7260706
+   },
+   "website_order": {
+    "order_id": "f64f36d1-a642-4c1a-babb-db2205cff2dc",
+    "order_ref": "Order #f64f36d1",
+    "outlet": "tanke",
+    "product": "Mask Off 100ml",
+    "website_product_id": "13631c05-91fc-4090-8ca8-1953361978f4",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 39500,
+    "status": "paid_verified",
+    "created_at": "2026-12-26T00:01:56.129128+00:00",
+    "daily_sales_date": "2026-12-26",
+    "note": "Website product uploaded from Prokip details on 26 December 2026 and recorded on 26 December 2026 in the Tanke outlet for the handwritten 25 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 3,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": "Attacks",
+   "item_as_written": "Attacks Assaf 100ml",
+   "item": "Attacks by Assaf 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 68000,
+   "written": "68,000",
+   "note": "Posted on 25 December 2026 in Tanke on invoice 1795 as Attacks by Assaf 100ml (SKU 6842865, stock 2, list 75,000) at the written 68,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1795",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Attacks by Assaf 100ml",
+    "sku": "6842865",
+    "status": "recorded",
+    "variation_id": 7260710
+   },
+   "website_order": {
+    "order_id": "f64f36d1-a642-4c1a-babb-db2205cff2dc",
+    "order_ref": "Order #f64f36d1",
+    "outlet": "tanke",
+    "product": "Attacks by Assaf 100ml",
+    "website_product_id": "8217cbf2-87c1-446a-b688-89599b75fbdb",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 68000,
+    "status": "paid_verified",
+    "created_at": "2026-12-26T00:01:56.129128+00:00",
+    "daily_sales_date": "2026-12-26",
+    "note": "Website product uploaded from Prokip details on 26 December 2026 and recorded on 26 December 2026 in the Tanke outlet for the handwritten 25 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 4,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": "King of Arabia",
+   "item_as_written": "King of Arabia 100ml Pride Lattafa",
+   "item": "King of Arabia 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 46500,
+   "written": "46,500",
+   "note": "Confirmed by the user on 25 December 2026 as Extra Goods King of Arabia 100ml (SKU 5997110, stock 2, list 55,000). Recorded on 25 December 2026 cross-location in Extra Goods (Both Locations) on invoice 1796 at the written 46,500. Source location is Tanke; invoice location is Extra Goods. Website order not posted yet.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1796",
+    "location": "Extra Goods (Both Locations)",
+    "item": "King of Arabia 100ml",
+    "sku": "5997110",
+    "status": "recorded_cross_location",
+    "variation_id": 6403815
+   },
+   "website_order": {
+    "order_id": "c2aeafc8-77f2-446c-a587-830e3483593c",
+    "order_ref": "Order #c2aeafc8",
+    "outlet": "tanke",
+    "product": "King of Arabia",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 46500,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T23:53:42.451596+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 25 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 5,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": "Ignite",
+   "item_as_written": "Ignite oud by A.A 60ml",
+   "item": "Ignite oud 60 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 73000,
+   "written": "73,000",
+   "note": "Confirmed by the user on 25 December 2026 as Extra Goods Ignite oud 100ml (SKU 6483625, stock 5, list 80,000). Recorded on 25 December 2026 cross-location in Extra Goods (Both Locations) on invoice 1796 at the written 73,000. Source location is Tanke; invoice location is Extra Goods. Website order not posted yet.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1796",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Ignite oud 100ml",
+    "sku": "6483625",
+    "status": "recorded_cross_location",
+    "variation_id": 6905100
+   },
+   "website_order": {
+    "order_id": "c2aeafc8-77f2-446c-a587-830e3483593c",
+    "order_ref": "Order #c2aeafc8",
+    "outlet": "tanke",
+    "product": "Ignite Oud",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 73000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T23:53:42.451596+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 25 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 6,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": null,
+   "item_as_written": "Caribbean Vanilla 100ml",
+   "item": "Carrbean Vanilla",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 5000,
+   "written": "5,000",
+   "note": "Posted on 25 December 2026 in Tanke on invoice 1795 as Carrbean Vanilla (SKU 4256700, stock 2, list 4,000) at the written 5,000. The handwritten size is read as 100ml (cursive, tentative).",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1795",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Carrbean Vanilla",
+    "sku": "4256700",
+    "status": "recorded",
+    "variation_id": 4600299
+   },
+   "website_order": {
+    "order_id": "c2aeafc8-77f2-446c-a587-830e3483593c",
+    "order_ref": "Order #c2aeafc8",
+    "outlet": "tanke",
+    "product": "CARBBEAN VANILLA",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 5000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T23:53:42.451596+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 25 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 7,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": "Genie",
+   "item_as_written": "Genie Haramain 60ml",
+   "item": "Genie Haramain",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 10000,
+   "written": "10,000",
+   "note": "Posted on 25 December 2026 in Tanke on invoice 1795 as Genie Haramain (SKU 5867936, stock 8, list 10,000) at the written 10,000. The Prokip label has no size; 60ml is kept as written.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1795",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Genie Haramain",
+    "sku": "5867936",
+    "status": "recorded",
+    "variation_id": 6269306
+   },
+   "website_order": {
+    "order_id": "c2aeafc8-77f2-446c-a587-830e3483593c",
+    "order_ref": "Order #c2aeafc8",
+    "outlet": "tanke",
+    "product": "Genie Haramain 60ml",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 10000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T23:53:42.451596+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 25 December 2026 row at the written amount."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-25",
+  "orders": {
+   "c2aeafc8-77f2-446c-a587-830e3483593c": {
+    "order_ref": "Order #c2aeafc8",
+    "outlet": "tanke",
+    "created_at": "2026-12-25T23:53:42.451596+00:00",
+    "total_amount": 204500,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "Ignite Oud",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 70000
+     },
+     {
+      "row": 4,
+      "product": "King of Arabia",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 46500
+     },
+     {
+      "row": 5,
+      "product": "Ignite Oud",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 73000
+     },
+     {
+      "row": 6,
+      "product": "CARBBEAN VANILLA",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 5000
+     },
+     {
+      "row": 7,
+      "product": "Genie Haramain 60ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 10000
+     }
+    ],
+    "daily_sales_date": "2026-12-25",
+    "note": "Ready rows of the photo recorded in one Tanke website order at the written amounts; grades follow the Prokip invoice location. Rows 2 Mask off black and 3 Attacks Assaf 100ml have no MASTER website product and were not created."
+   },
+   "f64f36d1-a642-4c1a-babb-db2205cff2dc": {
+    "order_ref": "Order #f64f36d1",
+    "outlet": "tanke",
+    "created_at": "2026-12-26T00:01:56.129128+00:00",
+    "total_amount": 107500,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 2,
+      "product": "Mask Off 100ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 39500
+     },
+     {
+      "row": 3,
+      "product": "Attacks by Assaf 100ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 68000
+     }
+    ],
+    "daily_sales_date": "2026-12-26",
+    "note": "Rows 2 and 3 were left uncreated on 25 December because the MASTER products were missing. Both products were uploaded from Prokip on 26 December 2026: Mask Off 100ml (id 13631c05, 45,000, tanke normal 5) and Attacks by Assaf 100ml (id 8217cbf2, 75,000, tanke normal 2), then the rows were recorded at the written amounts."
+   }
+  },
+  "note": "Rows 2 and 3 were uploaded and recorded on 26 December 2026 (order f64f36d1); they appear on Daily Sales 26 December 2026. The earlier order c2aeafc8 appears on Daily Sales 25 December 2026."
+ }
+}

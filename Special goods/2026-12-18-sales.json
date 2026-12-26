@@ -1,0 +1,103 @@
+{
+  "source_image": "IMG-20261218-WA0002.jpg",
+  "date_as_written": "18th Dec, friday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 40000,
+    "recorded_lines": 1,
+    "recorded_amount": 40000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-18",
+    "checked_through": "2026-12-18",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin"
+    ],
+    "invoices": {
+      "1759": {
+        "location": "Special Goods",
+        "date": "2026-12-18",
+        "time_as_displayed": "20:50",
+        "status": "Paid",
+        "amount": 40000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/74474524",
+        "payment_method": "Other",
+        "note": "Posted on 18 December 2026 in the Special Goods stock location only for row 1 Khamrah Mira lattafa 100ml at the written 40,000, as Khamrah Mira 100ml (SKU 6564875, stock 2, list 45,000). Right margin unclear, so payment Other."
+      },
+      "1761": {
+        "location": "Special Goods",
+        "date": "2026-12-18",
+        "time_as_displayed": "21:05",
+        "status": "Paid",
+        "amount": 20000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/74475097",
+        "payment_method": "Other",
+        "note": "Special Goods sale from Tanke photo IMG-20261218-WA0003.jpg row 4 Al faris Gift set Black at the written 20,000, posted as ALFARES GIFT SET (SKU 5824472, stock 2, list 17,000). The user confirmed on 18 December 2026 that it is a Special Goods sale and the rep wrote it on the Tanke sheet by mistake."
+      }
+    },
+    "notes": [
+      "Every row is stocked in Special Goods, so the sale is posted in the Special Goods stock location only on invoice 1759.",
+      "Row 1 Khamrah Mira lattafa 100ml is recorded on Khamrah Mira 100ml (SKU 6564875, stock 2) at the written 40,000; the list price is 45,000. Tanke and Extra Goods have no Khamrah Mira listing.",
+      "The right margin word is unclear and not a clear payment mode, so invoice 1759 uses Other.",
+      "A second Special Goods invoice 1761 holds the Al faris Gift set Black row from the Tanke photo IMG-20261218-WA0003.jpg, confirmed by the user as a Special Goods sale written on the Tanke sheet by mistake. It is not on this Special goods photo.",
+      "Invoices 1759 (40,000) and 1761 (20,000) are both in Special Goods; refused lines from other sheets are never moved here without confirmation."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "right margin",
+      "written": "moniepoint / memoritd (tentative reading)",
+      "note": "Unclear margin word beside the row; not a clear payment mode."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Khamrah Mira lattafa",
+      "item": "Khamrah Mira Lattafa 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 40000,
+      "written": "40,000",
+      "note": "Posted on 18 December 2026 in Special Goods on invoice 1759 as Khamrah Mira 100ml (SKU 6564875, stock 2) at the written 40,000. The 100ml size is written above the name. The list price is 45,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1759",
+        "location": "Special Goods",
+        "item": "Khamrah Mira 100ml",
+        "sku": "6564875",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "53455162-9bee-4838-ba98-92992658f5d6",
+        "order_ref": "Order #53455162",
+        "outlet": "tanke",
+        "product": "Khamrah Mira 100ml",
+        "website_product_id": "638fbd01-d55a-4fa3-bcc8-0ca5cf7f9fa9",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 40000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:54:39.699316+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Special goods row 1 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ]
+}

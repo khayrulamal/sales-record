@@ -1,0 +1,116 @@
+{
+  "source_image": "IMG-20261222-WA0002.jpg",
+  "date_as_written": "19th Dec, Saturday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 25000,
+    "recorded_lines": 1,
+    "recorded_amount": 25000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-19",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin"
+    ],
+    "invoices": {
+      "1776": {
+        "location": "Special Goods",
+        "date": "2026-12-19",
+        "time_as_displayed": "11:15",
+        "status": "Paid",
+        "amount": 25000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/75627822",
+        "payment_method": "Other",
+        "note": "Posted on 22 December 2026 in the Special Goods stock location only for the late photo IMG-20261222-WA0002.jpg (skipped by the rep): Opulent Dubai 100ml 1 x 25,000."
+      }
+    },
+    "notes": [
+      "The 19 December Special goods sheet had no extraction or invoice before this run; photo IMG-20261222-WA0002.jpg was added on 22 December 2026.",
+      "Row 1 Opulent Dubai 100ml is recorded in Special Goods only as Opulent Dubai 100ml (SKU 5997118, stock 1, list 25,000) at the written 25,000.",
+      "Moniepoint marked in the right margin, so the invoice payment is Other.",
+      "The weekday word is overwritten; Saturday is the correct weekday for 19 December 2026."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint",
+      "note": "Moniepoint marked beside row 1."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Opulent Dubai lattafa 100ml",
+      "item": "Opulent Dubai 100 ml (Lattafa)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 25000,
+      "written": "25,000",
+      "note": "Posted on 22 December 2026 in Special Goods on invoice 1776 as Opulent Dubai 100ml (SKU 5997118, stock 1) at the written 25,000, matching the list price 25,000. Moniepoint marked, so payment Other.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1776",
+        "location": "Special Goods",
+        "item": "Opulent Dubai 100ml",
+        "sku": "5997118",
+        "status": "recorded",
+        "variation_id": 6403823
+      },
+      "website_order": {
+        "order_id": "e23b6081-57d8-47ae-a86a-cd6a227b621a",
+        "order_ref": "Order #e23b6081",
+        "outlet": "tanke",
+        "product": "OPULENT DUBAI 100ml",
+        "website_product_id": "4c09942e-a0ef-4b72-b970-332070eb6609",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 25000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:07:21.997911+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Special goods row 1 (2026-12-19-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "e23b6081-57d8-47ae-a86a-cd6a227b621a": {
+        "order_ref": "Order #e23b6081",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:07:21.997911+00:00",
+        "verified_at": "2026-12-23T11:07:21.997911+00:00",
+        "total_amount": 25000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "OPULENT DUBAI 100ml",
+            "grade": "special",
+            "quantity": 1,
+            "unit_price": 25000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-19 Special goods handwritten sales (2026-12-19-sales.json) rows 1. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "source_image": "IMG-20261219-WA0006.jpg",
+  "date_as_written": "19th Dec, Saturday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 5,
+    "units": 6,
+    "written_total": 120000,
+    "recorded_lines": 5,
+    "recorded_amount": 120000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-19",
+    "checked_through": "2026-12-19",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke"
+    ],
+    "invoices": {
+      "1764": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-19",
+        "time_as_displayed": "19:05",
+        "status": "Paid",
+        "amount": 55000,
+        "invoice_lines": 4,
+        "url": "https://app.prokip.africa/sells/75442569",
+        "payment_method": "Other",
+        "note": "Posted on 19 December 2026 for Tanke photo IMG-20261219-WA0006.jpg rows 2, 4 and 5: Riffs Freeze 100ml 1 x 40,000, PENCIL PERFUME 1 x 1,500 and Bushra Nazeem 24Ml new 2 x 4,000 = 8,000. Row 1 Ameer al Oud 50ml 1 x 5,500 was added on 19 December 2026 after the user confirmed the Tanke listing, raising the invoice from 49,500 to 55,000."
+      },
+      "1765": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-19",
+        "time_as_displayed": "19:10",
+        "status": "Paid",
+        "amount": 65000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/75442705",
+        "payment_method": "Other",
+        "note": "Posted on 19 December 2026 for Tanke photo IMG-20261219-WA0006.jpg row 3 Oud & Roses 1 x 65,000 as Oud and Roses 100ml (SKU 6483623, stock 1, list 85,000) in Extra Goods; Tanke has no Oud and Roses listing."
+      }
+    },
+    "notes": [
+      "Tanke photo IMG-20261219-WA0006.jpg (previously filed under Extra goods, moved to Tanke Archive on 21 December 2026), source store Tanke. Rows 2, 4 and 5 were posted in Tanke on invoice 1764; row 1 was added to the same Tanke invoice 1764 on 19 December 2026 after the user confirmed the listing (now 55,000). Row 3 Oud & Roses is stocked only in Extra Goods and is on Extra Goods invoice 1765.",
+      "Row 1 Ameer al oudh 50ml (intense oud written above) 5,500 was confirmed by the user on 19 December 2026 as Tanke Ameer al Oud 50ml (SKU 4751227, stock 18, list 8,000) and added to Tanke invoice 1764 at the written 5,500. Extra Goods lists only Ameer Al oud 100ml oil (SKU 5854495, 15,000).",
+      "Row 2 freeze at 40,000 is recorded on Tanke invoice 1764 as Riffs Freeze 100ml (SKU 6137615, stock 2, list 45,000); Freeze in Flames 100ml (SKU 6504933, stock 1, list 45,000) is the other Tanke freeze listing.",
+      "Row 3 Oud & Roses at 65,000 is recorded in Extra Goods on invoice 1765 as Oud and Roses 100ml (SKU 6483623, stock 1, list 85,000); Tanke has no Oud and Roses listing.",
+      "Row 4 Pencil perfume at 1,500 is recorded on Tanke invoice 1764 as PENCIL PERFUME (SKU 4262567, stock 76, list 1,500).",
+      "Row 5 Naseem Bushra 24ml 2 x 4,000 = 8,000 is recorded on Tanke invoice 1764 as Bushra Nazeem 24Ml new (SKU 4256694, stock 26, list 5,500) at the written 4,000 each.",
+      "The right-hand margin reads moniepoint / names; the invoices use Other."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "mode of payment",
+      "written": "Amar / moniepoint (tentative name)",
+      "note": "Name above moniepoint; reading is tentative."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "mode of payment",
+      "written": "Abu Fawaz (tentative reading)",
+      "note": "Unclear name beside row 2; no clear payment mode."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint / Abdulazeez",
+      "note": "Name written under moniepoint."
+    },
+    {
+      "rows": [
+        5
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint",
+      "note": "Moniepoint marked beside row 5."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Ameer al oudh 50ml (intense oud)",
+      "item": "Ameer Al Oud Intense Oud 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5500,
+      "written": "5,500",
+      "note": "Posted on 19 December 2026 on Tanke invoice 1764 as Ameer al Oud 50ml (SKU 4751227, stock 18) at the written 5,500, added to the existing invoice after the user confirmed the Tanke listing on 19 December 2026. The words intense oud are written above the item name. Extra Goods lists only Ameer Al oud 100ml oil (SKU 5854495, 15,000); Tanke also has Ameer al oud 50ml FA (SKU 5272939, stock 7, 6,000) and Ameer Al Oud Intense Oud new (SKU 4256633, zero stock). The listing price is 8,000; the written 5,500 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1764",
+        "location": "Tanke",
+        "item": "Ameer al Oud 50ml",
+        "sku": "4751227",
+        "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "603d1353-19bf-46ca-8424-bed9085963de",
+        "order_ref": "Order #603d1353",
+        "outlet": "tanke",
+        "product": "Ameer al Oud 50ml",
+        "website_product_id": "14a50beb-8369-4830-85b7-b0d26bfdaec9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:07:52.482068+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Tanke row 1 (2026-12-19-WA0006-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "freeze",
+      "item": "Riffs Freeze 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 40000,
+      "written": "40,000",
+      "note": "Posted on 19 December 2026 on Tanke invoice 1764 as Riffs Freeze 100ml (SKU 6137615, stock 2) at the written 40,000. No size is written on the sheet; the list price is 45,000. Freeze in Flames 100ml (SKU 6504933, stock 1, 45,000) is the other Tanke freeze listing.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1764",
+        "location": "Tanke",
+        "item": "Riffs Freeze 100ml",
+        "sku": "6137615",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "603d1353-19bf-46ca-8424-bed9085963de",
+        "order_ref": "Order #603d1353",
+        "outlet": "tanke",
+        "product": "Riffs Freeze 100ml",
+        "website_product_id": "39e9b42f-1d7b-467b-aa80-d02f84639f15",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 40000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:07:52.482068+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Tanke row 2 (2026-12-19-WA0006-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Oud & Roses",
+      "item": "Oud and Roses 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 65000,
+      "written": "65,000",
+      "note": "Posted on 19 December 2026 on Extra Goods invoice 1765 as Oud and Roses 100ml (SKU 6483623, stock 1) at the written 65,000. The list price is 85,000. Tanke has no Oud and Roses listing.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1765",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Oud and Roses 100ml",
+        "sku": "6483623",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "603d1353-19bf-46ca-8424-bed9085963de",
+        "order_ref": "Order #603d1353",
+        "outlet": "tanke",
+        "product": "Oud and Roses",
+        "website_product_id": "69b07cf4-ec0a-4916-8e62-b3b4b1945462",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 65000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:07:52.482068+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Tanke row 3 (2026-12-19-WA0006-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Pencil perfume",
+      "item": "Pencil Perfume",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1500,
+      "written": "1,500",
+      "note": "Posted on 19 December 2026 on Tanke invoice 1764 as PENCIL PERFUME (SKU 4262567, stock 76) at the written 1,500. The list price is 1,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1764",
+        "location": "Tanke",
+        "item": "PENCIL PERFUME",
+        "sku": "4262567",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "603d1353-19bf-46ca-8424-bed9085963de",
+        "order_ref": "Order #603d1353",
+        "outlet": "tanke",
+        "product": "PENCIL PERFUME",
+        "website_product_id": "dcb68a50-cfc0-4691-94e4-ce7c7dd5172d",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:07:52.482068+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Tanke row 4 (2026-12-19-WA0006-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "Naseem Bushra 24ml",
+      "item": "Bushra Naseem 24 ml",
+      "quantity": 2,
+      "unit_price_stated": 4000,
+      "amount": 8000,
+      "written": "2 x 4,000 = 8,000",
+      "note": "Posted on 19 December 2026 on Tanke invoice 1764 as Bushra Nazeem 24Ml new (SKU 4256694, stock 26) at 2 units for the written 4,000 each. The list price is 5,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1764",
+        "location": "Tanke",
+        "item": "Bushra Nazeem 24Ml new",
+        "sku": "4256694",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "603d1353-19bf-46ca-8424-bed9085963de",
+        "order_ref": "Order #603d1353",
+        "outlet": "tanke",
+        "product": "Bushra Nazeem 24Ml new",
+        "website_product_id": "64467567-4079-497f-ae6d-1c2c6e21439e",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 8000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:07:52.482068+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-19 Tanke row 5 (2026-12-19-WA0006-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "603d1353-19bf-46ca-8424-bed9085963de": {
+        "order_ref": "Order #603d1353",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:07:52.482068+00:00",
+        "verified_at": "2026-12-23T11:07:52.482068+00:00",
+        "total_amount": 120000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Ameer al Oud 50ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5500
+          },
+          {
+            "row": 2,
+            "product": "Riffs Freeze 100ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 40000
+          },
+          {
+            "row": 3,
+            "product": "Oud and Roses",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 65000
+          },
+          {
+            "row": 4,
+            "product": "PENCIL PERFUME",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1500
+          },
+          {
+            "row": 5,
+            "product": "Bushra Nazeem 24Ml new",
+            "grade": "normal",
+            "quantity": 2,
+            "unit_price": 8000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-19 Tanke handwritten sales (2026-12-19-WA0006-sales.json) rows 1, 2, 3, 4, 5. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

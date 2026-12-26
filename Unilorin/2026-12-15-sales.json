@@ -7,10 +7,10 @@
     "sale_lines": 5,
     "units": 5,
     "written_total": 41600,
-    "recorded_lines": 3,
-    "recorded_amount": 18300,
-    "pending_lines": 2,
-    "pending_amount": 23300
+    "recorded_lines": 5,
+    "recorded_amount": 41600,
+    "pending_lines": 0,
+    "pending_amount": 0
   },
   "prokip_comparison": {
     "checked_from": "2026-12-15",
@@ -25,17 +25,17 @@
         "date": "2026-12-15",
         "time_as_displayed": "21:05",
         "status": "Paid",
-        "amount": 18300,
-        "invoice_lines": 3,
+        "amount": 41600,
+        "invoice_lines": 5,
         "url": "https://app.prokip.africa/sells/preview/74252968",
         "payment_method": "Bank Transfer",
-        "note": "Posted on 16 December 2026 for rows 1, 4 and 5: Lattafa Mists at 7,800, Victory 100ml at 8,000 and Ameer al oud Almas 6ml at 2,500."
+        "note": "Posted on 16 December 2026 for rows 1, 3, 4 and 5: Lattafa Mists at 7,800, Genie Munjul 50ml at 4,300, Victory 100ml at 8,000 and Ameer al oud Almas 6ml at 2,500. Row 3 was added to INV-1742 on 16 December 2026 after the user approved Genie Munjul 50ml for the written Mon jool Addictico 50ml. Row 2 Ramz Lattafa 100ml was added on 16 December 2026 after the user confirmed it is Ramz Gold, at the written 19,000."
       }
     },
     "notes": [
       "No invoice existed for 15 December in any store when this photo was read.",
-      "Rows 2 and 3 are pending and listed in pending-prokip-sales.csv: Ramz Lattafa 100 ml has no colour written, and Mon jool Addictico 50 ml has no Unilorin listing.",
-      "The sheet total is 41,600: 18,300 on INV-1742, 19,000 pending for Ramz and 4,300 pending for Mon jool Addictico.",
+      "Row 2 Ramz Lattafa 100ml was confirmed by the user on 16 December 2026 as Ramz Gold and added to INV-1742 at the written 19,000 (listing price 25,000).",
+      "The sheet total is 41,600, all on INV-1742.",
       "The Transfer column is marked MP on every row and the Cash column is crossed out, so the invoice payment is Bank Transfer.",
       "2,300 is written in the Transfer column beside rows 3 and 4. It is not clear what it refers to; it is kept as a margin note and not used in any amount."
     ]
@@ -99,6 +99,20 @@
         "item": "Lattafa Mists",
         "sku": "5457234",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "1f41ebbe-e185-40f1-9a6a-5345cda931a9",
+        "order_ref": "Order #1f41ebbe",
+        "outlet": "unilorin",
+        "product": "Lattafa Mists",
+        "website_product_id": "1af31894-a0f6-4d75-9b3e-d98fcafc7e0c",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 7800,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:59:52.381643+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-15 Unilorin row 1 (2026-12-15-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -107,17 +121,33 @@
       "weekday": "Tuesday",
       "name": null,
       "item_as_written": "Ramz Lattafa 100ml",
-      "item": "Ramz Lattafa 100 ml",
+      "item": "Ramz Lattafa 100 ml (Gold)",
       "quantity": 1,
       "unit_price_stated": null,
       "amount": 19000,
       "written": "19,000",
-      "note": "Not recorded. Unilorin lists two Ramz 100 ml items: RAMZ SILVER 100ML (SKU 4324762, 20,000, stock 2) and Ramz Gold (SKU 4632317, 25,000, stock 6). The sheet gives no colour and the written 19,000 matches neither price.",
-      "question": "Ramz Lattafa 100 ml at 19,000: is it RAMZ SILVER 100ML (20,000) or Ramz Gold (25,000)?",
-      "prokip_match": null,
-      "prokip_pending": {
-        "status": "pending_upload",
-        "reason": "Two Ramz 100 ml listings in Unilorin and the sheet gives no colour."
+      "note": "Initially kept pending because Unilorin lists two Ramz 100 ml items, RAMZ SILVER 100ML (SKU 4324762, 20,000) and Ramz Gold (SKU 4632317, 25,000), and the sheet gives no colour. The user confirmed on 16 December 2026 that it is Ramz Lattafa Gold. Posted on INV-1742 as Ramz Gold at the written 19,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1742",
+        "location": "Unilorin",
+        "item": "Ramz Gold",
+        "sku": "4632317",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "1f41ebbe-e185-40f1-9a6a-5345cda931a9",
+        "order_ref": "Order #1f41ebbe",
+        "outlet": "unilorin",
+        "product": "RAMZ LATTAFA GOLD",
+        "website_product_id": "929562a1-f6ed-4c67-9ba4-7b972bff35fa",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 19000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:59:52.381643+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-15 Unilorin row 2 (2026-12-15-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -131,12 +161,28 @@
       "unit_price_stated": null,
       "amount": 4300,
       "written": "4300",
-      "note": "Not recorded. Unilorin has no Mon jool or Addictico listing. Tanke has Munjool Genie 50ml (SKU 6764764) at 4,300, the item confirmed for the written Genie Monjoo mud 50ml on 6 December, but this is a Unilorin sale and the word Addictico is not on that label.",
-      "question": "Mon jool Addictico 50 ml at 4,300 has no Unilorin listing. Is it the Munjool Genie 50ml item, or another product to add to Unilorin?",
-      "prokip_match": null,
-      "prokip_pending": {
-        "status": "pending_upload",
-        "reason": "No Mon jool Addictico listing in Unilorin."
+      "note": "Posted on INV-1742 as Genie Munjul 50ml (SKU 6801091, stock 4). The user confirmed on 16 December 2026 that the written Mon jool Addictico 50ml is Genie Munjul 50ml for Unilorin. The written 4,300 was kept; the listing price is 6,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1742",
+        "location": "Unilorin",
+        "item": "Genie Munjul 50ml",
+        "sku": "6801091",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c547bfe0-4a73-4c8e-8f18-74374de4366f",
+        "order_ref": "Order #c547bfe0",
+        "outlet": "unilorin",
+        "product": "Genie Munjul 50ml",
+        "website_product_id": "00720d9a-d582-4c97-bf37-6b43a9dca38e",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4300,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:35:38.204456+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Unilorin row 3 (2026-12-15-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -158,6 +204,20 @@
         "item": "Victory 100ml",
         "sku": "6801102",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "7a07a6a5-7c2e-4277-8485-ba85a8b0cd00",
+        "order_ref": "Order #7a07a6a5",
+        "outlet": "unilorin",
+        "product": "Victory 100ml",
+        "website_product_id": "d5d27109-81d0-4036-8a8a-61ae55549a67",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 8000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:35:49.800368+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Unilorin row 4 (2026-12-15-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -179,7 +239,59 @@
         "item": "Ameer al oud Almas 6ml",
         "sku": "4915317",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "1f41ebbe-e185-40f1-9a6a-5345cda931a9",
+        "order_ref": "Order #1f41ebbe",
+        "outlet": "unilorin",
+        "product": "Ameer al oud Almas 6ml",
+        "website_product_id": "90922791-9cdf-40aa-855d-808bbb497ee3",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:59:52.381643+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-15 Unilorin row 5 (2026-12-15-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "1f41ebbe-e185-40f1-9a6a-5345cda931a9": {
+        "order_ref": "Order #1f41ebbe",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T10:59:52.381643+00:00",
+        "verified_at": "2026-12-23T10:59:52.381643+00:00",
+        "total_amount": 29300,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Lattafa Mists",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 7800
+          },
+          {
+            "row": 2,
+            "product": "RAMZ LATTAFA GOLD",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 19000
+          },
+          {
+            "row": 5,
+            "product": "Ameer al oud Almas 6ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 2500
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-15 Unilorin handwritten sales (2026-12-15-sales.json) rows 1, 2, 5. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

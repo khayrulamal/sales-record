@@ -1,0 +1,285 @@
+{
+  "source_image": "IMG-20261217-WA0010.jpg",
+  "date_as_written": "17-12-2026 [continuation of IMG-20261217-WA0009.jpg]",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 5,
+    "written_total": 11900,
+    "recorded_lines": 4,
+    "recorded_amount": 11896,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-17",
+    "checked_through": "2026-12-18",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Special Goods"
+    ],
+    "invoices": {
+      "INV-1753": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-17",
+        "time_as_displayed": "21:40",
+        "status": "Paid",
+        "amount": 5900,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/preview/74418978",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 17 December 2026 for row 6 party time 125ml at 5,000 and row 9 Genie mist pistachio 40ml at the written 900 (added 18 December 2026 as Desert Genie Body Mist after user confirmation), both from Extra Goods (Both Locations)."
+      },
+      "INV-1754": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-17",
+        "time_as_displayed": "21:44",
+        "status": "Paid",
+        "amount": 5996,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/preview/74419682",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 17 December 2026 for rows 7 and 8, which share one written 6,000 payment. Row 8 LADY'S STORM INTIMATE SPRAY at 2,500 and row 7 pencil perfume 35ml x4 at 874 each = 3,496, total 5,996 (4 short of the written 6,000). Updated 18 December 2026 after user confirmation."
+      }
+    },
+    "notes": [
+      "This is the continuation of photo IMG-20261217-WA0009.jpg; rows are numbered 6-9 in the same sequence.",
+      "Row 6 party time 125ml at 5,000: Unilorin has no Party time listing. The only stock is Extra Goods Party time (SKU 5604537, stock 5, 5,500), so the row is recorded in Extra Goods (Both Locations) on INV-1753 at the written 5,000. This is a cross-location Extra Goods sale from a Unilorin photo.",
+      "Row 7 pencil perfume 35ml x4: rows 7 and 8 share one written 6,000 payment written across the two lines. The user confirmed on 18 December 2026 the split: 2,500 for row 8 LADY'S STORM INTIMATE SPRAY and 874 each for the 4 pencil perfumes (3,496). Posted on INV-1754; the invoice total 5,996 is 4 short of the written 6,000 because 874 is rounded.",
+      "Row 8 Ladystorm daily intimate vanilla 150ml: the user confirmed on 18 December 2026 that it is LADY'S STORM INTIMATE SPRAY (SKU 4298538, stock 13, 2,500) and that its share of the shared 6,000 payment is 2,500.",
+      "Row 9 Genie mist pistachio 40ml at 900: the user confirmed on 18 December 2026 that it is Desert Genie Body Mist in Extra Goods (SKU 6220672, stock 36, 800); added to Extra Goods INV-1753 at the written 900. The overwritten size cell reads H0ml/150ml on the photo; the user's reading is 40ml.",
+      "The Transfer column has a square marked MP with a name (macheal/marmamatic) and the Cash entries are scribbled out; the rows use Bank Transfer."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        6
+      ],
+      "column": "Transfer",
+      "written": "macheal / MP (tentative reading)",
+      "note": "Name above MP in the Transfer column."
+    },
+    {
+      "rows": [
+        6,
+        7
+      ],
+      "column": "Transfer",
+      "written": "MP",
+      "note": "MP marked in the Transfer column."
+    },
+    {
+      "rows": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "column": "Transfer",
+      "written": "marmamatic / mamamatic (tentative reading)",
+      "note": "One word written under the Transfer box, possibly a customer name."
+    },
+    {
+      "rows": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "column": "Cash",
+      "written": "[scribbled out]",
+      "note": "Cash column entries are crossed out."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 6,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "party time 125ml",
+      "item": "Party time",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5,000",
+      "note": "Posted on 17 December 2026 in Extra Goods (Both Locations) on INV-1753 as Party time (SKU 5604537, stock 5) at the written 5,000. Unilorin has no Party time listing; the Extra Goods listing price is 5,500 and the written amount was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1753",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Party time",
+        "sku": "5604537",
+        "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "c67d8c2c-ab0c-4aaa-a5b3-c659f93e708c",
+        "order_ref": "Order #c67d8c2c",
+        "outlet": "unilorin",
+        "product": "Party time",
+        "website_product_id": "1055e8ff-88d7-4b44-a9a4-167632667650",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:04:31.273697+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Unilorin row 6 (2026-12-17-WA0010-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "pencil perfume 35ml x4",
+      "item": "Pencil Perfume 35 ml",
+      "quantity": 4,
+      "unit_price_stated": 874,
+      "amount": 3496,
+      "written": "35ml x4 / 874 each [shared 6,000 with row 8]",
+      "note": "Posted on 17 December 2026 on Unilorin INV-1754 as 4 units of PENCIL PERFUME (SKU 4298625, stock 88) at 874 each = 3,496. The written 6,000 is one price for rows 7 and 8 together; the user confirmed on 18 December 2026 that row 8 takes 2,500 and the balance 3,496 covers the 4 pencil perfumes at 874 each (3,500/4 rounded). The listing price is 1,000 each. INV-1754 total is 5,996 against the written 6,000, a 4 difference.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1754",
+        "location": "Unilorin",
+        "item": "PENCIL PERFUME",
+        "sku": "4298625",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c67d8c2c-ab0c-4aaa-a5b3-c659f93e708c",
+        "order_ref": "Order #c67d8c2c",
+        "outlet": "unilorin",
+        "product": "PENCIL PERFUME",
+        "website_product_id": "dcb68a50-cfc0-4691-94e4-ce7c7dd5172d",
+        "grade": "normal",
+        "quantity": 4,
+        "unit_price": 3496,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:04:31.273697+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Unilorin row 7 (2026-12-17-WA0010-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Ladystorm daily intimate vanilla 150ml",
+      "item": "Lady's Storm Intimate Spray",
+      "quantity": 1,
+      "unit_price_stated": 2500,
+      "amount": 2500,
+      "written": "[shared 6,000 with row 7]",
+      "note": "Posted on 17 December 2026 on Unilorin INV-1754 as LADY'S STORM INTIMATE SPRAY (SKU 4298538, stock 13) at 2,500. The written 6,000 is one price for rows 7 and 8 together; the user confirmed on 18 December 2026 that the intimate spray takes 2,500 and the balance 3,496 covers the 4 pencil perfumes. The listing price is 2,500, the same as the allocation.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1754",
+        "location": "Unilorin",
+        "item": "LADY'S STORM INTIMATE SPRAY",
+        "sku": "4298538",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "c67d8c2c-ab0c-4aaa-a5b3-c659f93e708c",
+        "order_ref": "Order #c67d8c2c",
+        "outlet": "unilorin",
+        "product": "LADY'S STORM INTIMATE SPRAY",
+        "website_product_id": "93abc5e7-38a4-4a11-beb4-b0f57436d419",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:04:31.273697+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Unilorin row 8 (2026-12-17-WA0010-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Genie mist pistachio 40ml",
+      "item": "Genie Mist Pistachio 40 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 900,
+      "written": "40ml / 900",
+      "note": "Posted on 17 December 2026 under Extra Goods (Both Locations) on INV-1753 as Desert Genie Body Mist (SKU 6220672, stock 36) at the written 900. The user confirmed on 18 December 2026 that the pistachio 40ml line is Desert Genie Body Mist. The listing price is 800; the written 900 was kept. The size cell on the photo is overwritten and reads H0ml/150ml; the user's reading is 40ml.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1753",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Desert Genie Body Mist",
+        "sku": "6220672",
+        "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "c67d8c2c-ab0c-4aaa-a5b3-c659f93e708c",
+        "order_ref": "Order #c67d8c2c",
+        "outlet": "unilorin",
+        "product": "Desert Genie Body Mist",
+        "website_product_id": "8ce48ef2-a882-4f27-86a3-52e010618bfa",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 900,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:04:31.273697+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Unilorin row 9 (2026-12-17-WA0010-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "c67d8c2c-ab0c-4aaa-a5b3-c659f93e708c": {
+        "order_ref": "Order #c67d8c2c",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T11:04:31.273697+00:00",
+        "verified_at": "2026-12-23T11:04:31.273697+00:00",
+        "total_amount": 11896,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 6,
+            "product": "Party time",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 5000
+          },
+          {
+            "row": 7,
+            "product": "PENCIL PERFUME",
+            "grade": "normal",
+            "quantity": 4,
+            "unit_price": 3496
+          },
+          {
+            "row": 8,
+            "product": "LADY'S STORM INTIMATE SPRAY",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 2500
+          },
+          {
+            "row": 9,
+            "product": "Desert Genie Body Mist",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 900
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-17 Unilorin handwritten sales (2026-12-17-WA0010-sales.json) rows 6, 7, 8, 9. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

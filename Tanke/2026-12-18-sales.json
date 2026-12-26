@@ -1,0 +1,325 @@
+{
+  "source_image": "IMG-20261218-WA0003.jpg",
+  "date_as_written": "18th Dec, friday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 5,
+    "units": 10,
+    "written_total": 41700,
+    "recorded_lines": 5,
+    "recorded_amount": 41700,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-18",
+    "checked_through": "2026-12-18",
+    "checked_locations": [
+      "Alfawzaan's Store Tanke",
+      "Extra Goods (Both Locations)",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1756": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-18",
+        "time_as_displayed": "20:50",
+        "status": "Paid",
+        "amount": 17700,
+        "invoice_lines": 3,
+        "url": "https://app.prokip.africa/sells/74473976",
+        "payment_method": "Other",
+        "note": "Posted on 18 December 2026 for rows 1, 3 and 5: Dove Spray 2 x 4,000 = 8,000, Khamrah 30ml Myth Avenue at the written 5,700, MOUSUF GENIE 50ML at the written 4,000. Row 2 is on Extra Goods invoice 1757 for the same photo. Row 4 is pending."
+      },
+      "1757": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-18",
+        "time_as_displayed": "20:50",
+        "status": "Paid",
+        "amount": 4000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/74474503",
+        "payment_method": "Other",
+        "note": "Extra Goods sale from this Tanke photo, row 2 Genie desert collection 40ml mist 5 x 800 = 4,000, posted as Desert Genie Body Mist (SKU 6220672, stock 35, list 800)."
+      },
+      "1761": {
+        "location": "Special Goods",
+        "date": "2026-12-18",
+        "time_as_displayed": "21:05",
+        "status": "Paid",
+        "amount": 20000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/74475097",
+        "payment_method": "Other",
+        "note": "Special Goods sale from this Tanke photo, row 4 Al faris Gift set Black 20,000, posted as ALFARES GIFT SET (SKU 5824472, stock 2, list 17,000) in the Special Goods stock location only. The user confirmed on 18 December 2026 that it is a Special Goods sale and the rep wrote it on the Tanke sheet by mistake."
+      }
+    },
+    "notes": [
+      "Row 1 Dove Anti perspirant spray 2 x 4,000 = 8,000 is recorded on Tanke invoice 1756 as 2 units of Dove Spray (SKU 5867954, stock 9) at the written 4,000 each; the list price is 6,000. Same mapping as 15 December row 4.",
+      "Row 2 Genie desert collection with 40ml mist written above is stocked only in Extra Goods (Desert Genie Body Mist, SKU 6220672, stock 35, list 800), so it is recorded there on invoice 1757 at 5 x 800 = 4,000. Tanke has no Desert listing.",
+      "Row 3 Khamrah 30ml: the hundreds digit of the amount is heavily overwritten and reads 5,700. Recorded on Tanke invoice 1756 as Khamrah 30ml Myth Avenue (SKU 4402743, stock 4, list 6,000) at the written 5,700.",
+      "Row 4 Al faris Gift set Black at 20,000: the user confirmed on 18 December 2026 that it is a Special Goods sale and the rep wrote it on the Tanke sheet by mistake. Tanke has no stock (Alfares gift set SKU 4256628, zero stock); Special Goods stocks ALFARES GIFT SET (SKU 5824472, stock 2, list 17,000), so it is posted in the Special Goods stock location only on invoice 1761 at the written 20,000. The alarm flag stays on the row and the physical Tanke sheet must be corrected.",
+      "Row 5 Genie Mousuf Alya 50ml at 4,000 is recorded on Tanke invoice 1756 as MOUSUF GENIE 50ML (SKU 4285749, stock 62, list 6,000) at the written 4,000; same mapping as 17 December row 1.",
+      "The right-hand margin mixes moniepoint marks with unclear words, so invoice 1756 uses Other. The Extra Goods line uses Other as well.",
+      "The right-hand margin has moniepoint marks beside some rows; because the column mixes marks and names, invoice 1756 uses Other. The Extra Goods line 1757 uses Other; the Special Goods line 1761 uses Other."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint / fayy (second word unsure)",
+      "note": "A brace in the right margin covers rows 1 and 2. Moniepoint is marked; the word underneath is unclear."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint / fayy (tentative reading)",
+      "note": "Margin writing beside row 4; the lower word is unclear."
+    },
+    {
+      "rows": [
+        5
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint (tentative reading)",
+      "note": "Short margin entry beside row 5; not fully clear."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Dove Anti perspirant spray",
+      "item": "Dove Anti-Perspirant spray",
+      "quantity": 2,
+      "unit_price_stated": 4000,
+      "amount": 8000,
+      "written": "2 x 4,000 = 8,000",
+      "note": "Posted on 18 December 2026 on Tanke invoice 1756 as 2 units of Dove Spray (SKU 5867954, stock 9) at the written 4,000 each. The list price is 6,000. Same item as 15 December row 4.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1756",
+        "location": "Tanke",
+        "item": "Dove Spray",
+        "sku": "5867954",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "db34e95b-8516-4ce4-9d99-306f75073e75",
+        "order_ref": "Order #db34e95b",
+        "outlet": "tanke",
+        "product": "Dove Spray",
+        "website_product_id": "4214aa21-5936-4183-8112-72f5e7abe0a9",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 8000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:57.441966+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Tanke row 1 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Genie desert collection (40ml mist)",
+      "item": "Genie desert collection 40 ml body mist",
+      "quantity": 5,
+      "unit_price_stated": 800,
+      "amount": 4000,
+      "written": "5 x 800 = 4,000",
+      "note": "Posted on 18 December 2026 on Extra Goods invoice 1757 as Desert Genie Body Mist (SKU 6220672, stock 35) at 5 units for the written 800 each. The 40ml mist note is written above the item name. The list price is 800.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1757",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Desert Genie Body Mist",
+        "sku": "6220672",
+        "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "db34e95b-8516-4ce4-9d99-306f75073e75",
+        "order_ref": "Order #db34e95b",
+        "outlet": "tanke",
+        "product": "Desert Genie Body Mist",
+        "website_product_id": "8ce48ef2-a882-4f27-86a3-52e010618bfa",
+        "grade": "extra",
+        "quantity": 5,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:57.441966+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Tanke row 2 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Khamrah 30ml",
+      "item": "Khamrah 30 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5700,
+      "written": "5,700 [hundreds digit overwritten]",
+      "note": "Posted on 18 December 2026 on Tanke invoice 1756 as Khamrah 30ml Myth Avenue (SKU 4402743, stock 4) at the written 5,700. The hundreds digit of the amount is heavily overwritten; it reads 7, giving 5,700. The list price is 6,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1756",
+        "location": "Tanke",
+        "item": "Khamrah 30ml Myth Avenue",
+        "sku": "4402743",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "db34e95b-8516-4ce4-9d99-306f75073e75",
+        "order_ref": "Order #db34e95b",
+        "outlet": "tanke",
+        "product": "Khamrah 30ml Myth Avenue",
+        "website_product_id": "f72c8fe1-f248-4337-a2cb-a38e09bc697a",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5700,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:57.441966+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Tanke row 3 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Al faris Gift set Black",
+      "item": "Al Faris Gift set Black",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 20000,
+      "written": "20,000",
+      "note": "Special Goods rep-mistake sale. Tanke has no stock (Alfares gift set SKU 4256628, zero stock), and the user confirmed on 18 December 2026 that this is a Special Goods sale that the rep wrote on the Tanke sheet by mistake. Posted on 18 December 2026 in the Special Goods stock location only on invoice 1761 as ALFARES GIFT SET (SKU 5824472, stock 2) at the written 20,000; list price 17,000. The physical Tanke sheet must be corrected.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1761",
+        "location": "Special Goods",
+        "item": "ALFARES GIFT SET",
+        "sku": "5824472",
+        "status": "recorded_rep_mistake"
+      },
+      "status": "alarm",
+      "website_order": {
+        "order_id": "db34e95b-8516-4ce4-9d99-306f75073e75",
+        "order_ref": "Order #db34e95b",
+        "outlet": "tanke",
+        "product": "Alfares gift set",
+        "website_product_id": "a78aa5f6-55e5-4289-a06c-c1cbeea73026",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 20000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:57.441966+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Tanke row 4 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Genie Mousuf Alya 50ml",
+      "item": "Genie Mousuf Alya 50 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Posted on 18 December 2026 on Tanke invoice 1756 as MOUSUF GENIE 50ML (SKU 4285749, stock 62) at the written 4,000. The label omits Alya; the list price is 6,000. Same mapping as 17 December row 1.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1756",
+        "location": "Tanke",
+        "item": "MOUSUF GENIE 50ML",
+        "sku": "4285749",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "db34e95b-8516-4ce4-9d99-306f75073e75",
+        "order_ref": "Order #db34e95b",
+        "outlet": "tanke",
+        "product": "MOUSUF 50ML GENIE",
+        "website_product_id": "9ef9601f-4960-409b-8033-90797f118932",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:57.441966+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Tanke row 5 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "db34e95b-8516-4ce4-9d99-306f75073e75": {
+        "order_ref": "Order #db34e95b",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:05:57.441966+00:00",
+        "verified_at": "2026-12-23T11:05:57.441966+00:00",
+        "total_amount": 41700,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Dove Spray",
+            "grade": "normal",
+            "quantity": 2,
+            "unit_price": 8000
+          },
+          {
+            "row": 2,
+            "product": "Desert Genie Body Mist",
+            "grade": "extra",
+            "quantity": 5,
+            "unit_price": 4000
+          },
+          {
+            "row": 3,
+            "product": "Khamrah 30ml Myth Avenue",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5700
+          },
+          {
+            "row": 4,
+            "product": "Alfares gift set",
+            "grade": "special",
+            "quantity": 1,
+            "unit_price": 20000
+          },
+          {
+            "row": 5,
+            "product": "MOUSUF 50ML GENIE",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-18 Tanke handwritten sales (2026-12-18-sales.json) rows 1, 2, 3, 4, 5. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

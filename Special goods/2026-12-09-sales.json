@@ -80,6 +80,20 @@
         "item": "Leen 100ml",
         "sku": "6724821",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "a9f8d8b8-98ec-4b04-af1d-d60bd22d3a58",
+        "order_ref": "Order #a9f8d8b8",
+        "outlet": "tanke",
+        "product": "Leen Lattafa 100ML",
+        "website_product_id": "84215bd2-cd17-4a1c-9acf-9f77e8623f3a",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 52000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:43:56.570248+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Special goods row 1 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -100,6 +114,20 @@
         "item": "Ramz Silver 100ML",
         "sku": "5723829",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "3801c4b2-2e62-4157-a6ec-41bf70ec46fe",
+        "order_ref": "Order #3801c4b2",
+        "outlet": "tanke",
+        "product": "Ramz Silver 100ML",
+        "website_product_id": "341e0d15-f190-4616-a3b6-227f71921e3f",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 18000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:50:46.977716+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Special goods row 2 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -120,7 +148,45 @@
         "item": "Hayati Maleky Blue 100ml",
         "sku": "5835451",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "bc59e3d0-7eac-4bcf-9c7a-ef638124d508",
+        "order_ref": "Order #bc59e3d0",
+        "outlet": "tanke",
+        "product": "HAYAATI BLUE AL- MALEKY 100ML",
+        "website_product_id": "456ee3a5-2789-463c-9fa6-ac3ec959e276",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 17500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:44:18.074883+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Special goods row 3 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "3801c4b2-2e62-4157-a6ec-41bf70ec46fe": {
+        "order_ref": "Order #3801c4b2",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:50:46.977716+00:00",
+        "verified_at": "2026-12-23T10:50:46.977716+00:00",
+        "total_amount": 18000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 2,
+            "product": "Ramz Silver 100ML",
+            "grade": "special",
+            "quantity": 1,
+            "unit_price": 18000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-09 Special goods handwritten sales (2026-12-09-sales.json) rows 2. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

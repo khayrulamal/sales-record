@@ -1,0 +1,290 @@
+{
+ "source_image": "IMG-20261224-WA0044.jpg",
+ "date_as_written": "24th Dec, Thursday",
+ "location": "Tanke",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 4,
+  "units": 4,
+  "written_total": 28500,
+  "recorded_lines": 4,
+  "recorded_amount": 28500,
+  "pending_lines": 0,
+  "pending_amount": 0
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-24",
+  "checked_through": "2026-12-24",
+  "checked_locations": [
+   "Alfawzaan's Store Tanke",
+   "Extra Goods (Both Locations)",
+   "Special Goods",
+   "Alfawzaan's Store Unilorin"
+  ],
+  "invoices": {
+   "1791": {
+    "location": "Alfawzaan's Store Tanke",
+    "date": "2026-12-24",
+    "time_as_displayed": "20:42",
+    "status": "Paid",
+    "amount": 11500,
+    "invoice_lines": 3,
+    "url": "https://app.prokip.africa/sells/75890743",
+    "payment_method": "Other",
+    "note": "Posted on 24 December 2026 in Tanke for row 1 at the written 4,500 as Barakat Genie Collection 25Ml. Rows 2 and 4 were added on 25 December 2026 after user confirmation: row 2 Jadow Surrati oil as SURRATI 6MLS OIL at 3,000 and row 4 Genie Mousuf Aliya as MOUSUF GENIE 50ML at 4,000. Invoice now 3 lines, 11,500."
+   },
+   "1792": {
+    "location": "Extra Goods (Both Locations)",
+    "date": "2026-12-24",
+    "time_as_displayed": "20:43",
+    "status": "Paid",
+    "amount": 17000,
+    "invoice_lines": 1,
+    "url": "https://app.prokip.africa/sells/75891069",
+    "payment_method": "Other",
+    "note": "Tanke sale from this photo, row 3 Mousuf Brown 100ml recorded cross-location in Extra Goods (Both Locations) on 24 December 2026 at the written 17,000 as Mousuf 100ml Brown (SKU 6220664, stock 1, list 18,000). Source location is Tanke; invoice location is Extra Goods. Tanke MOUSUF BROWN 100ML had zero stock."
+   }
+  },
+  "notes": [
+   "No invoice existed for 24 December 2026 in Tanke or Extra Goods before this run.",
+   "Row 1 Genie Bakkarat 25ml Satin oud 4,500: Tanke Barakat Genie Collection 25Ml (SKU 4256669, stock 29, list 3,500) per the approved Genie Bakkarat rule.",
+   "Row 2 Jadow Surrati oil 6ml 3,000: no Jadow listing in Tanke or Extra Goods; generic Tanke SURRATI 6MLS OIL (SKU 4269198) exists. Kept pending for the user.",
+   "Row 3 Mousuf Brown 100ml 17,000: Tanke MOUSUF BROWN 100ML (SKU 4262502) has zero stock; Extra Goods Mousuf 100ml Brown (SKU 6220664, stock 1, list 18,000) recorded cross-location on invoice 1792.",
+   "Row 4 Genie Mousuf Aliya 50ml 4,000: no Mousuf Aliya listing. Closest Tanke item is MOUSUF GENIE 50ML (SKU 4285749). Kept pending for the user.",
+   "Payment column mixes moniepoint, Keemah and Scentique, so both invoices use Other.",
+   "On 25 December 2026 the user confirmed row 2 Jadow Surrati oil is SURRATI 6MLS OIL at 3,000 and row 4 Genie Mousuf Aliya is MOUSUF GENIE 50ML at 4,000; both added to invoice 1791 (now 11,500, 3 lines)."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "name",
+   "written": "Satin oud",
+   "note": "Satin written above 25ml and oud written after 25ml."
+  },
+  {
+   "rows": [
+    1
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 1."
+  },
+  {
+   "rows": [
+    3
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint / Keemah",
+   "note": "Moniepoint and Keemah written beside row 3."
+  },
+  {
+   "rows": [
+    4
+   ],
+   "column": "name",
+   "written": "50ml",
+   "note": "50ml written above Aliya."
+  },
+  {
+   "rows": [
+    4
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint / Scentique",
+   "note": "Moniepoint and Scentique written beside row 4."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": "Genie",
+   "item_as_written": "Genie Bakkarat 25ml Satin oud",
+   "item": "Barakat Genie Collection 25 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4500,
+   "written": "4,500",
+   "note": "Posted on 24 December 2026 in Tanke on invoice 1791 as Barakat Genie Collection 25Ml (SKU 4256669, stock 29, list 3,500) at the written 4,500. Satin oud and the written prefix Genie are kept as variant notes.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1791",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Barakat Genie Collection 25Ml",
+    "sku": "4256669",
+    "status": "recorded",
+    "variation_id": 4600268
+   },
+   "website_order": {
+    "order_id": "f5ae0817-eb39-4fe1-b848-921a1895714c",
+    "order_ref": "Order #f5ae0817",
+    "outlet": "tanke",
+    "product": "Barakat Genie Collection 25Ml",
+    "website_product_id": "c63d81ca-e756-48cd-bd6a-d5839036432c",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 4500,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:29:42.643333+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 2,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Jadow Surrati oil 6ml",
+   "item": "Surrati 6 ml oil",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 3000,
+   "written": "3,000",
+   "note": "Confirmed by the user on 25 December 2026 as Surrati 6ml oils. Added to Tanke invoice 1791 as SURRATI 6MLS OIL (SKU 4269198, list 2,000) at the written 3,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1791",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "SURRATI 6MLS OIL",
+    "sku": "4269198",
+    "status": "recorded",
+    "variation_id": 4612868
+   },
+   "website_order": {
+    "order_id": "f5ae0817-eb39-4fe1-b848-921a1895714c",
+    "order_ref": "Order #f5ae0817",
+    "outlet": "tanke",
+    "product": "SURRATI 6ML NEW",
+    "website_product_id": "272bf0f7-12cb-4598-b763-2e9f8457e046",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 3000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:29:42.643333+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 3,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": null,
+   "item_as_written": "Mousuf Brown 100ml",
+   "item": "Mousuf 100 ml Brown",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 17000,
+   "written": "17,000",
+   "note": "Tanke MOUSUF BROWN 100ML (SKU 4262502) has zero stock on 24 December 2026. Extra Goods (Both Locations) has Mousuf 100ml Brown (SKU 6220664, stock 1, list 18,000); recorded on 24 December 2026 cross-location in Extra Goods on invoice 1792 at the written 17,000. Source location is Tanke; invoice location is Extra Goods.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1792",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Mousuf 100ml Brown",
+    "sku": "6220664",
+    "status": "recorded_cross_location",
+    "variation_id": 6635586
+   },
+   "website_order": {
+    "order_id": "f5ae0817-eb39-4fe1-b848-921a1895714c",
+    "order_ref": "Order #f5ae0817",
+    "outlet": "tanke",
+    "product": "MOUSUF BROWN 100ML",
+    "website_product_id": "316957fa-3907-4378-90f4-d93d72fccf0c",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 17000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:29:42.643333+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  },
+  {
+   "record_number": 4,
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "name": "Genie",
+   "item_as_written": "Genie Mousuf Aliya 50ml",
+   "item": "Mousuf Genie 50 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4000,
+   "written": "4,000",
+   "note": "Confirmed by the user on 25 December 2026 as Mousuf Genie 50ml. Added to Tanke invoice 1791 as MOUSUF GENIE 50ML (SKU 4285749, list 6,000) at the written 4,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1791",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "MOUSUF GENIE 50ML",
+    "sku": "4285749",
+    "status": "recorded",
+    "variation_id": 4630218
+   },
+   "website_order": {
+    "order_id": "f5ae0817-eb39-4fe1-b848-921a1895714c",
+    "order_ref": "Order #f5ae0817",
+    "outlet": "tanke",
+    "product": "MOUSUF 50ML GENIE",
+    "website_product_id": "9ef9601f-4960-409b-8033-90797f118932",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 4000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T09:29:42.643333+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet for the handwritten 24 December 2026 row at the written amount."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-25",
+  "orders": {
+   "f5ae0817-eb39-4fe1-b848-921a1895714c": {
+    "order_ref": "Order #f5ae0817",
+    "outlet": "tanke",
+    "created_at": "2026-12-25T09:29:42.643333+00:00",
+    "total_amount": 28500,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "Barakat Genie Collection 25Ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 4500
+     },
+     {
+      "row": 2,
+      "product": "SURRATI 6ML NEW",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 3000
+     },
+     {
+      "row": 3,
+      "product": "MOUSUF BROWN 100ML",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 17000
+     },
+     {
+      "row": 4,
+      "product": "MOUSUF 50ML GENIE",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 4000
+     }
+    ],
+    "daily_sales_date": "2026-12-25",
+    "note": "All ready rows of the photo recorded in one Tanke website order at the written amounts; grades per the Prokip invoice location."
+   }
+  }
+ }
+}

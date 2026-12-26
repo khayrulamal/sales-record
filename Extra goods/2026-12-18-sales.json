@@ -1,0 +1,113 @@
+{
+  "source_image": "IMG-20261218-WA0001.jpg",
+  "date_as_written": "18th Dec, friday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 1000,
+    "recorded_lines": 1,
+    "recorded_amount": 1000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-18",
+    "checked_through": "2026-12-18",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Tanke"
+    ],
+    "invoices": {
+      "1760": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-18",
+        "time_as_displayed": "21:05",
+        "status": "Paid",
+        "amount": 1000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/74475091",
+        "payment_method": "Cash",
+        "note": "Tanke sale from this Extra goods photo (source store Tanke), row 1 Honey in bottle 1,000, posted on 18 December 2026 as Al burj Honey small (SKU 4256624, stock 35, list 1,000) at the written 1,000. The user confirmed on 18 December 2026 that Honey in bottle is Al burj Honey small. The earlier Extra Goods invoice 1758 (Filled honey smallest size, 1,000) was deleted before reposting here."
+      }
+    },
+    "notes": [
+      "Extra Goods photo, source store Tanke. Row 1 Honey in bottle has no size written.",
+      "The user confirmed on 18 December 2026 that Honey in bottle is Al burj Honey small. That item is stocked in Tanke (SKU 4256624, stock 35, list 1,000), and Tanke has the same written 1,000. The row was first posted in Extra Goods as Filled honey smallest size on invoice 1758 (list 500); that invoice was deleted and the sale reposted in Tanke on invoice 1760 at the written 1,000.",
+      "The right margin reads Manage / Kash (first word tentative). Kash is treated as Cash, so invoice 1760 uses Cash."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "right margin",
+      "written": "Manage / Kash (first word tentative)",
+      "note": "The second word is read as Kash (cash); the first word is unclear and may be a name."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "name": null,
+      "item_as_written": "Honey in bottle",
+      "item": "Al burj Honey small",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": "Posted on 18 December 2026 on Tanke invoice 1760 as Al burj Honey small (SKU 4256624, stock 35) at the written 1,000. The user confirmed on 18 December 2026 that written Honey in bottle is Al burj Honey small. The list price is 1,000. Extra Goods invoice 1758, where the row had been posted as Filled honey smallest size, was deleted.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1760",
+        "location": "Alfawzaan's Store Tanke",
+        "item": "Al burj Honey small",
+        "sku": "4256624",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "3a3f18b7-d0c0-4b82-967c-fceeff6e8de2",
+        "order_ref": "Order #3a3f18b7",
+        "outlet": "tanke",
+        "product": "Al burj Honey small",
+        "website_product_id": "fea9311e-0235-41fe-8a55-843b23f5c403",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:05:24.97369+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-18 Extra goods row 1 (2026-12-18-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "3a3f18b7-d0c0-4b82-967c-fceeff6e8de2": {
+        "order_ref": "Order #3a3f18b7",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:05:24.97369+00:00",
+        "verified_at": "2026-12-23T11:05:24.97369+00:00",
+        "total_amount": 1000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Al burj Honey small",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-18 Extra goods handwritten sales (2026-12-18-sales.json) rows 1. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

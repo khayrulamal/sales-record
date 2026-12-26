@@ -7,10 +7,10 @@
     "sale_lines": 4,
     "units": 4,
     "written_total": 76000,
-    "recorded_lines": 2,
-    "recorded_amount": 29000,
-    "pending_lines": 2,
-    "pending_amount": 47000
+    "recorded_lines": 3,
+    "recorded_amount": 60000,
+    "pending_lines": 1,
+    "pending_amount": 16000
   },
   "prokip_comparison": {
     "checked_from": "2026-12-15",
@@ -25,18 +25,18 @@
         "date": "2026-12-15",
         "time_as_displayed": "21:00",
         "status": "Paid",
-        "amount": 29000,
-        "invoice_lines": 2,
+        "amount": 60000,
+        "invoice_lines": 3,
         "url": "https://app.prokip.africa/sells/preview/74252928",
         "payment_method": "Other",
-        "note": "Posted on 16 December 2026 for rows 1 and 4: OUD MOOD 100ML at 25,000 and Dove Spray at 4,000."
+        "note": "Posted on 16 December 2026 for rows 1, 2 and 4: OUD MOOD 100ML at 25,000, Anghaam Lattafa at 31,000 and Dove Spray at 4,000. Row 2 was added to INV-1741 on 16 December 2026 after the user approved Anghaam Lattafa as the Angham alias."
       }
     },
     "notes": [
       "No invoice existed for 15 December in any store when this photo was read.",
-      "Rows 2 and 3 are pending and listed in pending-prokip-sales.csv: Angham 100 ml has no Tanke or Extra Goods listing, and Philos Pura 100 ml has zero stock in Tanke.",
+      "Row 3 is pending and listed in pending-prokip-sales.csv: Philos Pura 100 ml has zero stock in Tanke.",
       "A fully crossed-out line between rows 2 and 3 is left out of the rows and the total. It reads Oud Mood ... 100ml with maison Alhambra written under it.",
-      "The sheet total is 76,000: 29,000 on INV-1741, 31,000 pending for Angham and 16,000 pending for Philos Pura.",
+      "The sheet total is 76,000: 60,000 on INV-1741 and 16,000 pending for Philos Pura.",
       "Special Goods was not checked for these rows; no row points to that stock location."
     ]
   },
@@ -111,6 +111,20 @@
         "item": "OUD MOOD 100ML",
         "sku": "4262564",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "6f1b0756-8b64-4fb5-b4e3-43f2acf98b32",
+        "order_ref": "Order #6f1b0756",
+        "outlet": "tanke",
+        "product": "OUD MOOD 100ML",
+        "website_product_id": "b3faa832-22b6-40bd-b439-99738b9eaba6",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 25000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T17:36:20.79506+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 1 (2026-12-15-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -124,12 +138,28 @@
       "unit_price_stated": null,
       "amount": 31000,
       "written": "31,000",
-      "note": "Not recorded. Tanke and Extra Goods have no Angham listing. Special Goods has Angham 100ML (SKU 5723822) at 28,000 with zero stock, but a Tanke sale must not be recorded in Special Goods.",
-      "question": "Angham Lattafa 100 ml, written 31,000, has no listing in Tanke or Extra Goods. Special Goods has Angham 100ML at 28,000 with zero stock. Should the row wait for Tanke stock, or is the item another product?",
-      "prokip_match": null,
-      "prokip_pending": {
-        "status": "pending_upload",
-        "reason": "No Angham listing in Tanke or Extra Goods. Special Goods has Angham 100ML (SKU 5723822) with zero stock and is not a valid location for a Tanke sale."
+      "note": "Posted on INV-1741 as Anghaam Lattafa (SKU 4256640, stock 1). The user confirmed on 16 December 2026 that Angham lattafa 100ml is Anghaam Lattafa. The written 31,000 was kept; the listing price is 40,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1741",
+        "location": "Tanke",
+        "item": "Anghaam Lattafa",
+        "sku": "4256640",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "230cc302-0b3b-4e2b-a1cf-4ee0cdcbdfb1",
+        "order_ref": "Order #230cc302",
+        "outlet": "tanke",
+        "product": "Angham 100ML",
+        "website_product_id": "6212660c-dba8-4db9-af2c-28dae81b1b86",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 31000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:59:20.281733+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-15 Tanke row 2 (2026-12-15-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -171,7 +201,52 @@
         "item": "Dove Spray",
         "sku": "5867954",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "230cc302-0b3b-4e2b-a1cf-4ee0cdcbdfb1",
+        "order_ref": "Order #230cc302",
+        "outlet": "tanke",
+        "product": "Dove Spray",
+        "website_product_id": "4214aa21-5936-4183-8112-72f5e7abe0a9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:59:20.281733+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-15 Tanke row 4 (2026-12-15-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "230cc302-0b3b-4e2b-a1cf-4ee0cdcbdfb1": {
+        "order_ref": "Order #230cc302",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:59:20.281733+00:00",
+        "verified_at": "2026-12-23T10:59:20.281733+00:00",
+        "total_amount": 35000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 2,
+            "product": "Angham 100ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 31000
+          },
+          {
+            "row": 4,
+            "product": "Dove Spray",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-15 Tanke handwritten sales (2026-12-15-sales.json) rows 2, 4. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

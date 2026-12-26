@@ -72,7 +72,45 @@
         "location": "Alfawzaan's Store Tanke",
         "url": "https://app.prokip.africa/sells/preview/74057224",
         "note": "Tanke invoice confirmed by the user on 14 December 2026 after the alarm. The alarm flag stays on this row."
+      },
+      "website_order": {
+        "order_id": "8e5b8fc5-ee0d-4987-859d-9dea4bf442dc",
+        "order_ref": "Order #8e5b8fc5",
+        "outlet": "tanke",
+        "product": "Musammam white 100ml",
+        "website_product_id": "b66cccd3-6bca-4652-b3da-5129bacb5fbf",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 43000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:57:02.085819+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-13 Special goods row 1 (2026-12-13-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "8e5b8fc5-ee0d-4987-859d-9dea4bf442dc": {
+        "order_ref": "Order #8e5b8fc5",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:57:02.085819+00:00",
+        "verified_at": "2026-12-23T10:57:02.085819+00:00",
+        "total_amount": 43000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Musammam white 100ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 43000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-13 Special goods handwritten sales (2026-12-13-sales.json) rows 1. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

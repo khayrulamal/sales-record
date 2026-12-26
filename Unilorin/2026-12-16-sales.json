@@ -1,0 +1,112 @@
+{
+  "source_image": "IMG-20261216-WA0017.jpg",
+  "date_as_written": "16/12/2026",
+  "location": "Unilorin",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 5000,
+    "recorded_lines": 1,
+    "recorded_amount": 5000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-16",
+    "checked_through": "2026-12-16",
+    "checked_locations": [
+      "Unilorin",
+      "Extra Goods (Both Locations)"
+    ],
+    "invoices": {
+      "INV-1748": {
+        "location": "Alfawzaan's Store Unilorin",
+        "date": "2026-12-16",
+        "time_as_displayed": "22:20",
+        "status": "Paid",
+        "amount": 5000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/preview/74306515",
+        "payment_method": "Bank Transfer",
+        "note": "Posted on 16 December 2026 for row 1: MUSK TAHARA 4 IN 1 at 5,000."
+      }
+    },
+    "notes": [
+      "Unilorin lists MUSK TAHARA 4 IN 1 (SKU 4298589, stock 3) at 5,000 and MUSK TAHARA NASEEM 24ML (SKU 4298590, stock 9) at 5,000. The written 4in1 selects MUSK TAHARA 4 IN 1.",
+      "The Transfer column is ticked and the Cash column is scribbled out, so the invoice payment is Bank Transfer, as on the other Unilorin invoices.",
+      "No other rows are written on this sheet. A clipped fragment of a previous page appears at the top edge and is not part of this sale."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "Transfer / Cash",
+      "written": "Transfer ticked; Cash crossed out",
+      "note": "The Transfer column has a tick mark; the Cash column is scribbled out."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Musk Tahara 4in1 24ml",
+      "item": "Musk Tahara 4 in 1 24 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 5000,
+      "written": "5000",
+      "note": "Posted on INV-1748 as MUSK TAHARA 4 IN 1 (SKU 4298589, stock 3). The written 4in1 selects this listing over MUSK TAHARA NASEEM 24ML. The listing price is 5,000, the same as the written amount.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1748",
+        "location": "Unilorin",
+        "item": "MUSK TAHARA 4 IN 1",
+        "sku": "4298589",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "8c72a35d-9209-4f08-8ad6-63b29c0cdaf4",
+        "order_ref": "Order #8c72a35d",
+        "outlet": "unilorin",
+        "product": "Musk Tahara 4 in 1",
+        "website_product_id": "c7f4a911-b499-4104-aeda-c1d4f7203e55",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:02:08.405682+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Unilorin row 1 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "8c72a35d-9209-4f08-8ad6-63b29c0cdaf4": {
+        "order_ref": "Order #8c72a35d",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T11:02:08.405682+00:00",
+        "verified_at": "2026-12-23T11:02:08.405682+00:00",
+        "total_amount": 5000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Musk Tahara 4 in 1",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-16 Unilorin handwritten sales (2026-12-16-sales.json) rows 1. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

@@ -101,6 +101,20 @@
         "item": "Victory 100ml",
         "sku": "6764789",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "64812e73-5c52-4414-b1e6-c8fb2b1d58e8",
+        "order_ref": "Order #64812e73",
+        "outlet": "tanke",
+        "product": "Victory 100ml",
+        "website_product_id": "d5d27109-81d0-4036-8a8a-61ae55549a67",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 8000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:35:08.232554+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 1 (2026-12-13-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -121,6 +135,20 @@
         "item": "Storm Men/Ladies 250ml",
         "sku": "6219534",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "e1d5b384-a26f-43cb-974f-dccb77f3d20d",
+        "order_ref": "Order #e1d5b384",
+        "outlet": "tanke",
+        "product": "Storm Men/Ladies 250ML",
+        "website_product_id": "37af89b2-5bac-4347-9a4e-4984f9b82c65",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:57:26.286017+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-13 Tanke row 2 (2026-12-13-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -141,6 +169,20 @@
         "item": "Genie oil 5Ml",
         "sku": "4262426",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "e1d5b384-a26f-43cb-974f-dccb77f3d20d",
+        "order_ref": "Order #e1d5b384",
+        "outlet": "tanke",
+        "product": "Genie oil 5Ml",
+        "website_product_id": "5ddbb96d-43c8-4d98-9ee6-c8d94deafd9e",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:57:26.286017+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-13 Tanke row 3 (2026-12-13-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -161,7 +203,59 @@
         "item": "Lasgidi Mist Newest",
         "sku": "4262470",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "e1d5b384-a26f-43cb-974f-dccb77f3d20d",
+        "order_ref": "Order #e1d5b384",
+        "outlet": "tanke",
+        "product": "Lasgidi Mist Newest",
+        "website_product_id": "263c6d1a-0ca7-4628-a2e6-c46a52b6bb33",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 3200,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:57:26.286017+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-13 Tanke row 4 (2026-12-13-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "e1d5b384-a26f-43cb-974f-dccb77f3d20d": {
+        "order_ref": "Order #e1d5b384",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:57:26.286017+00:00",
+        "verified_at": "2026-12-23T10:57:26.286017+00:00",
+        "total_amount": 7200,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 2,
+            "product": "Storm Men/Ladies 250ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3000
+          },
+          {
+            "row": 3,
+            "product": "Genie oil 5Ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1000
+          },
+          {
+            "row": 4,
+            "product": "Lasgidi Mist Newest",
+            "grade": "normal",
+            "quantity": 2,
+            "unit_price": 3200
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-13 Tanke handwritten sales (2026-12-13-sales.json) rows 2, 3, 4. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

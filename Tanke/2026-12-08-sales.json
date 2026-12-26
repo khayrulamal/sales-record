@@ -91,6 +91,20 @@
         "item": "Amani Nazeem 24Ml",
         "sku": "4256630",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "5d029d16-babc-413d-9ed8-3675acdfbed9",
+        "order_ref": "Order #5d029d16",
+        "outlet": "tanke",
+        "product": "AMANI NASEEM 24ML",
+        "website_product_id": "110150ed-c270-4234-8b13-0877b41d70bb",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:48:34.177713+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Tanke row 1 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -111,6 +125,20 @@
         "item": "Karis Spray",
         "sku": "5991195",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "5d029d16-babc-413d-9ed8-3675acdfbed9",
+        "order_ref": "Order #5d029d16",
+        "outlet": "tanke",
+        "product": "Karis Spray 200ml",
+        "website_product_id": "214a6c23-315b-4685-bf05-b0f47e014d80",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3300,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:48:34.177713+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Tanke row 2 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -131,6 +159,20 @@
         "item": "Lattafa 200ml Spray Latest",
         "sku": "4262471",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "5d029d16-babc-413d-9ed8-3675acdfbed9",
+        "order_ref": "Order #5d029d16",
+        "outlet": "tanke",
+        "product": "LATTAFA 200ML SPRAY",
+        "website_product_id": "86ad81b2-7324-40e0-8ae0-9991054bc29c",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:48:34.177713+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Tanke row 3 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -151,6 +193,20 @@
         "item": "Nivea Roll on Newest",
         "sku": "4262536",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "5d029d16-babc-413d-9ed8-3675acdfbed9",
+        "order_ref": "Order #5d029d16",
+        "outlet": "tanke",
+        "product": "Nivea Roll on Newest 50ML",
+        "website_product_id": "b18e5fa5-aade-4c59-8e8e-6e2aa7a21fa0",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:48:34.177713+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Tanke row 4 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -171,6 +227,20 @@
         "item": "Mukhallat Naseem 24ml new",
         "sku": "4262514",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "5d029d16-babc-413d-9ed8-3675acdfbed9",
+        "order_ref": "Order #5d029d16",
+        "outlet": "tanke",
+        "product": "Mukhallat Naseem 24ml new",
+        "website_product_id": "c81e1dcd-de97-4d77-b8b4-18b6046786b4",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:48:34.177713+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-08 Tanke row 5 (2026-12-08-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -194,5 +264,57 @@
         "edit_invoice": "INV-1709"
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "5d029d16-babc-413d-9ed8-3675acdfbed9": {
+        "order_ref": "Order #5d029d16",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:48:34.177713+00:00",
+        "verified_at": "2026-12-23T10:48:34.177713+00:00",
+        "total_amount": 18800,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "AMANI NASEEM 24ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 2,
+            "product": "Karis Spray 200ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3300
+          },
+          {
+            "row": 3,
+            "product": "LATTAFA 200ML SPRAY",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 4,
+            "product": "Nivea Roll on Newest 50ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 2500
+          },
+          {
+            "row": 5,
+            "product": "Mukhallat Naseem 24ml new",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-08 Tanke handwritten sales (2026-12-08-sales.json) rows 1, 2, 3, 4, 5. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

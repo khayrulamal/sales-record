@@ -127,6 +127,20 @@
         "item": "Victory 100ml",
         "sku": "6764789",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "fd9bac70-5c41-4dd9-97dc-b96ec2fb9b9b",
+        "order_ref": "Order #fd9bac70",
+        "outlet": "tanke",
+        "product": "Victory 100ml",
+        "website_product_id": "d5d27109-81d0-4036-8a8a-61ae55549a67",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 8000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:34:11.905187+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 1 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -147,6 +161,20 @@
         "item": "TAG ROLL ON",
         "sku": "4269201",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "TAG ROLL ON",
+        "website_product_id": "c567af67-1d4c-4292-bd5d-3c15f4a4a3e6",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 2 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -167,6 +195,20 @@
         "item": "Lasgidi Mist Newest",
         "sku": "4262470",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "Lasgidi Mist Newest",
+        "website_product_id": "263c6d1a-0ca7-4628-a2e6-c46a52b6bb33",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1600,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 3 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -187,6 +229,20 @@
         "item": "Ikeda 120ml",
         "sku": "5604542",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "Ikeda 120ml",
+        "website_product_id": "dbb4d813-3232-4811-98a4-e7b1873bd354",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 12000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 4 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -207,6 +263,20 @@
         "item": "Nivea Spray B",
         "sku": "4262537",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "ee4812af-5ca9-4d77-ad3a-e9c9c07f934c",
+        "order_ref": "Order #ee4812af",
+        "outlet": "tanke",
+        "product": "NIVEA SPRAYS A",
+        "website_product_id": "b018038d-8be5-499a-be44-96aedffc868a",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:53:40.59887+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 5 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -227,6 +297,20 @@
         "item": "Nedens Diffuser",
         "sku": "5604534",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "Nedens Diffuser",
+        "website_product_id": "5b1b311c-6de7-4f5d-8346-5973d0731fe5",
+        "grade": "extra",
+        "quantity": 3,
+        "unit_price": 21000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 6 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -247,6 +331,20 @@
         "item": "Neden Diffuser 525ml Big",
         "sku": "6764873",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "77c26526-6358-436b-bcd4-9823689c4a7b",
+        "order_ref": "Order #77c26526",
+        "outlet": "tanke",
+        "product": "Neden Diffuser 525ml Big",
+        "website_product_id": "609ec147-d5eb-4091-a58b-57aba5dcd251",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 20000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:54:50.502725+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 7 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -267,6 +365,20 @@
         "item": "Hayaati Official Crystal Series",
         "sku": "4751241",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "Hayaati Official Crystal Series 30ml",
+        "website_product_id": "d8311412-e8f9-4c3d-85fa-a284dfc82e23",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 6500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 8 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -287,6 +399,20 @@
         "item": "Ikeda 60ml",
         "sku": "5604543",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "Ikeda 60ml",
+        "website_product_id": "bce39665-1334-4957-a327-7e8856979cb8",
+        "grade": "extra",
+        "quantity": 2,
+        "unit_price": 16000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 9 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -307,6 +433,20 @@
         "item": "Funtime Lube",
         "sku": "6220738",
         "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "Funtime Lube",
+        "website_product_id": "e7b3ba55-7371-4d50-b756-9bbd427515fc",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 10 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -328,6 +468,20 @@
         "sku": "4334117",
         "status": "recorded",
         "url": "https://app.prokip.africa/sells/preview/74075379"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "Genie O clock",
+        "website_product_id": "dac96867-84f8-4521-adc5-084f746fb7a9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 11 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -350,6 +504,20 @@
         "status": "recorded",
         "url": "https://app.prokip.africa/sells/preview/74070526",
         "note": "Separate invoice because the INV-1710 update did not persist."
+      },
+      "website_order": {
+        "order_id": "d780c19d-d26d-41bc-ac1a-a9b9dda6617a",
+        "order_ref": "Order #d780c19d",
+        "outlet": "tanke",
+        "product": "Victory 100ml",
+        "website_product_id": "d5d27109-81d0-4036-8a8a-61ae55549a67",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 8000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:58:29.70277+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 12 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -370,6 +538,20 @@
         "item": "RIGGS SPRAY LATEST",
         "sku": "4269158",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "RIGGS SPRAY LATEST",
+        "website_product_id": "cec85cf4-bda8-46ae-8348-198a658c8ba9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3300,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 13 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -390,6 +572,20 @@
         "item": "Black Oud Naseem 24Ml",
         "sku": "4256679",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "Black Oud Naseem 24Ml",
+        "website_product_id": "0a38eade-22dc-4387-8942-1ea62c8cfeb2",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 14 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -410,6 +606,20 @@
         "item": "French Coffee 50ml Main",
         "sku": "4334121",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "French Coffee 50ml Main",
+        "website_product_id": "0466756f-558d-40d4-a7d7-f2160991b086",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 6000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 15 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -430,7 +640,122 @@
         "item": "Nivea Roll on Newest",
         "sku": "4262536",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "98aba875-77b8-4827-87c2-3e06eb8f7df6",
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "product": "Nivea Roll on Newest 50ML",
+        "website_product_id": "b18e5fa5-aade-4c59-8e8e-6e2aa7a21fa0",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Tanke row 16 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "98aba875-77b8-4827-87c2-3e06eb8f7df6": {
+        "order_ref": "Order #98aba875",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:51:57.977788+00:00",
+        "verified_at": "2026-12-23T10:51:57.977788+00:00",
+        "total_amount": 81900,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 2,
+            "product": "TAG ROLL ON",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1500
+          },
+          {
+            "row": 3,
+            "product": "Lasgidi Mist Newest",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1600
+          },
+          {
+            "row": 4,
+            "product": "Ikeda 120ml",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 12000
+          },
+          {
+            "row": 6,
+            "product": "Nedens Diffuser",
+            "grade": "extra",
+            "quantity": 3,
+            "unit_price": 21000
+          },
+          {
+            "row": 8,
+            "product": "Hayaati Official Crystal Series 30ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 6500
+          },
+          {
+            "row": 9,
+            "product": "Ikeda 60ml",
+            "grade": "extra",
+            "quantity": 2,
+            "unit_price": 16000
+          },
+          {
+            "row": 10,
+            "product": "Funtime Lube",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 11,
+            "product": "Genie O clock",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3500
+          },
+          {
+            "row": 13,
+            "product": "RIGGS SPRAY LATEST",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3300
+          },
+          {
+            "row": 14,
+            "product": "Black Oud Naseem 24Ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 15,
+            "product": "French Coffee 50ml Main",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 6000
+          },
+          {
+            "row": 16,
+            "product": "Nivea Roll on Newest 50ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 2500
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-09 Tanke handwritten sales (2026-12-09-sales.json) rows 2, 3, 4, 6, 8, 9, 10, 11, 13, 14, 15, 16. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

@@ -94,6 +94,20 @@
         "item": "NASEEM AIR FREHNERS 300ML",
         "sku": "4298593",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "bae346b4-8c87-4998-b836-1bbc6f1933df",
+        "order_ref": "Order #bae346b4",
+        "outlet": "unilorin",
+        "product": "NASEEM AIR FREHNERS 300ML",
+        "website_product_id": "88f8b3c8-535b-4c41-89aa-d3ffa0ec27ee",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 7000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:52:51.341719+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Unilorin row 1 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -114,6 +128,20 @@
         "item": "FEBREZE AIR FRESHNER",
         "sku": "4298499",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "bae346b4-8c87-4998-b836-1bbc6f1933df",
+        "order_ref": "Order #bae346b4",
+        "outlet": "unilorin",
+        "product": "Febreze Air Freshner",
+        "website_product_id": "dd3ca534-8089-472e-92a4-b1b59e46f822",
+        "grade": "normal",
+        "quantity": 3,
+        "unit_price": 19500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:52:51.341719+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Unilorin row 2 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -134,6 +162,20 @@
         "item": "CONFETTI SPRAY",
         "sku": "4298479",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "bae346b4-8c87-4998-b836-1bbc6f1933df",
+        "order_ref": "Order #bae346b4",
+        "outlet": "unilorin",
+        "product": "CONFETTI SPRAY",
+        "website_product_id": "d309fdfd-0ef5-4148-9211-a0303c91deb3",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:52:51.341719+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Unilorin row 3 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -154,7 +196,66 @@
         "item": "DOVE SPRAY",
         "sku": "4298487",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "bae346b4-8c87-4998-b836-1bbc6f1933df",
+        "order_ref": "Order #bae346b4",
+        "outlet": "unilorin",
+        "product": "Dove Spray",
+        "website_product_id": "4214aa21-5936-4183-8112-72f5e7abe0a9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:52:51.341719+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-09 Unilorin row 4 (2026-12-09-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "bae346b4-8c87-4998-b836-1bbc6f1933df": {
+        "order_ref": "Order #bae346b4",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T10:52:51.341719+00:00",
+        "verified_at": "2026-12-23T10:52:51.341719+00:00",
+        "total_amount": 35000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "NASEEM AIR FREHNERS 300ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 7000
+          },
+          {
+            "row": 2,
+            "product": "Febreze Air Freshner",
+            "grade": "normal",
+            "quantity": 3,
+            "unit_price": 19500
+          },
+          {
+            "row": 3,
+            "product": "CONFETTI SPRAY",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3500
+          },
+          {
+            "row": 4,
+            "product": "Dove Spray",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-09 Unilorin handwritten sales (2026-12-09-sales.json) rows 1, 2, 3, 4. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

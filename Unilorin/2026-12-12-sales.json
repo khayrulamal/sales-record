@@ -64,7 +64,45 @@
         "item": "MUFADDAL NASEEM 24ML",
         "sku": "4298584",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "fddc3fab-99f0-4df1-82c7-3d6197fa57c2",
+        "order_ref": "Order #fddc3fab",
+        "outlet": "unilorin",
+        "product": "Mufaddal Naseem 24ml",
+        "website_product_id": "0c922e3a-6b00-498d-bdb9-e1c90934db69",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:56:47.817629+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-12 Unilorin row 1 (2026-12-12-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "fddc3fab-99f0-4df1-82c7-3d6197fa57c2": {
+        "order_ref": "Order #fddc3fab",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T10:56:47.817629+00:00",
+        "verified_at": "2026-12-23T10:56:47.817629+00:00",
+        "total_amount": 5000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Mufaddal Naseem 24ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-12 Unilorin handwritten sales (2026-12-12-sales.json) rows 1. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

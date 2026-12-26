@@ -1,0 +1,115 @@
+{
+ "source_image": "IMG-20261223-WA0029.jpg",
+ "date_as_written": "23rd Dec, Wednesday",
+ "location": "Special goods",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 1,
+  "units": 1,
+  "written_total": 25000,
+  "recorded_lines": 1,
+  "recorded_amount": 25000,
+  "pending_lines": 0,
+  "pending_amount": 0
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-23",
+  "checked_through": "2026-12-23",
+  "checked_locations": [
+   "Special Goods",
+   "Extra Goods (Both Locations)",
+   "Alfawzaan's Store Tanke",
+   "Alfawzaan's Store Unilorin"
+  ],
+  "invoices": {
+   "1787": {
+    "location": "Special Goods",
+    "date": "2026-12-23",
+    "time_as_displayed": "22:30",
+    "status": "Paid",
+    "amount": 25000,
+    "invoice_lines": 1,
+    "url": "https://app.prokip.africa/sells/75795186",
+    "payment_method": "Other",
+    "note": "Posted on 23 December 2026 in the Special Goods stock location only for the one row at the written 25,000."
+   }
+  },
+  "notes": [
+   "No invoice existed for 23 December 2026 in Special Goods before this run.",
+   "Row 1 Ameer Al oudh 100ml is written 25,000 and recorded in Special Goods only on invoice 1787 as Ameerul Oud 100ml (SKU 5723816, stock 1, list 32,000).",
+   "The sheet has no payment column; the word in the right margin is unclear, so invoice 1787 uses Other."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "right margin",
+   "written": "maj 5... (unclear)",
+   "note": "One unclear word written in the right margin beside row 1; not a clear payment mode."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "name": null,
+   "item_as_written": "Ameer Al oudh 100ml",
+   "item": "Ameer Al Oud 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 25000,
+   "written": "25,000",
+   "note": "Posted on 23 December 2026 in Special Goods on invoice 1787 as Ameerul Oud 100ml (SKU 5723816, stock 1, list 32,000) at the written 25,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1787",
+    "location": "Special Goods",
+    "item": "Ameerul Oud 100ml",
+    "sku": "5723816",
+    "status": "recorded",
+    "variation_id": 6120826
+   },
+   "website_order": {
+    "order_id": "16b10a6d-a0c2-4277-9221-9e63dc295b42",
+    "order_ref": "Order #16b10a6d",
+    "outlet": "tanke",
+    "product": "AMEER AL OUD 100ML",
+    "website_product_id": "d304083f-d67f-484b-aa29-77ec85d5a408",
+    "grade": "special",
+    "quantity": 1,
+    "unit_price": 25000,
+    "status": "paid_verified",
+    "created_at": "2026-12-23T22:47:48.57078+00:00",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded on the website on 23 December 2026 in the Tanke outlet at the special grade for the handwritten 23 December 2026 Special goods row at the written amount."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-23",
+  "orders": {
+   "16b10a6d-a0c2-4277-9221-9e63dc295b42": {
+    "order_ref": "Order #16b10a6d",
+    "outlet": "tanke",
+    "created_at": "2026-12-23T22:47:48.57078+00:00",
+    "verified_at": "2026-12-23T22:47:48.57078+00:00",
+    "total_amount": 25000,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "AMEER AL OUD 100ML",
+      "grade": "special",
+      "quantity": 1,
+      "unit_price": 25000
+     }
+    ],
+    "daily_sales_date": "2026-12-23",
+    "note": "Special goods 23 December 2026 row 1 recorded on the website at the Tanke special grade and written 25,000."
+   }
+  }
+ }
+}

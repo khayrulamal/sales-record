@@ -2,10 +2,16 @@
 """Record sales in Prokip from an extraction picture. No extra packages needed.
 
 Commands
-  find TERM [--store tanke]        Show products that match TERM.
-  post spec.json [--yes]           Record the sale. Without --yes it only shows
+  find TERM [TERM ...] [--store tanke]  Show products that match each TERM.
+  post spec.json [spec.json ...] [--yes]
+                                   Record the sales. Without --yes it only shows
                                    what it will post.
+  edit spec.json [spec.json ...] [--yes]
+                                   Add confirmed lines to an existing invoice.
+                                   The spec needs sell_id (the /sells/<id> number) and lines.
   list 2026-12-12 [--store tanke]  Show the invoices already made that day.
+
+  All terms or spec files in one run share a single Prokip login.
 
 Login
   The script reads PROKIP_USER and PROKIP_PASS from the environment. If they are
@@ -84,7 +90,7 @@ def login():
         pwd = getpass.getpass("Prokip password: ")
     page = call("/login")[1]
     token = re.search(r'name="_token"[^>]*value="([^"]+)"', page).group(1)
-    final, _ = call("/login", {"_token": token, "username": user, "password": pwd, "type": ""})
+    final, _ = call("/login", {"_token": token, "username": user, "password": pwd})
     if "/login" in final:
         sys.exit("Login failed. Check the username and password.")
     return user
@@ -108,7 +114,7 @@ def search(term, loc, limit=25):
 
 def show(rows):
     for r in rows:
-        print(f"  {r['name']:<42} sku={r.get('sub_sku','')} stock={float(r.get('qty_available',0)):.0f} "
+        print(f"  {r['name']:<42} sku={r.get('sub_sku','')} stock={float(r.get('qty_available') or 0):.0f} "
               f"price={r.get('selling_price','')} var={r.get('variation_id')}")
 
 
@@ -163,7 +169,7 @@ def create(loc, date, lines, note, method, contact):
         "_token": token, "_submission_token": sub.group(1) if sub else "",
         "location_id": loc, "select_location_id": loc, "contact_id": contact,
         "transaction_date": date, "due_date": date.split()[0],
-        "status": "final", "is_direct_sale": "1", "invoice_prefix": "INV-",
+        "status": "final", "is_direct_sale": "0", "invoice_prefix": "",
         "discount_type": "percentage", "discount_amount": "0.00",
         "tax_calculation_amount": "0.00", "tax_rate_id": "", "sell_price_tax": "includes",
         "sale_note": note, "shipping_charges": "0",
@@ -215,6 +221,51 @@ def list_day(day, loc=None):
     return found
 
 
+def parse_invoice_fields(page):
+    """Read the sell edit form fields (name -> value) from the page HTML."""
+    m = re.search(r'<form\b[^>]*id="edit_sell_form".*?</form>', page, re.S)
+    if not m:
+        sys.exit("Could not find the invoice edit form.")
+    form = m.group(0)
+    fields = {}
+    for t in re.finditer(r'<(input|select|textarea)\b[^>]*>', form, re.S):
+        tag = t.group(0)
+        kind = t.group(1)
+        nm = re.search(r'name="([^"]+)"', tag)
+        if not nm:
+            continue
+        name = nm.group(1)
+        if kind == "select":
+            end = form.find("</select>", t.end())
+            inner = form[t.end():end]
+            sel = None
+            for o in re.finditer(r'<option\b[^>]*>', inner):
+                if "selected" in o.group(0):
+                    v = re.search(r'value="([^"]*)"', o.group(0))
+                    sel = v.group(1) if v else ""
+            fields[name] = sel if sel is not None else ""
+        elif kind == "textarea":
+            end = form.find("</textarea>", t.end())
+            fields[name] = form[t.end():end]
+        else:
+            typ = re.search(r'type="([^"]*)"', tag)
+            if typ and typ.group(1) in ("checkbox", "radio") and "checked" not in tag:
+                continue
+            vm = re.search(r'value="([^"]*)"', tag)
+            fields[name] = vm.group(1) if vm else ""
+    return fields
+
+
+def invoice_line_indexes(fields):
+    return sorted({int(m.group(1)) for k in fields
+                   for m in [re.match(r"products\[(\d+)\]", k)] if m})
+
+
+def invoice_total(fields, indexes):
+    return sum(money(fields[f"products[{i}][unit_price]"]) * float(fields[f"products[{i}][quantity]"])
+               for i in indexes)
+
+
 def main():
     if len(sys.argv) < 2:
         print(__doc__)
@@ -229,12 +280,13 @@ def main():
     login()
 
     if cmd == "find":
-        term = args[0]
         locs = [loc_id(store)] if store else [STORES["tanke"], STORES["extra"], STORES["unilorin"], STORES["special"]]
-        for loc in locs:
-            rows = search(term, loc)
-            print(f"== {STORE_NAMES[loc]}")
-            show(rows)
+        for term in args:
+            print(f"### {term}")
+            for loc in locs:
+                rows = search(term, loc)
+                print(f"== {STORE_NAMES[loc]}")
+                show(rows)
         return
 
     if cmd == "list":
@@ -243,34 +295,96 @@ def main():
         return
 
     if cmd == "post":
-        spec = json.load(open(args[0]))
-        top_loc = loc_id(spec.get("store"))
-        date = spec.get("date") or __import__("time").strftime("%m/%d/%Y %H:%M")
-        method = spec.get("payment", "other")
-        contact = str(spec.get("contact_id", WALK_IN_CONTACT))
-        note = spec.get("note", "")
-        groups = {}
-        for ln in spec["lines"]:
-            loc = loc_id(ln.get("store")) if ln.get("store") else top_loc
-            vid, pid, unit, name = resolve(ln, loc)
-            groups.setdefault(loc, []).append({**ln, "variation_id": vid, "product_id": pid,
-                                               "unit_id": unit, "name": name})
-        print(f"\n{spec.get('store','?')} — {date} — {method}")
-        for loc, lines in groups.items():
-            total = sum(money(l["price"]) * float(l["qty"]) for l in lines)
-            print(f"\n{STORE_NAMES[loc]} invoice, {len(lines)} line(s), total {total:,.2f}")
-            for l in lines:
-                print(f"  {l['qty']:>4} x {money(l['price']):>9,.2f}  {l['name']} (var {l['variation_id']})")
-        if "--yes" not in flags:
-            print("\nNot posted. Run again with --yes to post.")
-            return
-        for loc, lines in groups.items():
-            total = create(loc, date, lines, note, method, contact)
-            print(f"\nPosted {STORE_NAMES[loc]} invoice, total {total:,.2f}.")
-            day = "/".join([date.split()[0].split("/")[2], date.split()[0].split("/")[0],
-                            date.split()[0].split("/")[1]])
-            for inv, when, where, t, url in list_day(day, loc)[:3]:
-                print(f"  {inv}  {when}  {t:,.2f}  {url}")
+        for spec_path in args:
+            spec = json.load(open(spec_path))
+            top_loc = loc_id(spec.get("store"))
+            date = spec.get("date") or __import__("time").strftime("%m/%d/%Y %H:%M")
+            method = spec.get("payment", "other")
+            contact = str(spec.get("contact_id", WALK_IN_CONTACT))
+            note = spec.get("note", "")
+            groups = {}
+            for ln in spec["lines"]:
+                loc = loc_id(ln.get("store")) if ln.get("store") else top_loc
+                vid, pid, unit, name = resolve(ln, loc)
+                groups.setdefault(loc, []).append({**ln, "variation_id": vid, "product_id": pid,
+                                                   "unit_id": unit, "name": name})
+            print(f"\n{spec.get('store','?')} — {date} — {method}")
+            for loc, lines in groups.items():
+                total = sum(money(l["price"]) * float(l["qty"]) for l in lines)
+                print(f"\n{STORE_NAMES[loc]} invoice, {len(lines)} line(s), total {total:,.2f}")
+                for l in lines:
+                    print(f"  {l['qty']:>4} x {money(l['price']):>9,.2f}  {l['name']} (var {l['variation_id']})")
+            if "--yes" not in flags:
+                print("\nNot posted. Run again with --yes to post.")
+                continue
+            for loc, lines in groups.items():
+                total = create(loc, date, lines, note, method, contact)
+                print(f"\nPosted {STORE_NAMES[loc]} invoice, total {total:,.2f}.")
+                day = "/".join([date.split()[0].split("/")[2], date.split()[0].split("/")[0],
+                                date.split()[0].split("/")[1]])
+                for inv, when, where, t, url in list_day(day, loc)[:3]:
+                    print(f"  {inv}  {when}  {t:,.2f}  {url}")
+        return
+
+    if cmd == "edit":
+        for spec_path in args:
+            spec = json.load(open(spec_path))
+            sid = str(spec.get("sell_id") or "").strip()
+            if not sid:
+                sys.exit(f"{spec_path}: add sell_id (the number in the /sells/<id> link).")
+            _, page = call(f"/sells/{sid}/edit")
+            fields = parse_invoice_fields(page)
+            loc = fields.get("location_id") or ""
+            if not loc:
+                sys.exit(f"Invoice {sid}: no location_id in the edit form.")
+            idxs = invoice_line_indexes(fields)
+            cur_total = invoice_total(fields, idxs)
+            new_lines = []
+            for ln in spec.get("lines", []):
+                vid, pid, unit, name = resolve(ln, loc)
+                new_lines.append({**ln, "variation_id": vid, "product_id": pid,
+                                  "unit_id": unit, "name": name})
+            print(f"\nInvoice {fields.get('invoice_no', '?')} — "
+                  f"{STORE_NAMES.get(loc, loc)}: {len(idxs)} line(s), total {cur_total:,.2f}")
+            for ln in new_lines:
+                print(f"  add {float(ln['qty']):>4} x {money(ln['price']):>9,.2f}  "
+                      f"{ln['name']} (var {ln['variation_id']})")
+            start = (max(idxs) + 1) if idxs else 0
+            for off, ln in enumerate(new_lines):
+                i = start + off
+                price = money(ln["price"])
+                qty = float(ln["qty"])
+                line = {
+                    "product_id": ln["product_id"], "variation_id": ln["variation_id"],
+                    "quantity": f"{qty:.2f}", "unit_price": f"{price:.2f}",
+                    "unit_price_inc_tax": f"{price:.2f}", "product_type": "single",
+                    "enable_stock": "1", "product_unit_id": ln["unit_id"],
+                    "base_unit_multiplier": "1", "item_tax": "0.00",
+                    "line_discount_type": "fixed", "line_discount_amount": "0.00",
+                    "sell_line_note": ln.get("line_note", ""), "tax_id": "",
+                    "previous_quantity": "0.0000", "last_purchased_price": "",
+                }
+                for key, value in line.items():
+                    fields[f"products[{i}][{key}]"] = value
+            new_total = cur_total + sum(money(l["price"]) * float(l["qty"]) for l in new_lines)
+            fields["final_total"] = f"{new_total:.2f}"
+            fields["payment[0][amount]"] = f"{new_total:.2f}"
+            fields["status"] = "final"
+            fields["contact_id"] = str(WALK_IN_CONTACT)
+            fields["is_save_and_record_payment"] = "1"
+            if spec.get("note"):
+                fields["sale_note"] = spec["note"]
+                fields["payment[0][note]"] = spec["note"]
+            print(f"  new total {new_total:,.2f}")
+            if "--yes" not in flags:
+                print("Not saved. Run again with --yes to save.")
+                continue
+            final, _ = call(f"/pos/{sid}", fields)
+            print(f"Saved invoice {sid}: {final}")
+            _, page2 = call(f"/sells/{sid}/edit")
+            fields2 = parse_invoice_fields(page2)
+            idxs2 = invoice_line_indexes(fields2)
+            print(f"  verified {len(idxs2)} line(s), total {invoice_total(fields2, idxs2):,.2f}")
         return
 
     print(__doc__)

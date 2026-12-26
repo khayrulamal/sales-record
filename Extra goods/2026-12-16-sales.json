@@ -1,0 +1,263 @@
+{
+  "source_image": "IMG-20261216-WA0008.jpg",
+  "date_as_written": "16th Dec, Wednesday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 4,
+    "units": 4,
+    "written_total": 24500,
+    "recorded_lines": 4,
+    "recorded_amount": 24500,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-16",
+    "checked_through": "2026-12-16",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Tanke"
+    ],
+    "invoices": {
+      "INV-1747": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-16",
+        "time_as_displayed": "21:18",
+        "status": "Paid",
+        "amount": 24500,
+        "invoice_lines": 4,
+        "url": "https://app.prokip.africa/sells/preview/74304502",
+        "payment_method": "Other",
+        "note": "Posted on 16 December 2026 for rows 1, 2 and 4: Salah Wrist Watch at 20,000, Net cap at 1,000 and Filled oil 6ml at 1,000. Row 3 Zabeeb big size was added to INV-1747 on 16 December 2026 at the Prokip price of 2,500, quantity 1, after the user confirmed the item is Zabeeb and supplied quantity 1 and the Prokip price."
+      }
+    },
+    "notes": [
+      "Posted on 16 December 2026 in Extra Goods (Both Locations), after Prokip stopped rate limiting requests.",
+      "Row 3 was confirmed by the user on 16 December 2026 as Zabeeb, quantity 1, at the Prokip price of 2,500, and added to INV-1747. The photo had no quantity or amount written for that line.",
+      "The written 1,000 on row 4 was kept against the Filled oil 6ml listing price of 1,500.",
+      "Extra goods photos come from Tanke. Extra Goods was checked first, as the rule requires."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "right margin",
+      "written": "Abu faizan (customer/mode label)",
+      "note": "Name written in the right margin across rows 1 and 2."
+    },
+    {
+      "rows": [
+        3,
+        4
+      ],
+      "column": "right margin",
+      "written": "moniepoint",
+      "note": "Mode of payment marked for rows 3 and 4."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": "Abu faizan (margin note)",
+      "item_as_written": "Al salah Watch",
+      "item": "Al Salah wristwatch",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 20000,
+      "written": "20,000",
+      "note": "Posted on 16 December 2026 in Extra Goods on INV-1747 as Salah Wrist Watch (SKU 6764876) at 20,000. Extra Goods has Salah Wrist Watch (SKU 6764876, stock 19, list price 20,000). Website order #1b859778 (outlet tanke, grade extra, 1 x 20,000 written, paid) created 23 Dec 2026 via direct Supabase route to align website stock with Prokip INV-1747.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1747",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Salah Wrist Watch",
+        "sku": "6764876",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "1b859778-89dc-46c7-9c10-80af0c93d274",
+        "order_ref": "Order #1b859778",
+        "outlet": "tanke",
+        "product": "Salah Wrist Watch",
+        "website_product_id": "c53f3e3f-d41d-42a0-9484-6702b8e20f9a",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 20000,
+        "status": "paid_verified",
+        "verified_at": "2026-12-23",
+        "daily_sales_date": "2026-12-23",
+        "note": "Recorded via direct Supabase route on 23 Dec 2026 to match Prokip INV-1747 (2026-12-16). Daily Sales groups by website order created date, so it appears on 23 Dec 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": "Abu faizan (margin note)",
+      "item_as_written": "Knitting cap",
+      "item": "Knitting cap",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": "Posted on 16 December 2026 in Extra Goods on INV-1747 as Net cap (SKU 5604519) at 1,000. Knitting cap is recorded as Net cap (SKU 5604519) in Extra Goods, as on 3 December.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1747",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Net cap",
+        "sku": "5604519",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "fbadec0f-541c-43cb-ba48-8483b936fe41",
+        "order_ref": "Order #fbadec0f",
+        "outlet": "tanke",
+        "product": "Net cap",
+        "website_product_id": "5b67423f-2e12-48c8-b708-39455298d63f",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:00:21.877858+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Extra goods row 2 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Zabeeb big size",
+      "item": "Zabeeb big",
+      "quantity": 1,
+      "unit_price_stated": 2500,
+      "amount": 2500,
+      "written": "[blank] (user: 1 x 2,500 Prokip price)",
+      "note": "Initially read as Zabek big size. The user corrected on 16 December 2026 that it is Zabeeb, quantity 1, at the Prokip price of 2,500. The line has no quantity or amount written on the photo (written [blank]). Added to INV-1747 as Zabeeb big (SKU 5604505, stock 107) at 2,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1747",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Zabeeb big",
+        "sku": "5604505",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "fbadec0f-541c-43cb-ba48-8483b936fe41",
+        "order_ref": "Order #fbadec0f",
+        "outlet": "tanke",
+        "product": "Zabeeb big",
+        "website_product_id": "b2bed688-73d6-4aa5-988f-61c512efe953",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 2500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:00:21.877858+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Extra goods row 3 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "6ml undiluted oil",
+      "item": "Undiluted oil 6 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": "Posted on 16 December 2026 in Extra Goods on INV-1747 as Filled oil 6ml (SKU 5604511) at 1,000. Approved alias: Extra Goods item Filled oil 6ml (SKU 5604511). The written 1,000 is kept; the listing price is 1,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1747",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Filled oil 6ml",
+        "sku": "5604511",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "fbadec0f-541c-43cb-ba48-8483b936fe41",
+        "order_ref": "Order #fbadec0f",
+        "outlet": "tanke",
+        "product": "Filled oil 6ml",
+        "website_product_id": "4a4ce5c1-d75d-4a42-bfc9-e4b445fb811f",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:00:21.877858+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Extra goods row 4 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "mode": "direct_supabase",
+    "orders": {
+      "1b859778-89dc-46c7-9c10-80af0c93d274": {
+        "order_ref": "Order #1b859778",
+        "outlet": "tanke",
+        "status": "paid",
+        "total_amount": 20000,
+        "created_at": "2026-12-23T08:40:00+00:00",
+        "verified_at": "2026-12-23T08:40:00+00:00",
+        "daily_sales_date": "2026-12-23",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Salah Wrist Watch",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 20000
+          }
+        ],
+        "note": "Backfill of Extra goods 2026-12-16 row 1 after website product upload; matches Prokip INV-1747."
+      },
+      "fbadec0f-541c-43cb-ba48-8483b936fe41": {
+        "order_ref": "Order #fbadec0f",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:00:21.877858+00:00",
+        "verified_at": "2026-12-23T11:00:21.877858+00:00",
+        "total_amount": 4500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 2,
+            "product": "Net cap",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 1000
+          },
+          {
+            "row": 3,
+            "product": "Zabeeb big",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 2500
+          },
+          {
+            "row": 4,
+            "product": "Filled oil 6ml",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 1000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-16 Extra goods handwritten sales (2026-12-16-sales.json) rows 2, 3, 4. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

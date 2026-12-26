@@ -1,0 +1,352 @@
+{
+  "source_image": "IMG-20261217-WA0007.jpg",
+  "date_as_written": "17th Dec, Thursday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 7,
+    "units": 12,
+    "written_total": 337000,
+    "recorded_lines": 7,
+    "recorded_amount": 337000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-17",
+    "checked_through": "2026-12-18",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin"
+    ],
+    "invoices": {
+      "INV-1751": {
+        "location": "Special Goods",
+        "date": "2026-12-17",
+        "time_as_displayed": "21:34",
+        "status": "Paid",
+        "amount": 337000,
+        "invoice_lines": 7,
+        "url": "https://app.prokip.africa/sells/preview/74418873",
+        "payment_method": "Other",
+        "note": "Posted on 17 December 2026 in the Special Goods stock location only for all seven rows at the written amounts. Row 2 and row 7 are two separate Asad Bourbon lines at 28,500 each."
+      }
+    },
+    "notes": [
+      "Every row is stocked in Special Goods, so all seven are posted in the Special Goods stock location only on INV-1751.",
+      "Row 1 Ameer Al oud 100ml is written 5 x 25,000 = 125,000 and recorded on Ameerul Oud 100ml (SKU 5723816, stock 8, list 32,000) at 5 units for 25,000 each.",
+      "Row 2 Asad Bourbon 100ml is recorded on Asad Bourbon 100ML (SKU 5723777, stock 2, list 30,000) at the written 28,500.",
+      "Row 3 Asad Black lattafa 100ml is recorded on Asad Black 100ML (SKU 5723778, stock 1, list 27,000) at the written 26,000.",
+      "Row 4 Vintage Radio lattafa 100ml is recorded on Vintage Radio 100ml (SKU 5835452, stock 1, list 45,000) at the written 42,000.",
+      "Row 5 Now Pink women 100ml is written 2 x 21,000 = 42,000 and recorded on Now pink 100ml (SKU 5835449, stock 2, list 25,000) at 2 units for 21,000 each.",
+      "Row 6 Musamam Black lattafa 100ml is recorded on Musammam Black 100ml (SKU 5824480, stock 2, list 48,000) at the written 45,000.",
+      "Row 7 Asad Bourbon lattafa is the same listing as row 2, Asad Bourbon 100ML (SKU 5723777), recorded as a separate line at the written 28,500.",
+      "The sheet has no payment column; the word in the right margin is unclear, so INV-1751 uses Other."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        6,
+        7
+      ],
+      "column": "right margin",
+      "written": "martibefy (unclear)",
+      "note": "One unclear word written in the right margin beside rows 6 and 7; not a clear payment mode."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Ameer Al oud 100ml",
+      "item": "Ameer Al Oud 100 ml",
+      "quantity": 5,
+      "unit_price_stated": 25000,
+      "amount": 125000,
+      "written": "5 x 25,000 = 125,000",
+      "note": "Posted on 17 December 2026 in Special Goods on INV-1751 as Ameerul Oud 100ml (SKU 5723816, stock 8) at 5 units for 25,000 each. The list price is 32,000; the written 25,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1751",
+        "location": "Special Goods",
+        "item": "Ameerul Oud 100ml",
+        "sku": "5723816",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "3e4b51b4-3358-4e6a-98cc-d14b2428c2f3",
+        "order_ref": "Order #3e4b51b4",
+        "outlet": "tanke",
+        "product": "AMEER AL OUD 100ML",
+        "website_product_id": "d304083f-d67f-484b-aa29-77ec85d5a408",
+        "grade": "special",
+        "quantity": 5,
+        "unit_price": 125000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:02:53.282592+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Special goods row 1 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Asad Bourbon 100ml",
+      "item": "Asad Bourbon 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 28500,
+      "written": "28,500",
+      "note": "Posted on 17 December 2026 in Special Goods on INV-1751 as Asad Bourbon 100ML (SKU 5723777, stock 2). The list price is 30,000; the written 28,500 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1751",
+        "location": "Special Goods",
+        "item": "Asad Bourbon 100ML",
+        "sku": "5723777",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "6b319f26-9868-44ae-aa2f-9680a61d971e",
+        "order_ref": "Order #6b319f26",
+        "outlet": "tanke",
+        "product": "Asad Bourbon 100ML",
+        "website_product_id": "8ef9e2b4-fa25-4cb8-bf62-23e5eecccb73",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 28500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:44:32.584691+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Special goods row 2 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Asad Black lattafa 100ml",
+      "item": "Asad Black Lattafa 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 26000,
+      "written": "26,000",
+      "note": "Posted on 17 December 2026 in Special Goods on INV-1751 as Asad Black 100ML (SKU 5723778, stock 1). The list price is 27,000; the written 26,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1751",
+        "location": "Special Goods",
+        "item": "Asad Black 100ML",
+        "sku": "5723778",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "3e4b51b4-3358-4e6a-98cc-d14b2428c2f3",
+        "order_ref": "Order #3e4b51b4",
+        "outlet": "tanke",
+        "product": "ASAD 100ML",
+        "website_product_id": "0732f5df-fe71-40f9-9983-48c582b25f04",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 26000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:02:53.282592+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Special goods row 3 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Vintage Radio lattafa 100ml",
+      "item": "Vintage Radio Lattafa 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 42000,
+      "written": "42,000",
+      "note": "Posted on 17 December 2026 in Special Goods on INV-1751 as Vintage Radio 100ml (SKU 5835452, stock 1). The list price is 45,000; the written 42,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1751",
+        "location": "Special Goods",
+        "item": "Vintage Radio 100ml",
+        "sku": "5835452",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "3e4b51b4-3358-4e6a-98cc-d14b2428c2f3",
+        "order_ref": "Order #3e4b51b4",
+        "outlet": "tanke",
+        "product": "Vintage Radio 100ml",
+        "website_product_id": "70671d11-6108-4c25-a731-8807d2ac1ff2",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 42000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:02:53.282592+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Special goods row 4 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Now Pink women 100ml",
+      "item": "Now Pink women 100 ml",
+      "quantity": 2,
+      "unit_price_stated": 21000,
+      "amount": 42000,
+      "written": "2 x 21,000 = 42,000",
+      "note": "Posted on 17 December 2026 in Special Goods on INV-1751 as Now pink 100ml (SKU 5835449, stock 2) at 2 units for 21,000 each. The list price is 25,000; the written 21,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1751",
+        "location": "Special Goods",
+        "item": "Now pink 100ml",
+        "sku": "5835449",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "a582f67e-930f-47d3-aa05-8d48d9d6c25b",
+        "order_ref": "Order #a582f67e",
+        "outlet": "tanke",
+        "product": "NOW WOMEN PINK 100ML",
+        "website_product_id": "f55cf128-bb60-41a2-a5f5-25c04ef7e24c",
+        "grade": "special",
+        "quantity": 2,
+        "unit_price": 21000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:44:48.306228+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Special goods row 5 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Musamam Black lattafa 100ml",
+      "item": "Musammam Black Lattafa 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 45000,
+      "written": "45,000",
+      "note": "Posted on 17 December 2026 in Special Goods on INV-1751 as Musammam Black 100ml (SKU 5824480, stock 2). The list price is 48,000; the written 45,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1751",
+        "location": "Special Goods",
+        "item": "Musammam Black 100ml",
+        "sku": "5824480",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "3e4b51b4-3358-4e6a-98cc-d14b2428c2f3",
+        "order_ref": "Order #3e4b51b4",
+        "outlet": "tanke",
+        "product": "Musammam Black 100ml",
+        "website_product_id": "15e468a6-8cd6-4c2b-81f3-a651f8e088cc",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 45000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:02:53.282592+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-17 Special goods row 6 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "name": null,
+      "item_as_written": "Asad Bourbon lattafa",
+      "item": "Asad Bourbon Lattafa 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 28500,
+      "written": "28,500",
+      "note": "Posted on 17 December 2026 in Special Goods on INV-1751 as Asad Bourbon 100ML (SKU 5723777, stock 2), the same listing as row 2, kept as a separate line at the written 28,500.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1751",
+        "location": "Special Goods",
+        "item": "Asad Bourbon 100ML",
+        "sku": "5723777",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "6b319f26-9868-44ae-aa2f-9680a61d971e",
+        "order_ref": "Order #6b319f26",
+        "outlet": "tanke",
+        "product": "Asad Bourbon 100ML",
+        "website_product_id": "8ef9e2b4-fa25-4cb8-bf62-23e5eecccb73",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 28500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:44:32.584691+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Special goods row 7 (2026-12-17-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "3e4b51b4-3358-4e6a-98cc-d14b2428c2f3": {
+        "order_ref": "Order #3e4b51b4",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:02:53.282592+00:00",
+        "verified_at": "2026-12-23T11:02:53.282592+00:00",
+        "total_amount": 238000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "AMEER AL OUD 100ML",
+            "grade": "special",
+            "quantity": 5,
+            "unit_price": 125000
+          },
+          {
+            "row": 3,
+            "product": "ASAD 100ML",
+            "grade": "special",
+            "quantity": 1,
+            "unit_price": 26000
+          },
+          {
+            "row": 4,
+            "product": "Vintage Radio 100ml",
+            "grade": "special",
+            "quantity": 1,
+            "unit_price": 42000
+          },
+          {
+            "row": 6,
+            "product": "Musammam Black 100ml",
+            "grade": "special",
+            "quantity": 1,
+            "unit_price": 45000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-17 Special goods handwritten sales (2026-12-17-sales.json) rows 1, 3, 4, 6. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

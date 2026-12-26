@@ -296,6 +296,20 @@
         "item": "AZHAR NASEEM 24ML",
         "sku": "4298430",
         "status": "recorded_balance"
+      },
+      "website_order": {
+        "order_id": "03972085-8473-405f-b733-0cda3b8e628f",
+        "order_ref": "Order #03972085",
+        "outlet": "unilorin",
+        "product": "AZHAR NASEEM 24ML",
+        "website_product_id": "b0a95c4e-a866-41da-bd32-3e1275891825",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:54:11.298976+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Unilorin row 9 (2026-12-04-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
   ]

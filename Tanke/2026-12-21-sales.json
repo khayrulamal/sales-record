@@ -1,0 +1,421 @@
+{
+  "source_image": "IMG-20261222-WA0006.jpg",
+  "date_as_written": "21st Dec, Monday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 7,
+    "units": 7,
+    "written_total": 99800,
+    "recorded_lines": 7,
+    "recorded_amount": 99800,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-21",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Alfawzaan's Store Tanke",
+      "Extra Goods (Both Locations)",
+      "Special Goods",
+      "Alfawzaan's Store Unilorin"
+    ],
+    "invoices": {
+      "1778": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-21",
+        "time_as_displayed": "21:10",
+        "status": "Paid",
+        "amount": 99800,
+        "invoice_lines": 7,
+        "url": "https://app.prokip.africa/sells/75698267",
+        "payment_method": "Other",
+        "note": "Posted on 22 December 2026 in Tanke for rows 3-7 at the written amounts, then rows 1-2 were added on 22 December 2026 after user confirmation. Row 1 Khamrah Black 100ml is Tanke Khamra 100ml (SKU 4262457, list 35,000) at the confirmed 43,000; row 2 Kaly Yum marshmallow 50ml (Genie) is Tanke Kaly 50ml perfume (SKU 4262455, list 12,000) at the written 10,000. Payment column mixes moniepoint and Sterling, so Other."
+      }
+    },
+    "notes": [
+      "No invoice existed for 21 December 2026 before this run.",
+      "Row 1 Khamrah Black 100ml: the user confirmed on 22 December 2026 that this is Tanke Khamra 100ml (SKU 4262457, list 35,000) and that the correct amount is 43,000 (the photo amount was corrected from the tentative 3,000). Added to Tanke invoice 1778 at 43,000.",
+      "Row 2 Kaly Yum marshmallow 50ml (Genie written above): the user confirmed on 22 December 2026 that the suggested match Tanke Kaly 50ml perfume (SKU 4262455, list 12,000) is correct. Added to Tanke invoice 1778 at the written 10,000.",
+      "Row 3 Riggs 250ml body spray 4,000 is recorded on Tanke RIGGS SPRAY LATEST (SKU 4269158, stock 68, list 5,000), the approved spray listing used on 9 and 20 December.",
+      "Row 4 Avanti Black 100ml (for HIM written above) 13,000 is Tanke Avanti for him (SKU 4256653, approved alias), kept at the written 13,000.",
+      "Row 5 Avanti Velvet 100ml 13,000 is Tanke Avanti Velvet (SKU 4262551).",
+      "Row 6 Avanti For Her 100ml (red written above) 13,000 is matched to Tanke Avanti Red 100ml (SKU 6219521); the red note supports the Red listing, but confirm if another Avanti For Her listing is intended.",
+      "Row 7 Temptation 100ml 3,800 is Tanke Temptation 100ml (SKU 5867945, list 6,000), written 3,800 kept.",
+      "Payment column mixes moniepoint marks with Sterling on row 4, so invoice 1778 uses Other; the written modes are kept in source_margin_notes."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        5,
+        7
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint",
+      "note": "Moniepoint marked beside rows 1, 5 and 7; row 7 also has a second unclear mark (looks like Fally...)."
+    },
+    {
+      "rows": [
+        2,
+        3,
+        6
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint (faint/partial)",
+      "note": "Moniepoint marked faintly or partly beside rows 2, 3 and 6."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "mode of payment",
+      "written": "Sterling",
+      "note": "Sterling written beside row 4."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "name",
+      "written": "for HIM",
+      "note": "Written above the Avanti Black 100ml name."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "name",
+      "written": "Genie",
+      "note": "Written above the Kaly Yum marshmallow 50ml name."
+    },
+    {
+      "rows": [
+        6
+      ],
+      "column": "name",
+      "written": "red",
+      "note": "Written above the Avanti For Her 100ml name."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Khamrah Black 100ml",
+      "item": "Khamra 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 43000,
+      "written": "43,000",
+      "note": "Posted on 22 December 2026 in Tanke on invoice 1778 as Khamra 100ml (SKU 4262457, list 35,000) at the confirmed 43,000. The user confirmed on 22 December 2026 that this Tanke Khamra 100ml is the row and that the correct amount is 43,000; the tentative 3,000 reading was corrected. Recorded in Tanke only.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1778",
+        "location": "Alfawzaan's Store Tanke",
+        "item": "Khamra 100ml",
+        "sku": "4262457",
+        "status": "recorded",
+        "variation_id": 4606056
+      },
+      "website_order": {
+        "order_id": "3c6f40e2-03ee-41f4-8842-397a83a97093",
+        "order_ref": "Order #3c6f40e2",
+        "outlet": "tanke",
+        "product": "KHAMRAH BLACK 100ML",
+        "website_product_id": "7d62c27b-994d-4ac9-a810-acedde626d25",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 43000,
+        "status": "paid_verified",
+        "created_at": "2026-12-22T12:16:56.652184+00:00",
+        "daily_sales_date": "2026-12-22",
+        "note": "Existing website order 3c6f40e2 (created 22 December 2026) covers handwritten Tanke 21 December row 1 Khamra 100 ml at 43,000; linked here during backlog reconciliation."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": "Genie",
+      "item_as_written": "Kaly Yum marshmallow 50ml",
+      "item": "Kaly 50ml perfume",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 10000,
+      "written": "10,000",
+      "note": "Posted on 22 December 2026 in Tanke on invoice 1778 as Kaly 50ml perfume (SKU 4262455, list 12,000) at the written 10,000. The user confirmed on 22 December 2026 that this is the right match for Kaly Yum marshmallow 50ml (Genie). Recorded in Tanke only.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1778",
+        "location": "Alfawzaan's Store Tanke",
+        "item": "Kaly 50ml perfume",
+        "sku": "4262455",
+        "status": "recorded",
+        "variation_id": 4606054
+      },
+      "website_order": {
+        "order_id": "990d6a50-187f-4f25-8341-2ec89f825946",
+        "order_ref": "Order #990d6a50",
+        "outlet": "tanke",
+        "product": "KALY 50ML GENIE",
+        "website_product_id": "4e4cd0d8-ed92-4a3a-ad38-88f8951d2992",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 10000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:11:06.382079+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-21 Tanke row 2 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Riggs 250ml body spray",
+      "item": "RIGGS SPRAY LATEST 250 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Posted on 22 December 2026 in Tanke on invoice 1778 as RIGGS SPRAY LATEST (SKU 4269158, list 5,000) at the written 4,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1778",
+        "location": "Alfawzaan's Store Tanke",
+        "item": "RIGGS SPRAY LATEST",
+        "sku": "4269158",
+        "status": "recorded",
+        "variation_id": 4612828
+      },
+      "website_order": {
+        "order_id": "990d6a50-187f-4f25-8341-2ec89f825946",
+        "order_ref": "Order #990d6a50",
+        "outlet": "tanke",
+        "product": "RIGGS SPRAY LATEST",
+        "website_product_id": "cec85cf4-bda8-46ae-8348-198a658c8ba9",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:11:06.382079+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-21 Tanke row 3 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": "for HIM",
+      "item_as_written": "Avanti Black 100ml",
+      "item": "Avanti Black 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 13000,
+      "written": "13,000",
+      "note": "Posted on 22 December 2026 in Tanke on invoice 1778 as Avanti for him (SKU 4256653, approved alias, list 15,000) at the written 13,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1778",
+        "location": "Alfawzaan's Store Tanke",
+        "item": "Avanti for him",
+        "sku": "4256653",
+        "status": "recorded",
+        "variation_id": 4600252
+      },
+      "website_order": {
+        "order_id": "d81e5fc4-4006-4706-bf72-826773097b64",
+        "order_ref": "Order #d81e5fc4",
+        "outlet": "tanke",
+        "product": "Avanti Black 100ml",
+        "website_product_id": "4c6a9135-ffe8-4d12-b058-e2eb17d014a0",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 13000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T17:36:07.199873+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 4 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Avanti Velvet 100ml",
+      "item": "Avanti Velvet 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 13000,
+      "written": "13,000",
+      "note": "Posted on 22 December 2026 in Tanke on invoice 1778 as Avanti Velvet (SKU 4262551) at the written 13,000.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1778",
+        "location": "Alfawzaan's Store Tanke",
+        "item": "Avanti Velvet",
+        "sku": "4262551",
+        "status": "recorded",
+        "variation_id": 4606150
+      },
+      "website_order": {
+        "order_id": "bb6c1310-0b1c-41b1-b1f3-6105d3e45b45",
+        "order_ref": "Order #bb6c1310",
+        "outlet": "tanke",
+        "product": "AVANTI VELVET 100ML",
+        "website_product_id": "a8a7bf72-e492-4d80-823a-eb9e24d2cfc4",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 13000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:20:18.184225+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 5 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": "red",
+      "item_as_written": "Avanti For Her 100ml",
+      "item": "Avanti For Her 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 13000,
+      "written": "13,000",
+      "note": "Posted on 22 December 2026 in Tanke on invoice 1778 as Avanti Red 100ml (SKU 6219521) at the written 13,000. The red note above the name was read as the Red listing; confirm if another Avanti For Her listing is meant.",
+      "question": "Row 6 is written Avanti For Her 100ml with red above; posted as Tanke Avanti Red 100ml. Confirm that is the right listing.",
+      "prokip_match": {
+        "invoice": "1778",
+        "location": "Alfawzaan's Store Tanke",
+        "item": "Avanti Red 100ml",
+        "sku": "6219521",
+        "status": "recorded_possible",
+        "variation_id": 6634441
+      },
+      "website_order": {
+        "order_id": "990d6a50-187f-4f25-8341-2ec89f825946",
+        "order_ref": "Order #990d6a50",
+        "outlet": "tanke",
+        "product": "Avanti Red 100ML",
+        "website_product_id": "f63fb79b-236d-4ec4-9a5b-de7890c746ce",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 13000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:11:06.382079+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-21 Tanke row 6 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Temptation 100ml",
+      "item": "Temptation 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 3800,
+      "written": "3,800",
+      "note": "Posted on 22 December 2026 in Tanke on invoice 1778 as Temptation 100ml (SKU 5867945, list 6,000) at the written 3,800.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1778",
+        "location": "Alfawzaan's Store Tanke",
+        "item": "Temptation 100ml",
+        "sku": "5867945",
+        "status": "recorded",
+        "variation_id": 6269315
+      },
+      "website_order": {
+        "order_id": "990d6a50-187f-4f25-8341-2ec89f825946",
+        "order_ref": "Order #990d6a50",
+        "outlet": "tanke",
+        "product": "Temptation 100ml",
+        "website_product_id": "d8bb26ec-5765-4ccd-a740-01ef9518312b",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 3800,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:11:06.382079+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-21 Tanke row 7 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "990d6a50-187f-4f25-8341-2ec89f825946": {
+        "order_ref": "Order #990d6a50",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:11:06.382079+00:00",
+        "verified_at": "2026-12-23T11:11:06.382079+00:00",
+        "total_amount": 30800,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 2,
+            "product": "KALY 50ML GENIE",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 10000
+          },
+          {
+            "row": 3,
+            "product": "RIGGS SPRAY LATEST",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 6,
+            "product": "Avanti Red 100ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 13000
+          },
+          {
+            "row": 7,
+            "product": "Temptation 100ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 3800
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-21 Tanke handwritten sales (2026-12-21-sales.json) rows 2, 3, 6, 7. Posted 23 December 2026 at written amounts."
+      },
+      "3c6f40e2-03ee-41f4-8842-397a83a97093": {
+        "order_ref": "Order #3c6f40e2",
+        "outlet": "tanke",
+        "created_at": "2026-12-22T12:16:56.652184+00:00",
+        "verified_at": "2026-12-22T12:16:56.652184+00:00",
+        "total_amount": 43000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "KHAMRAH BLACK 100ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 43000
+          }
+        ],
+        "daily_sales_date": "2026-12-22",
+        "note": "Existing website order created 22 December 2026 for Tanke 21 December row 1 Khamra 100 ml at the written 43,000."
+      }
+    }
+  }
+}

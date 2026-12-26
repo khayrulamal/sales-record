@@ -1,0 +1,60 @@
+{
+  "source_image": "IMG-20261219-WA0007.jpg",
+  "date_as_written": "19th Dec, Saturday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 11000,
+    "recorded_lines": 0,
+    "recorded_amount": 0,
+    "pending_lines": 1,
+    "pending_amount": 11000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-19",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Alfawzaan's Store Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {},
+    "notes": [
+      "Extra Goods photo, source store Tanke. Checked Extra Goods first, then Tanke, Unilorin and Special Goods.",
+      "Row 1 nigob 3 layers at 11,000 has no Prokip listing: searches for niqob, niqab, nigob, veil, layer and 3 layer returned no products in Extra Goods or Tanke.",
+      "The row stays pending until the product is added or the user identifies the Prokip item."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [1],
+      "column": "mode of payment",
+      "written": "moniepoint",
+      "note": "Moniepoint written in the right margin beside row 1."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "name": null,
+      "item_as_written": "nigob 3 layers",
+      "item": "Nigob 3 layers",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 11000,
+      "written": "11,000",
+      "note": "Not recorded. No Prokip listing matches nigob 3 layers in Extra Goods, Tanke, Unilorin or Special Goods. The product may need to be added first.",
+      "question": "nigob 3 layers at 11,000 has no Prokip listing. Should the product be added to Extra Goods, or is it listed under another name?",
+      "prokip_pending": {
+        "status": "pending_upload",
+        "reason": "No Prokip listing for nigob 3 layers in Extra Goods or Tanke; the product may need to be added first."
+      }
+    }
+  ]
+}

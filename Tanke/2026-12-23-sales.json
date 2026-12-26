@@ -1,0 +1,395 @@
+{
+ "source_image": "IMG-20261223-WA0030.jpg",
+ "date_as_written": "23rd Dec, Wednesday",
+ "location": "Tanke",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 6,
+  "units": 8,
+  "written_total": 92500,
+  "recorded_lines": 6,
+  "recorded_amount": 92500,
+  "pending_lines": 0,
+  "pending_amount": 0
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-23",
+  "checked_through": "2026-12-23",
+  "checked_locations": [
+   "Alfawzaan's Store Tanke",
+   "Extra Goods (Both Locations)",
+   "Special Goods",
+   "Alfawzaan's Store Unilorin"
+  ],
+  "invoices": {
+   "1785": {
+    "location": "Alfawzaan's Store Tanke",
+    "date": "2026-12-23",
+    "time_as_displayed": "22:30",
+    "status": "Paid",
+    "amount": 21000,
+    "invoice_lines": 4,
+    "url": "https://app.prokip.africa/sells/75795183",
+    "payment_method": "Other",
+    "note": "Posted on 23 December 2026 in Tanke for rows 1, 2, 3 and 5 at the written amounts: Fantacy Perfumes 55ml 6,000, Genie oil 5Ml 2 x 1,000, SUMMER SCENTS 25ML 2 x 4,500 and Musk Bushra 24ml Naseem 4,000."
+   },
+   "1786": {
+    "location": "Extra Goods (Both Locations)",
+    "date": "2026-12-23",
+    "time_as_displayed": "22:30",
+    "status": "Paid",
+    "amount": 71500,
+    "invoice_lines": 2,
+    "url": "https://app.prokip.africa/sells/75795185",
+    "payment_method": "Other",
+    "note": "Tanke sale from this photo, rows 4 and 6 recorded cross-location in Extra Goods (Both Locations) on 23 December 2026: row 4 Reef 333 at the written 68,000 and row 6 Goat Milk Soap at the written 3,500. Source location is Tanke; the invoice location is Extra Goods."
+   }
+  },
+  "notes": [
+   "No invoice existed for 23 December 2026 in Tanke, Extra Goods or Special Goods before this run.",
+   "Row 1 Fantacy Club de Nuit 50ml 6,000: Tanke has no separate Fantacy or Club de Nuit variant listing. The written 50 ml size and 6,000 amount match the shared Fantasy Perfume item, the same 50/55 ml rule approved on 4 December 2026; recorded on invoice 1785 as Fantacy Perfumes 55ml (SKU 6106913, stock 24, list 6,500) at the written 6,000. Club de Nuit is treated as the written variant name.",
+   "Row 2 Genie oil 5ml: recorded on invoice 1785 as Genie oil 5Ml (SKU 4262426, stock 120, list 1,500) at 2 x 1,000 = 2,000.",
+   "Row 3 Summer Scent 25ml: recorded on invoice 1785 as SUMMER SCENTS 25ML (SKU 4269197, stock 127, list 4,500) at 2 x 4,500 = 9,000. Raml Gold and Asad are written above the row as variant notes (tentative readings).",
+   "Row 4 Reef 33 68,000: Tanke has no Reef listing. Extra Goods (Both Locations) has Reef 333 (SKU 6483606, stock 3, list 75,000); recorded cross-location on invoice 1786 at the written 68,000. Source location is Tanke; invoice location is Extra Goods.",
+   "Row 5 Musk Bushra 24ml Naseem 4,000: recorded on invoice 1785 as Musk Bushra 24ml Naseem (SKU 4262516, stock 12, list 5,000) at the written 4,000.",
+   "Row 6 Olive Goat's milk soap 3,500: Tanke has no goat milk soap listing (Goat and Honey soap is a different item). Extra Goods (Both Locations) has Goat Milk Soap (SKU 6397581, stock 35, list 3,500); recorded cross-location on invoice 1786 at the written 3,500. Source location is Tanke; invoice location is Extra Goods.",
+   "Payment column mixes moniepoint and Opay, so both invoices use Other."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 1."
+  },
+  {
+   "rows": [
+    2
+   ],
+   "column": "mode of payment",
+   "written": "Opay",
+   "note": "Opay written beside row 2."
+  },
+  {
+   "rows": [
+    3
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 3."
+  },
+  {
+   "rows": [
+    4,
+    5
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 4 with a curly brace down over row 5."
+  },
+  {
+   "rows": [
+    6
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint",
+   "note": "Moniepoint written beside row 6."
+  },
+  {
+   "rows": [
+    3
+   ],
+   "column": "name",
+   "written": "Raml Gold / Asad (tentative readings)",
+   "note": "Raml Gold written above Summer and Asad written above Scent; variant words for the two units."
+  },
+  {
+   "rows": [
+    5
+   ],
+   "column": "name",
+   "written": "Naseem",
+   "note": "Naseem written above 24ml in the name column."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "name": null,
+   "item_as_written": "Fantacy Club de Nuit 50ml",
+   "item": "Fantasy Perfume 50 ml (Club de Nuit)",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 6000,
+   "written": "6,000",
+   "note": "Posted on 23 December 2026 in Tanke on invoice 1785 as Fantacy Perfumes 55ml (SKU 6106913, stock 24, list 6,500) at the written 6,000. The written 50 ml is recorded on the shared Fantasy 50/55 ml item (rule of 4 December 2026); Club de Nuit is the written variant name.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1785",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Fantacy Perfumes 55ml",
+    "sku": "6106913",
+    "status": "recorded",
+    "variation_id": 6517631
+   },
+   "website_order": {
+    "order_id": "101c8785-b696-4000-b8ad-a3dc1581844d",
+    "order_ref": "Order #101c8785",
+    "outlet": "tanke",
+    "product": "Fantasy Perfume 55ml",
+    "website_product_id": "f1663ac3-c1c9-47aa-8f81-32307c22a588",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 6000,
+    "status": "paid_verified",
+    "created_at": "2026-12-23T22:47:30.582015+00:00",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded on the website on 23 December 2026 in the Tanke outlet for the handwritten 23 December 2026 Tanke row at the written amount."
+   }
+  },
+  {
+   "record_number": 2,
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "name": "Genie",
+   "item_as_written": "Genie oil 5ml",
+   "item": "Genie oil 5 ml",
+   "quantity": 2,
+   "unit_price_stated": 1000,
+   "amount": 2000,
+   "written": "2 x 1,000 = 2,000",
+   "note": "Posted on 23 December 2026 in Tanke on invoice 1785 as Genie oil 5Ml (SKU 4262426, stock 120, list 1,500) at 2 units for the written 1,000 each.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1785",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Genie oil 5Ml",
+    "sku": "4262426",
+    "status": "recorded",
+    "variation_id": 4606025
+   },
+   "website_order": {
+    "order_id": "101c8785-b696-4000-b8ad-a3dc1581844d",
+    "order_ref": "Order #101c8785",
+    "outlet": "tanke",
+    "product": "Genie oil 5Ml",
+    "website_product_id": "5ddbb96d-43c8-4d98-9ee6-c8d94deafd9e",
+    "grade": "normal",
+    "quantity": 2,
+    "unit_price": 1000,
+    "status": "paid_verified",
+    "created_at": "2026-12-23T22:47:30.582015+00:00",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded on the website on 23 December 2026 in the Tanke outlet for the handwritten 23 December 2026 Tanke row at the written amount."
+   }
+  },
+  {
+   "record_number": 3,
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "name": null,
+   "item_as_written": "Summer Scent 25ml (Raml Gold, Asad)",
+   "item": "Summer Scent 25 ml",
+   "quantity": 2,
+   "unit_price_stated": 4500,
+   "amount": 9000,
+   "written": "2 x 4,500 = 9,000",
+   "note": "Posted on 23 December 2026 in Tanke on invoice 1785 as SUMMER SCENTS 25ML (SKU 4269197, stock 127, list 4,500) at 2 units for the written 4,500 each. Raml Gold and Asad are written above the row as variant notes (tentative readings) and are kept as margin notes.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1785",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "SUMMER SCENTS 25ML",
+    "sku": "4269197",
+    "status": "recorded",
+    "variation_id": 4612867
+   },
+   "website_order": {
+    "order_id": "101c8785-b696-4000-b8ad-a3dc1581844d",
+    "order_ref": "Order #101c8785",
+    "outlet": "tanke",
+    "product": "SUMMER SCENTS 25ML",
+    "website_product_id": "78bc2c67-7e8d-4d8a-b0e4-2dc544fe16ee",
+    "grade": "normal",
+    "quantity": 2,
+    "unit_price": 4500,
+    "status": "paid_verified",
+    "created_at": "2026-12-23T22:47:30.582015+00:00",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded on the website on 23 December 2026 in the Tanke outlet for the handwritten 23 December 2026 Tanke row at the written amount."
+   }
+  },
+  {
+   "record_number": 4,
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "name": null,
+   "item_as_written": "Reef 33",
+   "item": "Reef 333",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 68000,
+   "written": "68,000",
+   "note": "Tanke has no Reef listing. Extra Goods (Both Locations) has Reef 333 (SKU 6483606, stock 3, list 75,000); recorded on 23 December 2026 cross-location in Extra Goods on invoice 1786 at the written 68,000. Source location is Tanke; the invoice location is Extra Goods.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1786",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Reef 333",
+    "sku": "6483606",
+    "status": "recorded_cross_location",
+    "variation_id": 6905081
+   },
+   "website_order": {
+    "order_id": "101c8785-b696-4000-b8ad-a3dc1581844d",
+    "order_ref": "Order #101c8785",
+    "outlet": "tanke",
+    "product": "Reef 33",
+    "website_product_id": "62fab102-ddf1-48cd-8670-8a4e900ece65",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 68000,
+    "status": "paid_verified",
+    "created_at": "2026-12-23T22:47:30.582015+00:00",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded on the website on 23 December 2026 in the Tanke outlet at the Tanke extra grade for the handwritten 23 December 2026 Tanke row at the written amount."
+   }
+  },
+  {
+   "record_number": 5,
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "name": null,
+   "item_as_written": "Musk Bushra 24ml Naseem",
+   "item": "Musk Bushra 24 ml Naseem",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 4000,
+   "written": "4,000",
+   "note": "Posted on 23 December 2026 in Tanke on invoice 1785 as Musk Bushra 24ml Naseem (SKU 4262516, stock 12, list 5,000) at the written 4,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1785",
+    "location": "Alfawzaan's Store Tanke",
+    "item": "Musk Bushra 24ml Naseem",
+    "sku": "4262516",
+    "status": "recorded",
+    "variation_id": 4606115
+   },
+   "website_order": {
+    "order_id": "101c8785-b696-4000-b8ad-a3dc1581844d",
+    "order_ref": "Order #101c8785",
+    "outlet": "tanke",
+    "product": "Musk Bushra 24ml Naseem",
+    "website_product_id": "64b6b645-a714-4808-80c9-bf9018606b59",
+    "grade": "normal",
+    "quantity": 1,
+    "unit_price": 4000,
+    "status": "paid_verified",
+    "created_at": "2026-12-23T22:47:30.582015+00:00",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded on the website on 23 December 2026 in the Tanke outlet for the handwritten 23 December 2026 Tanke row at the written amount."
+   }
+  },
+  {
+   "record_number": 6,
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "name": null,
+   "item_as_written": "Olive Goat's milk soap",
+   "item": "Goat Milk Soap",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 3500,
+   "written": "3,500",
+   "note": "Tanke has no goat milk soap listing (Goat and Honey soap is a different item). Extra Goods (Both Locations) has Goat Milk Soap (SKU 6397581, stock 35, list 3,500); recorded on 23 December 2026 cross-location in Extra Goods on invoice 1786 at the written 3,500. Source location is Tanke; the invoice location is Extra Goods.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1786",
+    "location": "Extra Goods (Both Locations)",
+    "item": "Goat Milk Soap",
+    "sku": "6397581",
+    "status": "recorded_cross_location",
+    "variation_id": 6816825
+   },
+   "website_order": {
+    "order_id": "101c8785-b696-4000-b8ad-a3dc1581844d",
+    "order_ref": "Order #101c8785",
+    "outlet": "tanke",
+    "product": "Goat Milk Soap",
+    "website_product_id": "f11e041d-1331-46b2-80db-cff0c371b4b7",
+    "grade": "extra",
+    "quantity": 1,
+    "unit_price": 3500,
+    "status": "paid_verified",
+    "created_at": "2026-12-23T22:47:30.582015+00:00",
+    "daily_sales_date": "2026-12-23",
+    "note": "Recorded on the website on 23 December 2026 in the Tanke outlet at the Tanke extra grade for the handwritten 23 December 2026 Tanke row at the written amount."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-23",
+  "orders": {
+   "101c8785-b696-4000-b8ad-a3dc1581844d": {
+    "order_ref": "Order #101c8785",
+    "outlet": "tanke",
+    "created_at": "2026-12-23T22:47:30.582015+00:00",
+    "verified_at": "2026-12-23T22:47:30.582015+00:00",
+    "total_amount": 92500,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "Fantasy Perfume 55ml",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 6000
+     },
+     {
+      "row": 2,
+      "product": "Genie oil 5Ml",
+      "grade": "normal",
+      "quantity": 2,
+      "unit_price": 1000
+     },
+     {
+      "row": 3,
+      "product": "SUMMER SCENTS 25ML",
+      "grade": "normal",
+      "quantity": 2,
+      "unit_price": 4500
+     },
+     {
+      "row": 4,
+      "product": "Reef 33",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 68000
+     },
+     {
+      "row": 5,
+      "product": "Musk Bushra 24ml Naseem",
+      "grade": "normal",
+      "quantity": 1,
+      "unit_price": 4000
+     },
+     {
+      "row": 6,
+      "product": "Goat Milk Soap",
+      "grade": "extra",
+      "quantity": 1,
+      "unit_price": 3500
+     }
+    ],
+    "daily_sales_date": "2026-12-23",
+    "note": "All six Tanke rows recorded in one Tanke website order at the written amounts; rows 4 and 6 use the website Tanke extra grade because the Prokip sale is on Extra Goods invoice 1786."
+   }
+  }
+ }
+}

@@ -75,6 +75,20 @@
         "item": "Filled oil 6ml",
         "sku": "5604511",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b9fd6538-db7b-4104-97c7-4cb7defb9bed",
+        "order_ref": "Order #b9fd6538",
+        "outlet": "tanke",
+        "product": "Filled oil 6ml",
+        "website_product_id": "4a4ce5c1-d75d-4a42-bfc9-e4b445fb811f",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 1500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:57:50.878578+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-14 Extra goods row 1 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     },
     {
@@ -96,7 +110,52 @@
         "item": "Humra",
         "sku": "6397583",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "b9fd6538-db7b-4104-97c7-4cb7defb9bed",
+        "order_ref": "Order #b9fd6538",
+        "outlet": "tanke",
+        "product": "Humra",
+        "website_product_id": "0b35d081-c828-4815-9083-66309dce3202",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 5000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:57:50.878578+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-14 Extra goods row 2 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "b9fd6538-db7b-4104-97c7-4cb7defb9bed": {
+        "order_ref": "Order #b9fd6538",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:57:50.878578+00:00",
+        "verified_at": "2026-12-23T10:57:50.878578+00:00",
+        "total_amount": 6500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Filled oil 6ml",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 1500
+          },
+          {
+            "row": 2,
+            "product": "Humra",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 5000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-14 Extra goods handwritten sales (2026-12-14-sales.json) rows 1, 2. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

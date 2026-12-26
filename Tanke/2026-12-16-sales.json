@@ -1,0 +1,490 @@
+{
+  "source_image": "IMG-20261225-WA0005.jpg",
+  "photo_history": [
+    {
+      "replaced_on": "2026-12-25",
+      "old_image": "IMG-20261216-WA0010.jpg",
+      "new_image": "IMG-20261225-WA0005.jpg",
+      "old_image_kept_at": "Tanke/Archive/Superseded/IMG-20261216-WA0010.jpg",
+      "change": "Corrected photo of the 16 December sheet. Row 9 Oud mood 50ml Zafaran 6,000 is struck through (sale cancelled); a 'Star' mark is added at the top right. Rows 1 to 8 are unchanged.",
+      "user_confirmed": "2026-12-25",
+      "prokip_check": "Tanke INV-1744 verified 2026-12-25: 6 lines, 52,000, no Oud Mood line (the line was removed on 22 December 2026).",
+      "website_check": "Verified 2026-12-25: no website order carries the 16 December Oud Mood 50ml row; orders #63bd5188 and #58a7d698 hold the other 8 rows."
+    }
+  ],
+  "date_as_written": "16th Dec, Wednesday",
+  "location": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 9,
+    "units": 20,
+    "written_total": 91500,
+    "recorded_lines": 8,
+    "recorded_amount": 85500,
+    "pending_lines": 0,
+    "pending_amount": 0,
+    "excluded_lines": 1,
+    "excluded_amount": 6000
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-16",
+    "checked_through": "2026-12-16",
+    "checked_locations": [
+      "Tanke",
+      "Extra Goods (Both Locations)"
+    ],
+    "invoices": {
+      "INV-1744": {
+        "location": "Alfawzaan's Store Tanke",
+        "date": "2026-12-16",
+        "time_as_displayed": "21:15",
+        "status": "Paid",
+        "amount": 52000,
+        "invoice_lines": 6,
+        "url": "https://app.prokip.africa/sells/preview/74304456",
+        "payment_method": "Other",
+        "note": "Posted on 16 December 2026 for rows 3 to 8: Bushra Nazeem 24Ml new x3, Lovely Naseem 24ml x2, Dani Naseem 24ml x4, Amani Nazeem 24Ml x1, Lamsa Naseem 24ml x1, Laeqa Naseem24ml x2, all at 4,000 = 52,000. Row 9 Oud mood 50ml Zafaran 1 x 6,000 had been added on 21 December 2026 as OUD MOOD 50ML (SKU 4262565), raising the invoice to 58,000; it was removed on 22 December 2026 after the rep cancelled the sale (it was not bought anymore), bringing the invoice back to 52,000."
+      },
+      "INV-1745": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-16",
+        "time_as_displayed": "21:16",
+        "status": "Paid",
+        "amount": 33500,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/preview/74304471",
+        "payment_method": "Other",
+        "note": "Posted on 16 December 2026 for rows 1 and 2: Nedens Diffuser x5 at 6,500 and Fresh Oh Air Freshner x1 at 1,000. Both are Tanke photo rows with stock only in Extra Goods."
+      }
+    },
+    "notes": [
+      "Posted on 16 December 2026, after Prokip stopped rate limiting requests.",
+      "Rows 1 and 2 were recorded under Extra Goods (Both Locations) on INV-1745: Tanke has no Nedens diffuser stock (Extra Goods Nedens Diffuser, SKU 5604534), and Fresh Oh Air Freshner (SKU 6220654) is listed only in Extra Goods.",
+      "Rows 3 to 8 were recorded in Tanke on INV-1744.",
+      "Row 9 Oud mood 50ml Zafaran 6,000 was confirmed by the user on 21 December 2026 as the Tanke OUD MOOD 50ML listing (SKU 4262565, stock 3, list 5,000) and added to Tanke INV-1744 at the written 6,000; the invoice is now 58,000. The payment note still reads rows 3-8 because Prokip did not save the payment note change on update.",
+      "The written 1,000 on row 2 was kept against the Extra Goods listing price of 1,300.",
+      "The written 6,500 unit price on row 1 matches the Extra Goods Nedens Diffuser listing price.",
+      "The right-hand column is the payment mode and customer column; the sheet mixes moniepoint, so the invoices use Other.",
+      "The photo was replaced on 25 December 2026 by the corrected photo IMG-20261225-WA0005.jpg (original IMG-20261216-WA0010.jpg kept in Tanke/Archive/Superseded/). Row 9 Oud mood 50ml Zafaran 6,000 is struck through on the corrected photo. Verified 25 December 2026: Tanke INV-1744 has 6 lines and 52,000 with no Oud Mood line, and no website order carries the Oud Mood row."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "right margin",
+      "written": "Abu Faiza / moniepoint (tentative customer reading)",
+      "note": "Mode of payment for row 1 with a customer name above it. Reading of the name is unsure."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "right margin",
+      "written": "moniepoint",
+      "note": "Mode of payment for row 2."
+    },
+    {
+      "rows": [
+        3
+      ],
+      "column": "right margin",
+      "written": "moniepoint",
+      "note": "Mode of payment for row 3."
+    },
+    {
+      "rows": [
+        4
+      ],
+      "column": "right margin",
+      "written": "Ameal (tentative reading)",
+      "note": "Likely customer name or payment label for row 4. The reading is unsure."
+    },
+    {
+      "rows": [
+        5,
+        6,
+        7
+      ],
+      "column": "right margin",
+      "written": "moniepoint (bracketed across rows 5 to 7)",
+      "note": "One moniepoint bracket spans rows 5, 6 and 7."
+    },
+    {
+      "rows": [
+        9
+      ],
+      "column": "right margin",
+      "written": "Umm faiza",
+      "note": "Customer name in the right margin for row 9."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": "Abu Faiza (margin note, uncertain)",
+      "item_as_written": "Nedens reed diffuser 110ml",
+      "item": "Nedens reed diffuser 110 ml",
+      "quantity": 5,
+      "unit_price_stated": 6500,
+      "amount": 32500,
+      "written": "6,500 x 5 = 32,500",
+      "note": "Previous Nedens 110 ml Tanke sales were recorded under Extra Goods item Nedens Diffuser (SKU 5604534) at 6,500 because the Tanke diffuser listings had zero stock; stock still needs checking. Posted on 16 December 2026 under Extra Goods on INV-1745 at 6,500 x 5 = 32,500 because Tanke has no Nedens diffuser stock. The listing price is 6,500, same as written.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1745",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Nedens Diffuser",
+        "sku": "5604534",
+        "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "63bd5188-2bcb-4db8-9864-d2acacf55db0",
+        "order_ref": "Order #63bd5188",
+        "outlet": "tanke",
+        "product": "Nedens Diffuser",
+        "website_product_id": "5b1b311c-6de7-4f5d-8346-5973d0731fe5",
+        "grade": "extra",
+        "quantity": 5,
+        "unit_price": 32500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:01:30.573967+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Tanke row 1 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Fresh Oh Air Freshner",
+      "item": "Fresh Oh Air Freshner",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 1000,
+      "written": "1,000",
+      "note": "Reading of the brand is Fresh Oh. Posted on 16 December 2026 under Extra Goods on INV-1745. Extra Goods has Fresh Oh Air Freshner (SKU 6220654, stock 14) at 1,300; the written 1,000 was kept. Tanke has no such listing.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1745",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Fresh Oh Air Freshner",
+        "sku": "6220654",
+        "status": "recorded_cross_location"
+      },
+      "website_order": {
+        "order_id": "63bd5188-2bcb-4db8-9864-d2acacf55db0",
+        "order_ref": "Order #63bd5188",
+        "outlet": "tanke",
+        "product": "Fresh Oh Air Freshner",
+        "website_product_id": "5a728ad3-cf85-4716-949b-f9da213e802a",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:01:30.573967+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Tanke row 2 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 3,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Bushra Naseem oil 24ml",
+      "item": "Bushra 24 ml (Naseem)",
+      "quantity": 3,
+      "unit_price_stated": 4000,
+      "amount": 12000,
+      "written": "3 x 4,000 = 12,000",
+      "note": "The 6 December Naseem Bushra 24ml was matched to Bushra Nazeem 24Ml new (SKU 4256694). Posted on 16 December 2026 on INV-1744 at 4,000 x 3 = 12,000. The listing price is 5,500; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1744",
+        "location": "Tanke",
+        "item": "Bushra Nazeem 24Ml new",
+        "sku": "4256694",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "63bd5188-2bcb-4db8-9864-d2acacf55db0",
+        "order_ref": "Order #63bd5188",
+        "outlet": "tanke",
+        "product": "Bushra Nazeem 24Ml new",
+        "website_product_id": "64467567-4079-497f-ae6d-1c2c6e21439e",
+        "grade": "normal",
+        "quantity": 3,
+        "unit_price": 12000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:01:30.573967+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Tanke row 3 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 4,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": "Ameal (margin note, uncertain)",
+      "item_as_written": "Lovely 24ml Naseem oil",
+      "item": "Lovely 24 ml (Naseem oil)",
+      "quantity": 2,
+      "unit_price_stated": 4000,
+      "amount": 8000,
+      "written": "2 x 4,000 = 8,000",
+      "note": "Lovely is the approved Naseem product name; Tanke has Lovely Naseem 24ml (SKU 4262481). Posted on 16 December 2026 on INV-1744 at 4,000 x 2 = 8,000. The listing price is 5,000; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1744",
+        "location": "Tanke",
+        "item": "Lovely Naseem 24ml",
+        "sku": "4262481",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "63bd5188-2bcb-4db8-9864-d2acacf55db0",
+        "order_ref": "Order #63bd5188",
+        "outlet": "tanke",
+        "product": "Lovely Naseem 24ml",
+        "website_product_id": "22ab311b-488d-4eae-bef5-cb246983250f",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 8000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:01:30.573967+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Tanke row 4 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 5,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Dani 24ml Naseem oil",
+      "item": "Dani 24 ml (Naseem oil)",
+      "quantity": 4,
+      "unit_price_stated": 4000,
+      "amount": 16000,
+      "written": "4 x 4,000 = 16,000",
+      "note": "Tanke has Dani Naseem 24ml (SKU 4262399). Posted on 16 December 2026 on INV-1744 at 4,000 x 4 = 16,000. The listing price is 5,000; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1744",
+        "location": "Tanke",
+        "item": "Dani Naseem 24ml",
+        "sku": "4262399",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "58a7d698-3239-47b0-bf2b-bd4dab6da86b",
+        "order_ref": "Order #58a7d698",
+        "outlet": "tanke",
+        "product": "Dani Naseem 24ml",
+        "website_product_id": "d7a2577b-cba9-4a22-ad1f-5be0830eeafe",
+        "grade": "normal",
+        "quantity": 4,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T16:36:13.804729+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Tanke row 5 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 6,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Amani 24ml Naseem oil",
+      "item": "Amani 24 ml (Naseem oil)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Tanke has Amani Nazeem 24Ml (SKU 4256630). Posted on 16 December 2026 on INV-1744 at 4,000. The listing price is 5,000; the written 4,000 was kept. Used the listing named Amani Nazeem 24Ml, as on 8 December.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1744",
+        "location": "Tanke",
+        "item": "Amani Nazeem 24Ml",
+        "sku": "4256630",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "63bd5188-2bcb-4db8-9864-d2acacf55db0",
+        "order_ref": "Order #63bd5188",
+        "outlet": "tanke",
+        "product": "AMANI NASEEM 24ML",
+        "website_product_id": "110150ed-c270-4234-8b13-0877b41d70bb",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:01:30.573967+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Tanke row 6 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 7,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Lamsa 24ml Naseem",
+      "item": "Lamsa 24 ml (Naseem)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 4000,
+      "written": "4,000",
+      "note": "Tanke has Lamsa Naseem 24ml (SKU 4262465). Posted on 16 December 2026 on INV-1744 at 4,000. The listing price is 5,000; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1744",
+        "location": "Tanke",
+        "item": "Lamsa Naseem 24ml",
+        "sku": "4262465",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "63bd5188-2bcb-4db8-9864-d2acacf55db0",
+        "order_ref": "Order #63bd5188",
+        "outlet": "tanke",
+        "product": "Lamsa Naseem 24ml",
+        "website_product_id": "def5cccb-e804-4949-a5f0-e9b363fbdd34",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 4000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:01:30.573967+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Tanke row 7 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 8,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": null,
+      "item_as_written": "Laeqa 24ml Naseem",
+      "item": "Laeqa 24 ml (Naseem)",
+      "quantity": 2,
+      "unit_price_stated": 4000,
+      "amount": 8000,
+      "written": "2 x 4,000 = 8,000",
+      "note": "Tanke has Laeqa Naseem24ml (SKU 4262462). Posted on 16 December 2026 on INV-1744 at 4,000 x 2 = 8,000. The listing price is 4,500; the written 4,000 was kept.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "INV-1744",
+        "location": "Tanke",
+        "item": "Laeqa Naseem24ml",
+        "sku": "4262462",
+        "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "63bd5188-2bcb-4db8-9864-d2acacf55db0",
+        "order_ref": "Order #63bd5188",
+        "outlet": "tanke",
+        "product": "Laeqa Naseem24ml",
+        "website_product_id": "9b28803e-8ede-440b-b1fc-41cebb2c9847",
+        "grade": "normal",
+        "quantity": 2,
+        "unit_price": 8000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:01:30.573967+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-16 Tanke row 8 (2026-12-16-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 9,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "name": "Umm faiza (margin note)",
+      "item_as_written": "Oud mood 50ml Zafaran",
+      "item": "Oud Mood 50 ml (Zafaran)",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 6000,
+      "written": "6,000",
+      "note": "Written on the 16 December sheet as Oud mood 50ml Zafaran 1 x 6,000. It was added to Tanke INV-1744 as OUD MOOD 50ML (SKU 4262565) on 21 December 2026, then removed from that invoice on 22 December 2026 when the rep cancelled the sale (it was not bought anymore). The corrected photo IMG-20261225-WA0005.jpg confirms the cancellation: row 9 is struck through. Row excluded from Prokip and from recorded totals.",
+      "question": null,
+      "prokip_match": {
+        "status": "excluded",
+        "note": "Added to Tanke INV-1744 as OUD MOOD 50ML (SKU 4262565) on 21 Dec 2026 and removed on 22 Dec 2026 after the rep cancelled the sale. Corrected photo IMG-20261225-WA0005.jpg confirms the struck-through row."
+      },
+      "status": "excluded"
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "63bd5188-2bcb-4db8-9864-d2acacf55db0": {
+        "order_ref": "Order #63bd5188",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:01:30.573967+00:00",
+        "verified_at": "2026-12-23T11:01:30.573967+00:00",
+        "total_amount": 69500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Nedens Diffuser",
+            "grade": "extra",
+            "quantity": 5,
+            "unit_price": 32500
+          },
+          {
+            "row": 2,
+            "product": "Fresh Oh Air Freshner",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 1000
+          },
+          {
+            "row": 3,
+            "product": "Bushra Nazeem 24Ml new",
+            "grade": "normal",
+            "quantity": 3,
+            "unit_price": 12000
+          },
+          {
+            "row": 4,
+            "product": "Lovely Naseem 24ml",
+            "grade": "normal",
+            "quantity": 2,
+            "unit_price": 8000
+          },
+          {
+            "row": 6,
+            "product": "AMANI NASEEM 24ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 7,
+            "product": "Lamsa Naseem 24ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 4000
+          },
+          {
+            "row": 8,
+            "product": "Laeqa Naseem24ml",
+            "grade": "normal",
+            "quantity": 2,
+            "unit_price": 8000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-16 Tanke handwritten sales (2026-12-16-sales.json) rows 1, 2, 3, 4, 6, 7, 8. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

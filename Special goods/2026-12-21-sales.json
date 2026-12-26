@@ -1,0 +1,88 @@
+{
+  "source_image": "IMG-20261222-WA0003.jpg",
+  "date_as_written": "21st Dec, Monday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 52500,
+    "recorded_lines": 1,
+    "recorded_amount": 52500,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-21",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Special Goods"
+    ],
+    "invoices": {
+      "1777": {
+        "location": "Special Goods",
+        "date": "2026-12-21",
+        "time_as_displayed": "21:05",
+        "status": "Paid",
+        "amount": 52500,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/75698242",
+        "payment_method": "Other",
+        "note": "Posted on 22 December 2026 in the Special Goods stock location only for row 1 Leen 100ml at the written 52,500. Moniepoint marked, with an unclear second word, so payment Other."
+      }
+    },
+    "notes": [
+      "No invoice existed for 21 December 2026 before this run.",
+      "Row 1 Leen 100ml lattafa at 52,500 is the Special Goods Leen 100ml item (SKU 6724821, list 55,000), the same listing used on 9 December. Written 52,500 kept.",
+      "The sale is in the Special Goods stock location only; no cross-location alarm is needed."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint / (unclear second word, looks like Sterling)",
+      "note": "Moniepoint marked beside row 1; the word under it is unclear."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "name": null,
+      "item_as_written": "Leen 100ml lattafa",
+      "item": "Leen 100ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 52500,
+      "written": "52,500",
+      "note": "Posted on 22 December 2026 in Special Goods on invoice 1777 as Leen 100ml (SKU 6724821, list 55,000) at the written 52,500. Moniepoint marked (second word unclear), so payment Other.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1777",
+        "location": "Special Goods",
+        "item": "Leen 100ml",
+        "sku": "6724821",
+        "status": "recorded",
+        "variation_id": 7144077
+      },
+      "website_order": {
+        "order_id": "3277c531-7ce7-4eac-8406-a28361a1f215",
+        "order_ref": "Order #3277c531",
+        "outlet": "tanke",
+        "product": "Leen Lattafa 100ML",
+        "website_product_id": "84215bd2-cd17-4a1c-9acf-9f77e8623f3a",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 52500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T20:44:07.578604+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten Special goods row 1 (2026-12-21-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ]
+}

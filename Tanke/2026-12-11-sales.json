@@ -64,7 +64,45 @@
         "item": "Genie oil 5Ml",
         "sku": "4262426",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "0454fe14-74d4-46e1-9cf2-f2a4c8412c5f",
+        "order_ref": "Order #0454fe14",
+        "outlet": "tanke",
+        "product": "Genie oil 5Ml",
+        "website_product_id": "5ddbb96d-43c8-4d98-9ee6-c8d94deafd9e",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 1000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:54:30.173595+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-11 Tanke row 1 (2026-12-11-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "0454fe14-74d4-46e1-9cf2-f2a4c8412c5f": {
+        "order_ref": "Order #0454fe14",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T10:54:30.173595+00:00",
+        "verified_at": "2026-12-23T10:54:30.173595+00:00",
+        "total_amount": 1000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Genie oil 5Ml",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 1000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-11 Tanke handwritten sales (2026-12-11-sales.json) rows 1. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

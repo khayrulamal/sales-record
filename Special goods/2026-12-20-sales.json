@@ -1,0 +1,168 @@
+{
+  "source_image": "IMG-20261221-WA0015.jpg",
+  "date_as_written": "20th Dec, Sunday",
+  "location": "Special goods",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 2,
+    "units": 2,
+    "written_total": 66000,
+    "recorded_lines": 2,
+    "recorded_amount": 66000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-20",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Special Goods",
+      "Extra Goods (Both Locations)",
+      "Alfawzaan's Store Tanke",
+      "Alfawzaan's Store Unilorin"
+    ],
+    "invoices": {
+      "1774": {
+        "location": "Special Goods",
+        "date": "2026-12-20",
+        "time_as_displayed": "22:35",
+        "status": "Paid",
+        "amount": 66000,
+        "invoice_lines": 2,
+        "url": "https://app.prokip.africa/sells/75617380",
+        "payment_method": "Other",
+        "note": "Posted on 22 December 2026 in the Special Goods stock location only for both rows at the written 33,000 each, as 2 units of Ameerul Oud 100ml (SKU 5723816, stock 3, list 32,000). The user confirmed on 22 December 2026 that Ameer Al Oud is 100ml. Moniepoint marked, so payment Other."
+      }
+    },
+    "notes": [
+      "No invoice existed for 20 or 21 December 2026 before this run.",
+      "Both rows are written Ameer al oudh, quantity 1, 33,000, moniepoint, with no size written. The user confirmed on 22 December 2026 that Ameer Al Oud is 100ml, so both rows are recorded on Special Goods Ameerul Oud 100ml (SKU 5723816, stock 3, list 32,000), as on 17 December row 1. The written 33,000 was kept against the list 32,000.",
+      "The user confirmed on 22 December 2026 that there is no cancellation on the second Ameer al oudh line; both lines are valid sales and invoice 1774 stands at 66,000.",
+      "Both rows are in the Special Goods stock location only; no cross-location alarm is needed."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1,
+        2
+      ],
+      "column": "mode of payment",
+      "written": "moniepoint",
+      "note": "Moniepoint marked beside both rows."
+    },
+    {
+      "rows": [
+        2
+      ],
+      "column": "ITEMS",
+      "written": "[leading dash before the name, not a cancellation]",
+      "note": "A dash is written before the second Ameer al oudh name as a prefix mark. The user confirmed on 22 December 2026 that there is no cancellation; both lines are valid sales."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Ameer al oudh",
+      "item": "Ameer Al Oud 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 33000,
+      "written": "33,000",
+      "note": "Posted on 22 December 2026 in Special Goods on invoice 1774 as Ameerul Oud 100ml (SKU 5723816, stock 3) at the written 33,000. The user confirmed on 22 December 2026 that Ameer Al Oud is 100ml. The list price is 32,000; the written 33,000 was kept. Moniepoint marked, so payment Other.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1774",
+        "location": "Special Goods",
+        "item": "Ameerul Oud 100ml",
+        "sku": "5723816",
+        "status": "recorded",
+        "variation_id": 6120826
+      },
+      "website_order": {
+        "order_id": "81770f98-ceef-4012-a8d3-c2af5d41a56a",
+        "order_ref": "Order #81770f98",
+        "outlet": "tanke",
+        "product": "AMEER AL OUD 100ML",
+        "website_product_id": "d304083f-d67f-484b-aa29-77ec85d5a408",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 33000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:09:33.173334+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Special goods row 1 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    },
+    {
+      "record_number": 2,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Ameer al oudh",
+      "item": "Ameer Al Oud 100 ml",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 33000,
+      "written": "33,000",
+      "note": "Posted on 22 December 2026 in Special Goods on invoice 1774 as Ameerul Oud 100ml (SKU 5723816, stock 3) at the written 33,000. The user confirmed on 22 December 2026 that Ameer Al Oud is 100ml and that the leading dash on this line is not a cancellation; it is a valid second sale. The list price is 32,000; the written 33,000 was kept. Moniepoint marked, so payment Other.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1774",
+        "location": "Special Goods",
+        "item": "Ameerul Oud 100ml",
+        "sku": "5723816",
+        "status": "recorded",
+        "variation_id": 6120826
+      },
+      "website_order": {
+        "order_id": "81770f98-ceef-4012-a8d3-c2af5d41a56a",
+        "order_ref": "Order #81770f98",
+        "outlet": "tanke",
+        "product": "AMEER AL OUD 100ML",
+        "website_product_id": "d304083f-d67f-484b-aa29-77ec85d5a408",
+        "grade": "special",
+        "quantity": 1,
+        "unit_price": 33000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:09:33.173334+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Special goods row 2 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "81770f98-ceef-4012-a8d3-c2af5d41a56a": {
+        "order_ref": "Order #81770f98",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:09:33.173334+00:00",
+        "verified_at": "2026-12-23T11:09:33.173334+00:00",
+        "total_amount": 66000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "AMEER AL OUD 100ML",
+            "grade": "special",
+            "quantity": 1,
+            "unit_price": 33000
+          },
+          {
+            "row": 2,
+            "product": "AMEER AL OUD 100ML",
+            "grade": "special",
+            "quantity": 1,
+            "unit_price": 33000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-20 Special goods handwritten sales (2026-12-20-sales.json) rows 1, 2. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}

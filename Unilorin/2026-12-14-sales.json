@@ -68,7 +68,45 @@
         "item": "SUMMER SCENT 25ML",
         "sku": "4298698",
         "status": "recorded"
+      },
+      "website_order": {
+        "order_id": "497fb984-2a16-482a-90d9-f66e6ae7d3ea",
+        "order_ref": "Order #497fb984",
+        "outlet": "unilorin",
+        "product": "SUMMER SCENTS 25ML",
+        "website_product_id": "78bc2c67-7e8d-4d8a-b0e4-2dc544fe16ee",
+        "grade": "normal",
+        "quantity": 1,
+        "unit_price": 5500,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T10:58:49.573833+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-14 Unilorin row 1 (2026-12-14-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
       }
     }
-  ]
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "497fb984-2a16-482a-90d9-f66e6ae7d3ea": {
+        "order_ref": "Order #497fb984",
+        "outlet": "unilorin",
+        "created_at": "2026-12-23T10:58:49.573833+00:00",
+        "verified_at": "2026-12-23T10:58:49.573833+00:00",
+        "total_amount": 5500,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "SUMMER SCENTS 25ML",
+            "grade": "normal",
+            "quantity": 1,
+            "unit_price": 5500
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-14 Unilorin handwritten sales (2026-12-14-sales.json) rows 1. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
 }

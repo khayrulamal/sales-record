@@ -1,0 +1,222 @@
+{
+ "source_image": "IMG-20261225-WA0008.jpg",
+ "date_as_written": "25th Dec, Friday",
+ "location": "Special goods",
+ "currency": "NGN",
+ "summary": {
+  "sale_lines": 3,
+  "units": 3,
+  "written_total": 132000,
+  "recorded_lines": 3,
+  "recorded_amount": 132000,
+  "pending_lines": 0,
+  "pending_amount": 0
+ },
+ "prokip_comparison": {
+  "checked_from": "2026-12-25",
+  "checked_through": "2026-12-25",
+  "checked_locations": [
+   "Special Goods",
+   "Alfawzaan's Store Tanke",
+   "Extra Goods (Both Locations)",
+   "Alfawzaan's Store Unilorin"
+  ],
+  "invoices": {
+   "1797": {
+    "location": "Special Goods",
+    "date": "2026-12-25",
+    "time_as_displayed": "22:05",
+    "status": "Paid",
+    "amount": 132000,
+    "invoice_lines": 3,
+    "url": "https://app.prokip.africa/sells/75954834",
+    "payment_method": "Other",
+    "note": "Posted on 25 December 2026 in Special Goods for all three rows at the written amounts: row 1 Brulee by Ahed A. 50,000 as Brulee 100ml (SKU 6823273, stock 2, list 60,000); row 2 London city of Contrast 100ml Lattafa 37,000 as London City of Contrast 100ml (SKU 6511884, stock 2, list 40,000); row 3 Teria 2 Interes 100ml 45,000 as Teriaq Intense 100ml (SKU 5927237, stock 1, list 50,000)."
+   }
+  },
+  "notes": [
+   "All three rows are Special Goods stock items and were posted on one Special Goods invoice 1797 at the written amounts.",
+   "Row 1 Brulee by Ahed A. 50,000: Special Goods Brulee 100ml (SKU 6823273, stock 2, list 60,000).",
+   "Row 2 London city of Contrast 100ml Lattafa 37,000: Special Goods London City of Contrast 100ml (SKU 6511884, stock 2, list 40,000).",
+   "Row 3 Teria 2 Interes 100ml 45,000: read as Teriaq Intense 100ml (SKU 5927237, stock 1, list 50,000).",
+   "Payment column mixes moniepoint, Scent, an unclear word, Isha perfume and moniepoint, so invoice 1797 uses Other."
+  ]
+ },
+ "source_margin_notes": [
+  {
+   "rows": [
+    1,
+    2,
+    3
+   ],
+   "column": "mode of payment",
+   "written": "moniepoint / Scent / moniemited (tentative) / Isha perfume / moniepoint",
+   "note": "Payment list written down the mode of payment column beside the three rows; mixes several providers."
+  },
+  {
+   "rows": [
+    2
+   ],
+   "column": "name",
+   "written": "100ml / Lattafa",
+   "note": "100ml written above Contrast and Lattafa written below the row."
+  }
+ ],
+ "records": [
+  {
+   "record_number": 1,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": null,
+   "item_as_written": "Brulee by Ahed A.",
+   "item": "Brulee 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 50000,
+   "written": "50,000",
+   "note": "Posted on 25 December 2026 in Special Goods on invoice 1797 as Brulee 100ml (SKU 6823273, stock 2, list 60,000) at the written 50,000.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1797",
+    "location": "Special Goods",
+    "item": "Brulee 100ml",
+    "sku": "6823273",
+    "status": "recorded",
+    "variation_id": 7241029
+   },
+   "website_order": {
+    "order_id": "7f0db773-4103-41d0-ba13-61b67191f299",
+    "order_ref": "Order #7f0db773",
+    "outlet": "tanke",
+    "product": "Brulee 100ml",
+    "website_product_id": "8a061b93-2b5a-4b55-86c6-345e1a3ad34c",
+    "grade": "special",
+    "quantity": 1,
+    "unit_price": 50000,
+    "status": "paid_verified",
+    "created_at": "2026-12-26T00:02:03.091944+00:00",
+    "daily_sales_date": "2026-12-26",
+    "note": "Website product uploaded from Prokip details on 26 December 2026 and recorded on 26 December 2026 in the Tanke outlet (special grade) at the written 50,000."
+   }
+  },
+  {
+   "record_number": 2,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": "Lattafa",
+   "item_as_written": "London city of Contrast 100ml Lattafa",
+   "item": "London City of Contrast 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 37000,
+   "written": "37,000",
+   "note": "Posted on 25 December 2026 in Special Goods on invoice 1797 as London City of Contrast 100ml (SKU 6511884, stock 2, list 40,000) at the written 37,000. 100ml is written above the name and Lattafa below it.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1797",
+    "location": "Special Goods",
+    "item": "London City of Contrast 100ml",
+    "sku": "6511884",
+    "status": "recorded",
+    "variation_id": 6936310
+   },
+   "website_order": {
+    "order_id": "ccd17b9e-3919-4624-99c1-9220b98a2fc9",
+    "order_ref": "Order #ccd17b9e",
+    "outlet": "tanke",
+    "product": "London City of Contrast 100ml",
+    "grade": "special",
+    "quantity": 1,
+    "unit_price": 37000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T23:54:24.949739+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet (special grade) at the written amount."
+   }
+  },
+  {
+   "record_number": 3,
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "name": null,
+   "item_as_written": "Teria 2 Interes 100ml",
+   "item": "Teriaq Intense 100 ml",
+   "quantity": 1,
+   "unit_price_stated": null,
+   "amount": 45000,
+   "written": "45,000",
+   "note": "Posted on 25 December 2026 in Special Goods on invoice 1797 as Teriaq Intense 100ml (SKU 5927237, stock 1, list 50,000) at the written 45,000. The handwritten name reads Teria 2 Interes 100ml.",
+   "question": null,
+   "prokip_match": {
+    "invoice": "1797",
+    "location": "Special Goods",
+    "item": "Teriaq Intense 100ml",
+    "sku": "5927237",
+    "status": "recorded",
+    "variation_id": 6332199
+   },
+   "website_order": {
+    "order_id": "ccd17b9e-3919-4624-99c1-9220b98a2fc9",
+    "order_ref": "Order #ccd17b9e",
+    "outlet": "tanke",
+    "product": "Teriaq Intense 100ml",
+    "grade": "special",
+    "quantity": 1,
+    "unit_price": 45000,
+    "status": "paid_verified",
+    "created_at": "2026-12-25T23:54:24.949739+00:00",
+    "daily_sales_date": "2026-12-25",
+    "note": "Recorded on the website on 25 December 2026 in the Tanke outlet (special grade) at the written amount."
+   }
+  }
+ ],
+ "alfawzaan_website": {
+  "checked_on": "2026-12-25",
+  "orders": {
+   "ccd17b9e-3919-4624-99c1-9220b98a2fc9": {
+    "order_ref": "Order #ccd17b9e",
+    "outlet": "tanke",
+    "created_at": "2026-12-25T23:54:24.949739+00:00",
+    "total_amount": 82000,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 2,
+      "product": "London City of Contrast 100ml",
+      "grade": "special",
+      "quantity": 1,
+      "unit_price": 37000
+     },
+     {
+      "row": 3,
+      "product": "Teriaq Intense 100ml",
+      "grade": "special",
+      "quantity": 1,
+      "unit_price": 45000
+     }
+    ],
+    "daily_sales_date": "2026-12-25",
+    "note": "Special goods rows recorded in the Tanke outlet with special grade at the written amounts. Row 1 Brulee 100ml has no MASTER website product and was not created."
+   },
+   "7f0db773-4103-41d0-ba13-61b67191f299": {
+    "order_ref": "Order #7f0db773",
+    "outlet": "tanke",
+    "created_at": "2026-12-26T00:02:03.091944+00:00",
+    "total_amount": 50000,
+    "status": "paid",
+    "lines": [
+     {
+      "row": 1,
+      "product": "Brulee 100ml",
+      "grade": "special",
+      "quantity": 1,
+      "unit_price": 50000
+     }
+    ],
+    "daily_sales_date": "2026-12-26",
+    "note": "Row 1 was left uncreated on 25 December because the MASTER product was missing. Brulee 100ml was uploaded from Prokip on 26 December 2026 (id 8a061b93, 60,000, tanke special 2), then the row was recorded at the written 50,000."
+   }
+  },
+  "note": "London City of Contrast tanke special stock synced 0->2 before posting then sold to 1; Teriaq Intense tanke special 1->0; both match Prokip. Brulee 100ml was uploaded on 26 December 2026 and its order appears on Daily Sales 26 December 2026."
+ }
+}

@@ -1,0 +1,115 @@
+{
+  "source_image": "IMG-20261221-WA0018.jpg",
+  "date_as_written": "20th Dec, Sunday",
+  "location": "Extra goods",
+  "source_store": "Tanke",
+  "currency": "NGN",
+  "summary": {
+    "sale_lines": 1,
+    "units": 1,
+    "written_total": 2000,
+    "recorded_lines": 1,
+    "recorded_amount": 2000,
+    "pending_lines": 0,
+    "pending_amount": 0
+  },
+  "prokip_comparison": {
+    "checked_from": "2026-12-20",
+    "checked_through": "2026-12-22",
+    "checked_locations": [
+      "Extra Goods (Both Locations)",
+      "Tanke",
+      "Alfawzaan's Store Unilorin",
+      "Special Goods"
+    ],
+    "invoices": {
+      "1773": {
+        "location": "Extra Goods (Both Locations)",
+        "date": "2026-12-20",
+        "time_as_displayed": "22:30",
+        "status": "Paid",
+        "amount": 2000,
+        "invoice_lines": 1,
+        "url": "https://app.prokip.africa/sells/75617237",
+        "payment_method": "Cash",
+        "note": "Posted on 22 December 2026 in Extra Goods (Both Locations) for row 1 Car diffuser at the written 2,000 as Stick Car Diffusers (SKU 5856091, stock 34, list 3,000). The user confirmed on 22 December 2026 that Car diffuser is Stick Car Diffusers. The photo marks Cash."
+      }
+    },
+    "notes": [
+      "Extra Goods photo, source store Tanke. Checked Extra Goods first, then Tanke.",
+      "Row 1 Car diffuser at the written 2,000: the user confirmed on 22 December 2026 that it is Extra Goods Stick Car Diffusers (SKU 5856091, stock 34, list 3,000). Posted on Extra Goods invoice 1773 at the written 2,000; payment Cash as marked."
+    ]
+  },
+  "source_margin_notes": [
+    {
+      "rows": [
+        1
+      ],
+      "column": "mode of payment",
+      "written": "Cash",
+      "note": "Cash written in the right margin beside row 1."
+    }
+  ],
+  "records": [
+    {
+      "record_number": 1,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "name": null,
+      "item_as_written": "Car diffuser",
+      "item": "Stick Car Diffusers",
+      "quantity": 1,
+      "unit_price_stated": null,
+      "amount": 2000,
+      "written": "2,000",
+      "note": "Posted on 22 December 2026 in Extra Goods (Both Locations) on invoice 1773 as Stick Car Diffusers (SKU 5856091, stock 34, list 3,000) at the written 2,000. The user confirmed on 22 December 2026 that Car diffuser is Stick Car Diffusers.",
+      "question": null,
+      "prokip_match": {
+        "invoice": "1773",
+        "location": "Extra Goods (Both Locations)",
+        "item": "Stick Car Diffusers",
+        "sku": "5856091",
+        "status": "recorded",
+        "variation_id": 6257194
+      },
+      "website_order": {
+        "order_id": "b4e1f55f-fb34-4d2a-8a0b-36497901f9c4",
+        "order_ref": "Order #b4e1f55f",
+        "outlet": "tanke",
+        "product": "Stick Car Diffusers",
+        "website_product_id": "38dbd2ae-856a-4ea7-9117-cff595bf629f",
+        "grade": "extra",
+        "quantity": 1,
+        "unit_price": 2000,
+        "status": "paid_verified",
+        "created_at": "2026-12-23T11:09:14.873566+00:00",
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation order created and verified 23 December 2026 for handwritten 2026-12-20 Extra goods row 1 (2026-12-20-sales.json) at the written amount. Daily Sales groups by order created_at, so it appears on 23 December 2026."
+      }
+    }
+  ],
+  "alfawzaan_website": {
+    "checked_on": "2026-12-23",
+    "orders": {
+      "b4e1f55f-fb34-4d2a-8a0b-36497901f9c4": {
+        "order_ref": "Order #b4e1f55f",
+        "outlet": "tanke",
+        "created_at": "2026-12-23T11:09:14.873566+00:00",
+        "verified_at": "2026-12-23T11:09:14.873566+00:00",
+        "total_amount": 2000,
+        "status": "paid",
+        "lines": [
+          {
+            "row": 1,
+            "product": "Stick Car Diffusers",
+            "grade": "extra",
+            "quantity": 1,
+            "unit_price": 2000
+          }
+        ],
+        "daily_sales_date": "2026-12-23",
+        "note": "Backlog reconciliation for 2026-12-20 Extra goods handwritten sales (2026-12-20-sales.json) rows 1. Posted 23 December 2026 at written amounts."
+      }
+    }
+  }
+}
